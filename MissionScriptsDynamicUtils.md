@@ -1,15 +1,22 @@
-####Utils
+#### Utils
+
+Utility methods
+
+Other scripts functions:
+* [Mission Scripts Dynamic Events](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicEvents)<br>
+* [Mission Scripts Dynamic States](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicStates)<br>
+* [Mission Scripts Dynamic Actions](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicActions)<br>
 
 Ver<br>sion | Utility function<br>Description | Parameters<br>and types | Returns
-------- | --------------- | -------------------- | -------
+------- | --------------- | -------------------- | ------- 
 7000+ | AbsI<br><sub> Returns absolute value of specified integer</sub> | <sub>aValue: Integer;</sub> | <sub>Integer</sub>
 7000+ | AbsS<br><sub> Returns absolute value of specified single number</sub> | <sub>aValue: Single;</sub> | <sub>Single</sub>
 7000+ | ArrayElementCount<br><sub> Checks how many times specified string comes in requested array</sub> | <sub>aElement: AnsiString; <br> aArray: array of String;</sub> | <sub>Integer</sub>
-7000+ | ArrayElementCountB<br><sub> Checks how many times specified boolean comes in requested array</sub> | <sub>aElement: Boolean; <br> aArray: ; <br> array of Boolean: ;</sub> | <sub>Integer</sub>
+7000+ | ArrayElementCountB<br><sub> Checks how many times specified boolean comes in requested array</sub> | <sub>aElement: Boolean; <br> aArray: array of Boolean;</sub> | <sub>Integer</sub>
 7000+ | ArrayElementCountI<br><sub> Checks how many times specified integer comes in requested array</sub> | <sub>aElement: Integer; <br> aArray: array of Integer;</sub> | <sub>Integer</sub>
 7000+ | ArrayElementCountS<br><sub> Checks how many times specified single comes in requested array</sub> | <sub>aElement: Single; <br> aArray: array of Single;</sub> | <sub>Integer</sub>
 7000+ | ArrayHasElement<br><sub> Checks whether requested array has specified string</sub> | <sub>aElement: AnsiString; <br> aArray: array of String;</sub> | <sub>Boolean</sub>
-7000+ | ArrayHasElementB<br><sub> Checks whether requested array has specified boolean</sub> | <sub>aElement: Boolean; <br> aArray: ; <br> array of Boolean: ;</sub> | <sub>Boolean</sub>
+7000+ | ArrayHasElementB<br><sub> Checks whether requested array has specified boolean</sub> | <sub>aElement: Boolean; <br> aArray: array of Boolean;</sub> | <sub>Boolean</sub>
 7000+ | ArrayHasElementI<br><sub> Checks whether requested array has specified integer</sub> | <sub>aElement: Integer; <br> aArray: array of Integer;</sub> | <sub>Boolean</sub>
 7000+ | ArrayHasElementS<br><sub> Checks whether requested array has specified single number</sub> | <sub>aElement: Single; <br> aArray: array of Single;</sub> | <sub>Boolean</sub>
 7000+ | EnsureRangeI<br><sub> Returns the closest to aValue integer that is in interval [aMin..aMax]</sub> | <sub>aValue: Integer; <br> aMin: Integer; <br> aMax: Integer;</sub> | <sub>Integer</sub>
