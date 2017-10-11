@@ -34,7 +34,7 @@ If you did it correctly you should get a message after 1 second saying "Hello Wo
 
 First open up our wiki page for dynamic scripts:
 
-https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamic
+https://github.com/reyand.me/kam_remake/wiki/MissionScriptsDynamic
 
 This is a complete reference guide for all the commands we have implemented in the scripts. There are three main elements:
  * Events - If you have declared these procedures in your script the game will call them when certain events happen. They are the entry point for the game to run something within your script, there's no other way.
@@ -43,7 +43,7 @@ This is a complete reference guide for all the commands we have implemented in t
 
 This page is also useful:
 
-https://github.com/Kromster80/kam_remake/wiki/MissionScriptsLookups
+https://github.com/reyand.me/kam_remake/wiki/MissionScriptsLookups
 
 It has lookup tables for house, unit and ware types.
 
@@ -112,6 +112,6 @@ Thanks for reading, happy scripting!
 
 
 ## Resources
- * *Lookup tables* (unit/house/ware types): [MissionScriptsLookups](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsLookups)
- * *Scripting reference*: [MissionScriptsDynamic](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamic)
+ * *Lookup tables* (unit/house/ware types): [MissionScriptsLookups](https://github.com/reyand.me/kam_remake/wiki/MissionScriptsLookups)
+ * *Scripting reference*: [MissionScriptsDynamic](https://github.com/reyand.me/kam_remake/wiki/MissionScriptsDynamic)
  * *Language reference*: [Delphi basics](http://www.delphibasics.co.uk/) - our scripts don't have all the features of Delphi, but this is still a useful reference

@@ -17,7 +17,7 @@ Optional (can be ignored or skipped with conditional switches):
 
 #### Walkthrough
 
-1.  Clone the project onto your PC using Git client. Right-click in a folder where you want the project to be (e.g. "C:\My Documents\") and select from drop-down menu "Git Clone". Specify path to our repository, `"https://github.com/Kromster80/kam_remake"` and destination folder (e.g. "C:\My Documents\kam_remake\"). Git will do its job in couple of minutes.<br>`*`From now on paths will be written as relative, so e.g. ".\Maps" means `"C:\My Documents\kam_remake\Maps"`
+1.  Clone the project onto your PC using Git client. Right-click in a folder where you want the project to be (e.g. "C:\My Documents\") and select from drop-down menu "Git Clone". Specify path to our repository, `"https://github.com/reyand.me/kam_remake"` and destination folder (e.g. "C:\My Documents\kam_remake\"). Git will do its job in couple of minutes.<br>`*`From now on paths will be written as relative, so e.g. ".\Maps" means `"C:\My Documents\kam_remake\Maps"`
 2. Copy resource files from your "Knights and Merchants: The Peasants Rebellion" installation. You need ".\data" folder, copy whole of it into project folder. When asked - replace all of the existing files/folders.
 3. Now to revert several replaced files - Right-click inside project folder and select Git > Revert. Revert all the changes made to project files in ".\data" folder.
 4. Copy all the `*`.rx files from `".\data\gfx\res\"` to `".\SpriteResource\"` folder.
