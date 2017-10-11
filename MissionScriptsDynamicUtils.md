@@ -7,7 +7,7 @@ Other scripts functions:
 * [Mission Scripts Dynamic States](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicStates)<br>
 * [Mission Scripts Dynamic Actions](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicActions)<br>
 
-| Ver<br>sion | Utility<br/>function Description | Parameters<br>and types | Returns |
+| Ver<br>sion | Utility function<br/> Description | Parameters<br>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
 | 7000+ | AbsI<sub><br/>Returns absolute value of specified integer</sub> | <sub>**aValue**: Integer;</sub> | <sub>Integer</sub> |
 | 7000+ | AbsS<sub><br/>Returns absolute value of specified single number</sub> | <sub>**aValue**: Single;</sub> | <sub>Single</sub> |
