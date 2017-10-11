@@ -37,7 +37,7 @@ Ver<br>sion | Utility function<br>Description | Parameters<br>and types | Return
 7000+ | MinInArrayI<br><sub> Returns min number of array elements</sub> | <sub>aArray: array of Integer;</sub> | <sub>Integer</sub>
 7000+ | MinInArrayS<br><sub> Returns min number of array elements</sub> | <sub>aArray: array of Single;</sub> | <sub>Single</sub>
 7000+ | MinS<br><sub> Returns min number of two specified</sub> | <sub>A: Single; <br> B: Single;</sub> | <sub>Single</sub>
-7000+ | Power<br><sub></sub> | <sub>Base: Extended; <br> Exp: Extended; // xponentation, returns base "Base" raised to power "Exp". F.e. Power(3, 2) = 3^2 = 9</sub> | <sub>Extended</sub>
+7000+ | Power<br><sub> F.e. Power(3, 2) = 3^2 = 9 Returns base "Base" raised to power "Exp"</sub> | <sub>Base: Extended; <br> Exp: Extended; // xponentation, base 'Base' raised to power 'Exp'.</sub> | <sub>Extended</sub>
 7000+ | Sqr<br><sub> Returns A^2 = A*A</sub> | <sub>A: Extended;</sub> | <sub>Extended</sub>
 7000+ | SumI<br><sub> Returns sum of the elements of requested array</sub> | <sub>aArray: array of Integer;</sub> | <sub>Integer</sub>
 7000+ | SumS<br><sub> Returns sum of the elements of requested array</sub> | <sub>aArray: array of Single;</sub> | <sub>Single</sub>
