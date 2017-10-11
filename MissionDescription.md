@@ -45,4 +45,4 @@ SmallDesc
 Story about faith and honor
 
 BigDesc
-A voyaging ship was wrecked during a storm at sea and only two of the men<br/> on it were able to swim to a small, desert like island. The two survivors...</pre>
+A voyaging ship was wrecked during a storm at sea and ...</pre>
