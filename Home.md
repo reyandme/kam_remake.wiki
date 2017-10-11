@@ -1,6 +1,6 @@
 Welcome to the KaM Remake wiki!
 
-This a replica of original Krom's KaM Remake [wiki page](https://github.com/Kromster80/kam_remake/wiki) with only changes in scripting functions. 
+This is a replica of original Krom's KaM Remake [wiki page](https://github.com/Kromster80/kam_remake/wiki) with only changes in scripting functions. 
 
 * [AI](https://github.com/Kromster80/kam_remake/wiki/AI)<br>
 * [Campaigns](https://github.com/Kromster80/kam_remake/wiki/Campaigns)<br>
