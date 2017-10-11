@@ -34,14 +34,15 @@ Flag is set if it exists. Disables the entire map being revealed in the lobby pr
 
 ### Example
 
-`Title`
-`Twenty Seven`
+<pre>
+Title
+Twenty Seven
 
-`Author`
-`Map Author`
+Author
+Map Author
 
-`SmallDesc`
-`Story about faith and honor`
+SmallDesc
+Story about faith and honor
 
-`BigDesc`
-`1`
+BigDesc
+A voyaging ship was wrecked during a storm at sea and only two of the men<br/> on it were able to swim to a small, desert like island. The two survivors...</pre>
