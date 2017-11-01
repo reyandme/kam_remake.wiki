@@ -14,6 +14,17 @@ http://i.imgur.com/b9ux7TA.png
 
 Now when you open scripts they should be nice and colourful with syntax highlighting, which makes editing easier.
 
+You could also add autocomplete plugin for Notepad++. It can be really useful to remind procedures names or description.
+Here it is screenshots with examples of how it works:
+[example1](http://i.imgur.com/OwBJeKm.png)
+[example2](http://i.imgur.com/NDjpyVZ.png)
+
+To install autocomplete plugin for Notedpad++ follow next steps:
+* download rar archive file from next [link](https://puu.sh/ycg6C/b462d15953.rar)
+* extract `pascal.xml` file somewhere
+* copy `pascal.xml` file into `plugins\APIs` folder inside your Notepad++ installation folder. For Windows users default Notepad++ directory is `C:\Program Files (x86)\Notepad++`, so you need to copy `pascal.xml` into `C:\Program Files (x86)\Notepad++\plugins\APIs` in that case.
+* Done!
+
 You should also know how to use the Script Validator. Run ScriptValidator.exe from the main KaM Remake folder. Browse to a script file and click validate. It will show you any warnings/errors about the script, which saves you from restarting the mission just to check for minor errors in the script.
 
 Next, lets write your first script!
