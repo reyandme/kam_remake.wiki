@@ -155,4 +155,4 @@ Thanks for reading, happy scripting!
  * *Scripting reference*: [MissionScriptsDynamic](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamic)
  * *Language reference*: [Delphi basics](http://www.delphibasics.co.uk/) - our scripts don't have all the features of Delphi, but this is still a useful reference
 
-## Special thanks to @Strangelove and @RandomLyrics for scripts autocomplete plugins.
+Special thanks to @**Strangelove** and @**RandomLyrics** for script autocomplete plugins.
