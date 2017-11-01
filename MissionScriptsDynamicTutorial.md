@@ -14,7 +14,7 @@ http://i.imgur.com/b9ux7TA.png
 
 Now when you open scripts they should be nice and colourful with syntax highlighting, which makes editing easier.
 
-You could also add autocomplete plugin for Notepad++. It can be really useful to remind procedures names or description.
+You could also add autocomplete plugin for Notepad++, provided by @Strangelove. It can be really useful to remind procedures names or its descriptions.
 Here it is screenshots with examples of how it works:
 [example1](http://i.imgur.com/OwBJeKm.png)
 [example2](http://i.imgur.com/NDjpyVZ.png)
@@ -24,6 +24,34 @@ To install autocomplete plugin for Notedpad++ follow next steps:
 * extract `pascal.xml` file somewhere
 * copy `pascal.xml` file into `plugins\APIs` folder inside your Notepad++ installation folder. For Windows users default Notepad++ directory is `C:\Program Files (x86)\Notepad++`, so you need to copy `pascal.xml` into `C:\Program Files (x86)\Notepad++\plugins\APIs` in that case.
 * Done!
+
+There is also autocomplete plugin for Visual Studio Code users, provided by @RandomLyrics.
+[Usage example](https://i.imgur.com/NNsmoF3.gif)
+Installation instructions:
+* Download archive file from next [link](https://puu.sh/ych6e/e0cc26ec60.zip)
+* Extract somewhere file `VSCodeKamRemakeSnippets.txt`
+* Install Visual Studio Code (its free https://code.visualstudio.com/)
+* Open VSCode
+* Install Extension OmniPascal (Gives colors and helps with class references(intelisense))
+[Window screenshot](https://i.imgur.com/2K8R449.png)
+* Open Folder with your script
+[Open folder dialog screenshot](https://i.imgur.com/COJ6uqw.png)
+* Press Ctrl + Shift + P
+* Type "Open User Settings"
+* Copy this like on screenshot below:
+```
+"files.associations": {
+        "*.script": "objectpascal"
+    }
+```
+[screenshot](https://i.imgur.com/4N0z6Ys.png)
+* Press Ctrl + S
+* Press Ctrl + Shift + P
+* Type "Open User Snippets"
+* Type "ObjectPascal"
+* Replace all text from opened file with text from previously downloaded file `VSCodeKamRemakeSnippets.txt`
+* Press Ctrl + S
+* Done. Try typing snippets in your script like presented on .gif above :)
 
 You should also know how to use the Script Validator. Run ScriptValidator.exe from the main KaM Remake folder. Browse to a script file and click validate. It will show you any warnings/errors about the script, which saves you from restarting the mission just to check for minor errors in the script.
 
@@ -126,3 +154,5 @@ Thanks for reading, happy scripting!
  * *Lookup tables* (unit/house/ware types): [MissionScriptsLookups](https://github.com/reyandme/kam_remake/wiki/MissionScriptsLookups)
  * *Scripting reference*: [MissionScriptsDynamic](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamic)
  * *Language reference*: [Delphi basics](http://www.delphibasics.co.uk/) - our scripts don't have all the features of Delphi, but this is still a useful reference
+
+## Special thanks to @Strangelove and @RandomLyrics for scripts autocomplete plugins.
