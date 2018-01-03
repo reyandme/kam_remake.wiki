@@ -4,7 +4,7 @@
 
 Missions can be easily extended with custom scripts to add special events to them. Each missions script is located in `\Maps\map_name\map_name.script` file, which can be opened in any plain text editor (e.g. Notepad). Scripts are written in !PascalScript language (syntax is very similar to usual Pascal).
 
-Script has 3 ways of interacting with the game - **Events**, **States** and **Actions**. Events get called by the game when they happen. States are values that can be queried from the game. Actions are way to tell the game what to do. Scripts get verified on mission load and any errors are output in a message to a player.
+Script has 4 ways of interacting with the game - **Events**, **States**, **Actions** and **Utils**. Events get called by the game when they happen. States are values that can be queried from the game. Actions are way to tell the game what to do. Utils contains some usefull functions for different purposes. Scripts get verified on mission load and any errors are output in a message to a player.
 
 Script file consists of several parts:
 ```pascal
