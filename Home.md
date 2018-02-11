@@ -9,7 +9,6 @@ This is a replica of original Krom's KaM Remake [wiki page](https://github.com/K
 * [Controls](https://github.com/reyandme/kam_remake/wiki/Controls)<br>
 * [Glossary](https://github.com/reyandme/kam_remake/wiki/Glossary)<br>
 * [House Unlocking Order](https://github.com/reyandme/kam_remake/wiki/House-unlocking-order)<br>
-* [Dynamic Mapping Tutorial](https://github.com/reyandme/kam_remake/wiki/House-unlocking-order)<br>
 * [Mission Editing](https://github.com/reyandme/kam_remake/wiki/Mission-Editing)<br>
   * [Mission Description](https://github.com/reyandme/kam_remake/wiki/MissionDescription)<br>
   * [Mission Scripts Dynamic](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamic)<br>
@@ -24,5 +23,6 @@ This is a replica of original Krom's KaM Remake [wiki page](https://github.com/K
     * [Mission Scripts Lookups (rus)](https://github.com/reyandme/kam_remake/wiki/Mission-Scripts-Lookups-(rus))<br>
   * [Mission Scripts Static](https://github.com/reyandme/kam_remake/wiki/MissionScriptsStatic)<br>
 * [Modding Graphics](https://github.com/reyandme/kam_remake/wiki/Modding-graphics)<br>
+* [Dynamic Mapping Tutorial](https://github.com/reyandme/kam_remake/wiki/House-unlocking-order)<br>
 * [Project Compilation](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation)<br>
 * [Text Color](https://github.com/reyandme/kam_remake/wiki/TextColor)<br>
