@@ -131,7 +131,7 @@ Then we need to handle coordinates in OnTick function:
 If everything is done, we can start our mission and enjoy! :)
 NOTE: CampaignData record is not accessible from single missions so you need replace them with some values during testing map in single map mode.
 	
-Of course our script works for now, bot looks very ugly. Since 8000+ we can use PASCAL INCLUDE STATEMENT **{$I maputils.script} **so we can move all our map generating code into maputils.script and then include it in main script.
+Of course our script works for now, bot looks very ugly. Since 8000+ we can use PASCAL INCLUDE STATEMENT **{$I maputils.script}** so we can move all our map generating code into maputils.script and then include it in main script.
 
 [Here](https://github.com/reyandme/kam_remake/tree/master/Dynamic%20Mapping%20Tutorial) you can find all maps that was parsed and merged into final version of mission 5 campaign On Foreign Lands – Empire Reborn.
 I hope you will create something original based on my tutorial!
