@@ -23,6 +23,6 @@ This is a replica of original Krom's KaM Remake [wiki page](https://github.com/K
     * [Mission Scripts Lookups (rus)](https://github.com/reyandme/kam_remake/wiki/Mission-Scripts-Lookups-(rus))<br>
   * [Mission Scripts Static](https://github.com/reyandme/kam_remake/wiki/MissionScriptsStatic)<br>
 * [Modding Graphics](https://github.com/reyandme/kam_remake/wiki/Modding-graphics)<br>
-* [Dynamic Mapping Tutorial](https://github.com/reyandme/kam_remake/wiki/House-unlocking-order)<br>
+* [Dynamic Mapping Tutorial](https://github.com/reyandme/kam_remake/wiki/Dynamic-Mapping-Tutorial)<br>
 * [Project Compilation](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation)<br>
 * [Text Color](https://github.com/reyandme/kam_remake/wiki/TextColor)<br>
