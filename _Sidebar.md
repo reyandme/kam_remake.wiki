@@ -6,5 +6,6 @@
 * [House unlocking order](https://github.com/reyandme/kam_remake/wiki/House-unlocking-order)
 * [Mission Editing (Scripting)](https://github.com/reyandme/kam_remake/wiki/Mission-Editing)
 * [Modding Graphics](https://github.com/reyandme/kam_remake/wiki/Modding-graphics)
+* [Dynamic Mapping Tutorial](https://github.com/reyandme/kam_remake/wiki/Dynamic-Mapping-Tutorial)
 * [Project Compilation](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation)
 * [Text Color](https://github.com/reyandme/kam_remake/wiki/TextColor)
