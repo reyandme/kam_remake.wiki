@@ -93,13 +93,13 @@ When all maps are parsed and merged together there is some additional steps we n
 1. We should declare where mission starts. Each of your parsed missions can start at different location so there is no easy way to set this in MapEditor. Se we need to use CinematicStart, CinematicPanTo and CinematicEnd procedures to achieve that.
 In OnMissionStart we need to start cinematic for human player:
 		
-    procedure OnMissionStart;
-    begin
-        //MAP GENERATION CODE
+        procedure OnMissionStart;
+        begin
+            //MAP GENERATION CODE
 			
-        //starting cinematic mode for human player
-        Actions.CinematicStart(0);
-    end;
+            //starting cinematic mode for human player
+            Actions.CinematicStart(0);
+        end;
 		
 Then we need to handle coordinates in OnTick function:
 	
