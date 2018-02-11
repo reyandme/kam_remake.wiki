@@ -107,8 +107,8 @@ Then we need to handle coordinates in OnTick function:
     begin
         //boolean global variable which tells us that screen was centered already (we need to call this function once)
         if (screenCentered = false) then begin
-            if (variant = 3) then begin
-                //setting screen center into specified coordinates for variant = 3
+            if (variant = 1) then begin
+                //setting screen center into specified coordinates for variant = 1
                 Actions.CinematicPanTo(0, 48, 109, 0);
             end
             else if (variant = 2) then begin
