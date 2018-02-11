@@ -37,7 +37,7 @@ Next step will be create mission script and divide it into variants using if sta
         end;
     end;
 	
-Now, we need to parse maps we would like to include in our variant mission. To parse that map we can use script "mapper.script" you can find in current folder.
+Now, we need to parse maps we would like to include in our variant mission. To parse that map we can use script "mapper.script" you can find [here](https://github.com/reyandme/kam_remake/blob/master/Dynamic%20Mapping%20Tutorial/mapper.script).
 NOTE: Maps which will be merged should satisfy following conditions:
 1. Human player should be numbered as 1 in game (0 in script)
 1. AI players should be numbered from 2 - X (1 - (X-1) in script)
@@ -49,11 +49,11 @@ NOTE: Maps which will be merged should satisfy following conditions:
 To parse map we need to copy "mapper.script" into specified mission main folder and adjust name of file to mission name. Then we need to launch this mission and wait for script log everything :)
 
 Now we need to clean data a little bit:
-1. open log file in notepad++ and remove all lines logged as errors/warnings f.e. "Invalid parameter(s) passed to States.PlayerIsAI: 4"
-1. copy contents of log file into excel and remove datetime from each line (we can use splitting text into columns function)
-1. remove datetime columns
-1. split script into map generation part and others part
-1. copy map generation part into notepad++ and use advanced replacing to swap ";\r\n" phrase into ','. Then add square bracket with quotation mark and the start of text, and replace ",'" phrase at the end with square bracket. Our code should seems like this:
+1. Open log file in notepad++ and remove all lines logged as errors/warnings f.e. "Invalid parameter(s) passed to States.PlayerIsAI: 4"
+1. Copy contents of log file into excel and remove datetime from each line (we can use splitting text into columns function)
+1. Remove datetime columns
+1. Split script into map generation part and others part
+1. Copy map generation part into notepad++ and use advanced replacing to swap ";\r\n" phrase into ','. Then add square bracket with quotation mark and the start of text, and replace ",'" phrase at the end with square bracket. Our code should seems like this:
 	
 	`['1,1,13,0,33,255','1,2,85,2,30,255', (......), '27,96,188,3,28,255','27,97,0,0,30,255']`
 	
@@ -133,5 +133,7 @@ NOTE: CampaignData record is not accessible from single missions so you need rep
 	
 Of course our script works for now, bot looks very ugly. Since 8000+ we can use PASCAL INCLUDE STATEMENT **{$I maputils.script} **so we can move all our map generating code into maputils.script and then include it in main script.
 
-In current folder you can find all maps that was parsed and merged into final version of mission 5 campaign On Foreign Lands – Empire Reborn.
+[Here](https://github.com/reyandme/kam_remake/tree/master/Dynamic%20Mapping%20Tutorial) you can find all maps that was parsed and merged into final version of mission 5 campaign On Foreign Lands – Empire Reborn.
 I hope you will create something original based on my tutorial!
+
+-Grayter
