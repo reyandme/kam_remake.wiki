@@ -20,7 +20,8 @@ Other scripts functions:
 | 7000+ | ArrayHasElementI<sub><br/>Checks whether requested array has specified integer</sub> | <sub>**aElement**: Integer; <br> **aArray**: array of Integer;</sub> | <sub>Boolean</sub> |
 | 7000+ | ArrayHasElementS<sub><br/>Checks whether requested array has specified single number</sub> | <sub>**aElement**: Single; <br> **aArray**: array of Single;</sub> | <sub>Boolean</sub> |
 | 7000+ | ArrayRemoveIndexI<sub><br/>Removes element on specified index in specified array of integer.<br/>Integer array should be declared as TIntegerArray instead of array of integer.</sub> | <sub>**aIndex**: Integer; <br> **aArray**: array of Integer;</sub> | <sub>array of Integer</sub> |
-| 7000+ | ArrayRemoveIndexS<sub><br/>Removes element on specified index in specified array of string.<br/>String array should be declared as TAnsiStringArray instead of array of AnsiString.</sub> | <sub>**aIndex**: Integer; <br> **aArray**: ; <br> **TAnsiStringArray**: ;</sub> | <sub>TAnsiStringArray</sub> |
+| 7000+ | ArrayRemoveIndexS<sub><br/>Removes element on specified index in specified array of string.<br/>String array should be declared as TAnsiStringArray instead of array of AnsiString.</sub> | <sub>**aIndex**: Integer; <br> **aArray**: array of AnsiString;</sub> | <sub>TAnsiStringArray</sub> |
+| 7000+ | BoolToStr<sub><br/>Return string representation of Boolean value: 'True' or 'False'</sub> | <sub>**aBool**: Boolean;</sub> | <sub>AnsiString</sub> |
 | 7000+ | EnsureRangeI<sub><br/>Returns the closest to aValue integer that is in interval [aMin..aMax]</sub> | <sub>**aValue**: Integer; <br> **aMin**: Integer; <br> **aMax**: Integer;</sub> | <sub>Integer</sub> |
 | 7000+ | EnsureRangeS<sub><br/>Returns the closest to aValue single number that is in interval [aMin..aMax]</sub> | <sub>**aValue**: Single; <br> **aMin**: Single; <br> **aMax**: Single;</sub> | <sub>Single</sub> |
 | 7000+ | Format<sub><br/>Wrapper for pascal Format function<br/>Formats aFormatting string with specified aData array of parameters</sub> | <sub>**aFormatting**: String; <br> **aData**: array of const;</sub> | <sub>string</sub> |
@@ -31,6 +32,7 @@ Other scripts functions:
 | 7000+ | InAreaS<sub><br/>2D variant of InRange</sub> | <sub>**aX**: Single; <br> **aY**: Single; <br> **aXMin**: Single; <br> **aYMin**: Single; <br> **aXMax**: Single; <br> **aYMax**: Single;</sub> | <sub>Boolean</sub> |
 | 7000+ | InRangeI<sub><br/>Checks whether specified aValue is in interval [aMin..aMax]</sub> | <sub>**aValue**: Integer; <br> **aMin**: Integer; <br> **aMax**: Integer;</sub> | <sub>Boolean</sub> |
 | 7000+ | InRangeS<sub><br/>Checks whether specified aValue is in interval [aMin..aMax]</sub> | <sub>**aValue**: Single; <br> **aMin**: Single; <br> **aMax**: Single;</sub> | <sub>Boolean</sub> |
+| 7000+ | KMPoint<sub><br/>Returns point record with specified coordinates</sub> | <sub>**X,Y**: Integer;</sub> | <sub>TKMPoint</sub> |
 | 7000+ | MaxI<sub><br/>Returns max number of two specified</sub> | <sub>**A**: Integer; <br> **B**: Integer;</sub> | <sub>Integer</sub> |
 | 7000+ | MaxInArrayI<sub><br/>Returns max number of array elements</sub> | <sub>**aArray**: array of Integer;</sub> | <sub>Integer</sub> |
 | 7000+ | MaxInArrayS<sub><br/>Returns max number of array elements</sub> | <sub>**aArray**: array of Single;</sub> | <sub>Single</sub> |
