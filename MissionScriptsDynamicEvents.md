@@ -35,10 +35,10 @@ When event happens all event handlers are invoked one after another. Default eve
 ***
 
 Other scripts functions:
-* [Mission Scripts Dynamic States](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicStates)
 * [Mission Scripts Dynamic Actions](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicActions)
+* [Mission Scripts Dynamic States](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicStates)
 * [Mission Scripts Dynamic Utils](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicUtils)
-<br/>
+<br />
 
 | Ver<br>sion | Event Description | Parameters<br>and types |
 | ------- | ------------------------------------ | -------------- |
@@ -49,14 +49,14 @@ Other scripts functions:
 | 7000+ | OnGroupOrderAttackUnit<sub><br/>Occurs when the group gets order to attack unit</sub> | <sub>**aGroup**: Integer; //_attackers group ID_ <br> **aUnit**: Integer; //_target unit ID_</sub> |
 | 7000+ | OnGroupOrderLink<sub><br/>Occurs when the group1 gets order to link to group2</sub> | <sub>**aGroup1**: Integer; //_link group ID_ <br> **aGroup2**: Integer; //_link target group ID_</sub> |
 | 7000+ | OnGroupOrderSplit<sub><br/>Occurs when the group gets order to split</sub> | <sub>**aGroup**: Integer; //_group ID_ <br> **aNewGroup**: Integer; //_splitted group ID_</sub> |
-| 6114 | OnHouseAfterDestroyed<sub><br/>Occurs after a house is destroyed and has been completely removed from the game,<br/>meaning the area it previously occupied can be used.<br/>If you need more information about the house use the OnHouseDestroyed event.</sub> | <sub>**aHouseType**: THouseType; <br> **aOwner**: Integer; <br> **aX**: Word; <br> **aY**: Word;</sub> |
+| 6114 | OnHouseAfterDestroyed<sub><br/>Occurs after a house is destroyed and has been completely removed from the game,<br/>meaning the area it previously occupied can be used.<br/>If you need more information about the house use the OnHouseDestroyed event.</sub> | <sub>**aHouseType**: TKMHouseType; <br> **aOwner**: Integer; <br> **aX**: Word; <br> **aY**: Word;</sub> |
 | 5057 | OnHouseBuilt<sub><br/>Occurs when player has built a house.</sub> | <sub>**aHouse**: Integer;</sub> |
 | 5882 | OnHouseDamaged<sub><br/>Occurs when a house is damaged by the enemy soldier.<br/>Attacker is -1 the house was damaged some other way, such as from Actions.HouseAddDamage.</sub> | <sub>**aHouse**: Integer; <br> **aAttacker**: Integer;</sub> |
 | 5407 | OnHouseDestroyed<sub><br/>Occurs when a house is destroyed.<br/>If DestroyerIndex is -1 the house was destroyed some other way, such as from Actions.HouseDestroy.<br/>If DestroyerIndex is the same as the house owner (States.HouseOwner), the house was demolished by the player who owns it.<br/>Otherwise it was destroyed by an enemy.<br/>Called just before the house is destroyed so HouseID is usable only during this event, and the area occupied by the house is still unusable.</sub> | <sub>**aHouse**: Integer; <br> **aDestroyerIndex**: Integer; //_Index of player who destroyed it_</sub> |
 | 7000+ | OnHousePlanDigged<sub><br/>Occurs when house plan is digged.</sub> | <sub>**aHouse**: Integer;</sub> |
-| 5871 | OnHousePlanPlaced<sub><br/>Occurs when player has placed a house plan.</sub> | <sub>**aPlayer**: Integer; <br> **aX**: Word; <br> **aY**: Word; <br> **aType**: THouseType;</sub> |
-| 6298 | OnHousePlanRemoved<sub><br/>Occurs when player has removed a house plan.</sub> | <sub>**aPlayer**: Integer; <br> **aX**: Word; <br> **aY**: Word; <br> **aType**: THouseType;</sub> |
-| 6216 | OnMarketTrade<sub><br/>Occurs when a trade happens in a market (at the moment when resources are exchanged by serfs).</sub> | <sub>**aMarket**: Integer; <br> **aFrom**: TWareType; <br> **aTo**: TWareType;</sub> |
+| 5871 | OnHousePlanPlaced<sub><br/>Occurs when player has placed a house plan.</sub> | <sub>**aPlayer**: Integer; <br> **aX**: Word; <br> **aY**: Word; <br> **aType**: TKMHouseType;</sub> |
+| 6298 | OnHousePlanRemoved<sub><br/>Occurs when player has removed a house plan.</sub> | <sub>**aPlayer**: Integer; <br> **aX**: Word; <br> **aY**: Word; <br> **aType**: TKMHouseType;</sub> |
+| 6216 | OnMarketTrade<sub><br/>Occurs when a trade happens in a market (at the moment when resources are exchanged by serfs).</sub> | <sub>**aMarket**: Integer; <br> **aFrom**: TKMWareType; <br> **aTo**: TKMWareType;</sub> |
 | 5057 | OnMissionStart<sub><br/>Occurs immediately after the mission is loaded.</sub> | <sub></sub> |
 | 5964 | OnPlanFieldPlaced<sub><br/>Occurs when player has placed a field plan.</sub> | <sub>**aPlayer**: Integer; <br> **aX**: Word; <br> **aY**: Word;</sub> |
 | 6301 | OnPlanFieldRemoved<sub><br/>Occurs when player has removed a field plan.</sub> | <sub>**aPlayer**: Integer; <br> **aX**: Word; <br> **aY**: Word;</sub> |
@@ -70,12 +70,12 @@ Other scripts functions:
 | 5057 | OnPlayerVictory<sub><br/>Occurs when certain player is declared victorious.<br/>Victory conditions are checked separately by Player AI.</sub> | <sub>**aPlayer**: Integer;</sub> |
 | 7000+ | OnRoadBuilt<sub><br/>Occurs when player built a road.</sub> | <sub>**aPlayer**: Integer; <br> **aX**: Word; <br> **aY**: Word;</sub> |
 | 5057 | OnTick<sub><br/>Occurs every game logic update.</sub> | <sub></sub> |
-| 6114 | OnUnitAfterDied<sub><br/>Occurs after a unit has died and has been completely removed from the game, meaning the tile it previously occupied can be used.<br/>If you need more information about the unit use the OnUnitDied event.<br/>Note: Because units have a death animation there is a delay of several ticks between OnUnitDied and OnUnitAfterDied.</sub> | <sub>**aUnitType**: TUnitType; <br> **aOwner**: Integer; <br> **aX**: Word; <br> **aY**: Word;</sub> |
+| 6114 | OnUnitAfterDied<sub><br/>Occurs after a unit has died and has been completely removed from the game, meaning the tile it previously occupied can be used.<br/>If you need more information about the unit use the OnUnitDied event.<br/>Note: Because units have a death animation there is a delay of several ticks between OnUnitDied and OnUnitAfterDied.</sub> | <sub>**aUnitType**: TKMUnitType; <br> **aOwner**: Integer; <br> **aX**: Word; <br> **aY**: Word;</sub> |
 | 6587 | OnUnitAttacked<sub><br/>Happens when a unit is attacked (shot at by archers or hit in melee).<br/>Attacker is always a warrior (could be archer or melee).<br/>This event will occur very frequently during battles.</sub> | <sub>**aUnit**: Integer; <br> **aAttacker**: Integer; //_Warrior who attacked the unit_</sub> |
 | 5407 | OnUnitDied<sub><br/>Occurs when a unit dies. If KillerIndex is -1 the unit died from another cause such as hunger or Actions.UnitKill.<br/>Called just before the unit is killed so UnitID is usable only during this event,<br/>and the tile occupied by the unit is still taken.</sub> | <sub>**aUnit**: Integer; <br> **aKillerOwner**: Integer; //_Index of player who killed it_</sub> |
 | 5057 | OnUnitTrained<sub><br/>Occurs when player trains a unit.</sub> | <sub>**aUnit**: Integer;</sub> |
 | 5884 | OnUnitWounded<sub><br/>Happens when unit is wounded.<br/>Attacker can be a warrior, recruit in tower or unknown (-1).</sub> | <sub>**aUnit**: Integer; <br> **aAttacker**: Integer; //_Unit who attacked the unit_</sub> |
-| 7000+ | OnWareProduced<sub><br/>Occurs when resource is produced for specified house.</sub> | <sub>**aHouse**: Integer; <br> **aType**: TWareType; <br> **aCount**: Word;</sub> |
+| 7000+ | OnWareProduced<sub><br/>Occurs when resource is produced for specified house.</sub> | <sub>**aHouse**: Integer; <br> **aType**: TKMWareType; <br> **aCount**: Word;</sub> |
 | 5057 | OnWarriorEquipped<sub><br/>Occurs when player equips a warrior.</sub> | <sub>**aUnit**: Integer; <br> **aGroup**: Integer;</sub> |
 | 7000+ | OnWarriorWalked<sub><br/>Occurs when warrior walk</sub> | <sub>**aUnit**: Integer; <br> **aToX**: Integer; <br> **aToY**: Integer;</sub> |
 | 7000+ | OnWinefieldBuilt<sub><br/>Occurs when player built a winefield.</sub> | <sub>**aPlayer**: Integer; <br> **aX**: Word; <br> **aY**: Word;</sub> |
