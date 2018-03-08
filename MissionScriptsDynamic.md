@@ -38,18 +38,15 @@ Here is Battle Tutorial script explained:
 ```pascal
   procedure OnPlayerDefeated(aIndex: Integer);
   begin
-    if aIndex = 2 then 
-      Actions.ShowMsg(0, '<>');
-    if aIndex = 3 then 
-      Actions.ShowMsg(0, '<>');
-    if aIndex = 4 then 
-      Actions.ShowMsg(0, '<>');
+    if aIndex = 2 then Actions.ShowMsg(0, '<$2>');
+    if aIndex = 3 then Actions.ShowMsg(0, '<$3>');
+    if aIndex = 4 then Actions.ShowMsg(0, '<$4>');
   end;
 
   procedure OnTick;
   begin
     if States.GameTime = 20 then 
-      Actions.ShowMsg(0, '<>');
+      Actions.ShowMsg(0, '<$1>');
   end;
 ```
 Above line means that when `PlayerDefeated` event comes from the game, we check the index of the player that was defeated (aIndex) and issue a command to show certain message to specified player (0, who is human). Also, each tick we check the games time and on tick 20 (2 seconds from mission starting) we show another message. Message text is retrieved from the mission's .LIBX file using the markup <$123> (fetches text ID 123 from LIBX), meaning it will be in the player's own language if a translation has been made.
