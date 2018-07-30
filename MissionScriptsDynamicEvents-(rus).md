@@ -33,5 +33,5 @@
 | 6587 | OnUnitAttacked<br><sub> Происходит когда юнит подвергся атаки со стороны армии.</sub> | <sub>aUnit: Integer;// Юнит который подвергся атаки <br> aAttacker: Integer; // Воин который напал на юнита</sub> |
 | 5407 | OnUnitDied<br><sub> Происходит когда юнит умирает но анимация смерти еще не прозошла. Если aKillerOwner = -1 то Юнит умер от голода или действия UnitKill</sub> | <sub>aUnit: Integer; // ИД убитого Юнита <br> aKillerOwner: Integer; // Индекс игрока который убил Юнита </sub> |
 | 5057 | OnUnitTrained<br><sub> Происходит когда игрок обучил юнита.</sub> | <sub>aUnit: Integer; // ИД Юнита</sub> |
-| 5884 | OnUnitWounded<br><sub> Happens when unit is wounded. Attacker can be a warrior, recruit in tower or unknown (-1).</sub> | <sub>aUnit: Integer; <br> aAttacker: Integer; // Unit who attacked the unit</sub> |
+| 5884 | OnUnitWounded<br><sub> Происходит когда юнит подвергся атаки. Атакующий может быть воином, юнитом в башне или (-1)</sub> | <sub>aUnit: Integer; //Атакованный юнит. <br> aAttacker: Integer; // Юнит который атаковал юнита или (-1)</sub> |
 | 5057 | OnWarriorEquipped<br><sub> Происходит когда игрок вооружает Рекрута.</sub> | <sub>aUnit: Integer; // ИД Юнита <br> aGroup: Integer; // ИД армии</sub> |
