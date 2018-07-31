@@ -25,4 +25,5 @@ This is a replica of original Krom's KaM Remake [wiki page](https://github.com/K
 * [Modding Graphics](https://github.com/reyandme/kam_remake/wiki/Modding-graphics)<br>
 * [Dynamic Mapping Tutorial](https://github.com/reyandme/kam_remake/wiki/Dynamic-Mapping-Tutorial)<br>
 * [Project Compilation](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation)<br>
+* [Project Compilation (rus)](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation-(rus))<br>
 * [Text Color](https://github.com/reyandme/kam_remake/wiki/TextColor)<br>
