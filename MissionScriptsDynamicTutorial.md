@@ -20,16 +20,15 @@ Here it is screenshots with examples of how it works:
 [example2](http://i.imgur.com/NDjpyVZ.png)
 
 To install autocomplete plugin for Notedpad++ follow next steps:
-* download rar archive file from next [link](https://puu.sh/ycg6C/b462d15953.rar)
-* extract `pascal.xml` file somewhere
-* copy `pascal.xml` file into `plugins\APIs` folder inside your Notepad++ installation folder. For Windows users default Notepad++ directory is `C:\Program Files (x86)\Notepad++`, so you need to copy `pascal.xml` into `C:\Program Files (x86)\Notepad++\plugins\APIs` in that case.
+* download plugin file `pascal.xml` from the next [link](https://github.com/reyandme/kam_remake/blob/master/ScriptingPlugins/Notepad%2B%2B/pascal.xml)
+* copy it into `autoCompletion` folder inside your Notepad++ installation folder. For Windows users default Notepad++ directory is `C:\Program Files (x86)\Notepad++`, so you need to copy `pascal.xml` into `C:\Program Files (x86)\Notepad++\autoCompletion` in that case. For some old version of Notepad++ you may try `C:\Program Files (x86)\Notepad++\plugins\APIs` folder instead.
+* make sure you choose Pascal language in the Notepad++ while editing script
 * Done!
 
 There is also autocomplete plugin for Visual Studio Code users, provided by @RandomLyrics.
 [Usage example](https://i.imgur.com/NNsmoF3.gif)
 Installation instructions:
-* Download archive file from next [link](https://puu.sh/ych6e/e0cc26ec60.zip)
-* Extract somewhere file `VSCodeKamRemakeSnippets.txt`
+* Download snippet file from the next [link](https://github.com/reyandme/kam_remake/blob/master/ScriptingPlugins/VisualStudio/VSCodeKamRemakeSnippets.txt)
 * Install Visual Studio Code (its free https://code.visualstudio.com/)
 * Open VSCode
 * Install Extension OmniPascal (Gives colors and helps with class references(intelisense))
