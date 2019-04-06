@@ -32,7 +32,8 @@ Also you can setup script validating by ScriptValidator.exe (comes with KaMRemak
 * add to the ScriptValidator.exe path next string: `"$(FULL_CURRENT_PATH)"`, so path altogether looks like
 ```
 "C:\path to script validator\ScriptValidator.exe" "$(FULL_CURRENT_PATH)"
-```Check trailing double-quotes for both path and "$(FULL_CURRENT_PATH)". They are important in case path to script validator or to script file contain spaces.
+```
+Check trailing double-quotes for both path and "$(FULL_CURRENT_PATH)". They are important in case path to script validator or to script file contain spaces.
 * optionally 'Save' this run command and set it on some hotkey, f.e. F9
 * press 'Run'
 * Script validator window opens with ready validation result!
