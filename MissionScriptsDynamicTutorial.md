@@ -25,6 +25,19 @@ To install autocomplete plugin for Notedpad++ follow next steps:
 * make sure you choose Pascal language in the Notepad++ while editing script
 * Done!
 
+Also you can setup script validating by ScriptValidator.exe (comes with KaMRemake distributive) from Notepad++:
+* open script to validate (script should be saved on disk, you can't validate newly created script)
+* press F5 to open 'Run' menu
+* select ScriptValidator.exe on your computer
+* add to the ScriptValidator.exe path next string: `"$(FULL_CURRENT_PATH)"`, so path altogether looks like
+```
+"C:\path to script validator\ScriptValidator.exe" "$(FULL_CURRENT_PATH)"
+```Check trailing double-quotes for both path and "$(FULL_CURRENT_PATH)". They are important in case path to script validator or to script file contain spaces.
+* optionally 'Save' this run command and set it on some hotkey, f.e. F9
+* press 'Run'
+* Script validator window opens with ready validation result!
+
+
 There is also autocomplete plugin for Visual Studio Code users, provided by @RandomLyrics.
 [Usage example](https://i.imgur.com/NNsmoF3.gif)
 Installation instructions:
