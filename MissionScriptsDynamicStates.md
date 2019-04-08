@@ -52,6 +52,7 @@ Other scripts functions:
 | 6523 | GroupIdle<sub><br/>Returns true if specified group is idle (has no orders/action)</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean //Idle</sub> |
 | 5057 | GroupMember<sub><br/>Returns the unit ID of the specified group member.<br/>Member 0 will be the flag holder, 1...GroupMemberCount-1 will be the other members<br/>(0 <= MemberIndex <= GroupMemberCount-1)</sub> | <sub>**aGroupID**: Integer; <br> **aMemberIndex**: Integer;</sub> | <sub>Integer //Unit ID</sub> |
 | 5057 | GroupMemberCount<sub><br/>Returns the total number of members of the specified group</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer //Member count</sub> |
+| 7000+ | GroupOrder<sub><br/>Returns current order of the specified group</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>TKMGroupOrder //TKMGroupOrder</sub> |
 | 5057 | GroupOwner<sub><br/>Returns the owner of the specified group or -1 if Group ID invalid</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer //Player ID</sub> |
 | 5932 | GroupType<sub><br/>Returns the type of the specified group or -1 if Group ID invalid</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer //Group type</sub> |
 | 5057 | HouseAt<sub><br/>Returns the ID of the house at the specified location or -1 if no house exists there</sub> | <sub>**aX**: Word; <br> **aY**: Word;</sub> | <sub>Integer //House ID</sub> |
@@ -67,6 +68,7 @@ Other scripts functions:
 | 5057 | HouseHasOccupant<sub><br/>Returns true if the specified house currently has an occupant</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean //Has occupant</sub> |
 | 5345 | HouseIsComplete<sub><br/>Returns true if the specified house is fully built</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | 5057 | HouseOwner<sub><br/>Returns the owner of the specified house or -1 if House ID invalid</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer //Player ID</sub> |
+| 7000+ | HousePosition<sub><br/>Returns the Entrance Point of the specified house or (-1;-1) point if House ID invalid</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>TKMPoint //TKMPoint</sub> |
 | 5057 | HousePositionX<sub><br/>Returns the X coordinate of the specified house or -1 if House ID invalid</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer //X coordinate</sub> |
 | 5057 | HousePositionY<sub><br/>Returns the Y coordinate of the specified house or -1 if House ID invalid</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer //Y coordinate</sub> |
 | 5057 | HouseRepair<sub><br/>Returns true if the specified house has repair enabled</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean //Repair enabled</sub> |
@@ -163,6 +165,7 @@ Other scripts functions:
 | 5057 | UnitLowHunger<sub><br/>Gives the hunger level when a unit will try to eat in ticks until death</sub> | <sub></sub> | <sub>Integer //Hunger in ticks</sub> |
 | 5057 | UnitMaxHunger<sub><br/>Gives the maximum hunger level a unit can have in ticks until death</sub> | <sub></sub> | <sub>Integer //Hunger in ticks</sub> |
 | 5057 | UnitOwner<sub><br/>Returns the owner of the specified unit or -1 if Unit ID invalid</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //Player ID</sub> |
+| 7000+ | UnitPosition<sub><br/>Returns the TKMPoint with coordinates of the specified unit or (-1;-1) point if Unit ID invalid</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>TKMPoint //TKMPoint</sub> |
 | 5057 | UnitPositionX<sub><br/>Returns the X coordinate of the specified unit or -1 if Unit ID invalid</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //X coordinate</sub> |
 | 5057 | UnitPositionY<sub><br/>Returns the Y coordinate of the specified unit or -1 if Unit ID invalid</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //Y coordinate</sub> |
 | 5057 | UnitsGroup<sub><br/>Returns the group that the specified unit (warrior) belongs to or -1 if it does not belong to a group</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //Group ID</sub> |
