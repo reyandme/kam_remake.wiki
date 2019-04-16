@@ -5,7 +5,7 @@ Those commands could be invoked from the game chat and that will trigger declare
 Let's take a look on script example:
 
 ```pascal
-{$COMMAND showmsg:ShowMessageToPlayersCmd}
+{$COMMAND showmsg:ShowMessageToPlayerCmd}
 
 procedure ShowMessageToPlayerCmd(aHandID: Integer; aPlayerId: Integer; aMsg: String);
 begin
