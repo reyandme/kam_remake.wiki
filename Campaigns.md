@@ -22,3 +22,35 @@ If you are unsure look at the original campaigns and make sure you have the same
 Run `TranslationManager.exe` from the main KaM Remake folder and select your campaign text file, for example `Campaigns\My Campaign\text.eng.libx`. Enter translations for your campaign in the appropriate boxes and click save. Languages which do not have a translation will use English instead.
 ##### Audio
 Place the mission briefing audio as MP3 files in each mission folder, for example `Campaigns\My Campaign\MYC01\MYC01.eng.mp3`. You can provide the audio in any language by using the appropriate language code instead of eng.
+
+#### Campaign texts 
+Campaign texts could be set in text.eng.libx, as said above.
+List of special IDs:
+* 0 - Campaign title
+* 1 - Mission short code
+* 2 - Campaign description
+* 3 - Campaign mission title template. Default template is 
+```Mission %d``` where instead of %d there will be mission number. You can customize this template on your own, f.e. 
+```Chapter %d```
+Also you can make custom mission name, in the mission text file, f.e. `TSK01.eng.libx` with ID 200:
+If you set there f.e. `Castle attack`, then mission name will be `Castle attack`. Also if you have, f.e.
+in text.eng.libx:
+`3: Chapter %d %s`
+and 
+in TSK01.eng.libx:
+`200:- Castle attack`
+then mission name will be `Chapter 1 - Castle attack`
+
+Also its possible to customise players names. It could be done in mission text file, f.e. `TSK01.eng.libx`, with IDs 100,101,102...etc, where hand N name will be taken from (100 + N)'th text ID, where N starts from 0. For SP game human players name will be `You (custom name)`
+
+F.e. if you set it like that:
+```
+100:Hero
+101:Kind prince
+102:Greedy King
+```
+when 1st hand is human player, and 2 others are AI's then in the game they will get names as
+```
+hand 1: You (Hero)
+hand 2: Kind prince
+hand 3: Greedy King```
