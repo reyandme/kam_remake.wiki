@@ -4,11 +4,21 @@ Changes against Kromster80/kam_remake (r6720):
 
 Game:
  - Improved AI by Toxic
+ - Random map generator by Toxic
+ - Added Town Hall
+ - New custom script console commands
+ - Added difficulty levels
+ - Added players color mode (self/ally/enemy)
+ - Added unit dismiss button, to make unit go back to school (no refunds)
+ - Allowed to select allies houses/units
+ - Added button to disalow houses to accept workers
+ - Woodcutters house Cutting point and new 'Plant Only' mode
  ..
 
 Replay:
  - Added statistics display
 
 MapEditor:
+ - Added automatical transition tiles
  - Added map objects palette
  ..
