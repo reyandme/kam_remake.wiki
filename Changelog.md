@@ -13,12 +13,13 @@ Game:
  - Allowed to select allies houses/units
  - Added button to disalow houses to accept workers
  - Woodcutters house Cutting point and new 'Plant Only' mode
- ..
+ - 
 
 Replay:
  - Added statistics display
+ - 
 
 MapEditor:
  - Added automatical transition tiles
  - Added map objects palette
- ..
+ - 
