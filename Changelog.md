@@ -3,7 +3,7 @@ _This list is intended to keep track of the effective changes of the fork. Bugfi
 Changes against Kromster80/kam_remake (r6720):
 
 Game:
- - 
+ - Improved AI by Toxic
  ..
 
 Replay:
