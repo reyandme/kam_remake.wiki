@@ -6,6 +6,9 @@ Game:
  - 
  ..
 
+Replay:
+ - Added statistics display
+
 MapEditor:
  - Added map objects palette
  ..
