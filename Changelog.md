@@ -1,5 +1,7 @@
 _This list is intended to keep track of the effective changes of the fork. Bugfixes and ongoing changes should be listed separately._
 
+Main source: https://github.com/reyandme/kam_remake/blob/master/Todo/Buglist.txt
+
 Changes against Kromster80/kam_remake (r6720):
 
 ### Game:
@@ -8,6 +10,7 @@ Changes against Kromster80/kam_remake (r6720):
  - Added Town Hall
  - New custom script console commands
  - Added difficulty levels
+ - Allowed to customize hotkeys
  - Added players color mode (self/ally/enemy)
  - Added unit dismiss button, to make unit go back to school (no refunds)
  - Allowed to select allies houses/units
