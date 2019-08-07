@@ -2,7 +2,7 @@ _This list is intended to keep track of the effective changes of the fork. Bugfi
 
 Changes against Kromster80/kam_remake (r6720):
 
-Game:
+### Game:
  - Improved AI by Toxic
  - Random map generator by Toxic
  - Added Town Hall
@@ -15,11 +15,11 @@ Game:
  - Woodcutters house Cutting point and new 'Plant Only' mode
  - 
 
-Replay:
+### Replay:
  - Added statistics display
  - 
 
-MapEditor:
+### MapEditor:
  - Added automatical transition tiles
  - Added map objects palette
  - 
