@@ -48,6 +48,7 @@ Other scripts functions:
 | 7000+ | OnGroupOrderAttackHouse<sub><br/>Occurs when the group gets order to attack house</sub> | <sub>**aGroup**: Integer; //_attackers group ID_ <br> **aHouse**: Integer; //_target house ID_</sub> |
 | 7000+ | OnGroupOrderAttackUnit<sub><br/>Occurs when the group gets order to attack unit</sub> | <sub>**aGroup**: Integer; //_attackers group ID_ <br> **aUnit**: Integer; //_target unit ID_</sub> |
 | 7000+ | OnGroupOrderLink<sub><br/>Occurs when the group1 gets order to link to group2</sub> | <sub>**aGroup1**: Integer; //_link group ID_ <br> **aGroup2**: Integer; //_link target group ID_</sub> |
+| 7000+ | OnGroupOrderMove<sub><br/>Occurs when the group gets order to move to some point</sub> | <sub>**aGroup**: Integer; //_group ID_ <br> **aX**: Word; //_Point coordinates_ <br> **aY**: Word;</sub> |
 | 7000+ | OnGroupOrderSplit<sub><br/>Occurs when the group gets order to split</sub> | <sub>**aGroup**: Integer; //_group ID_ <br> **aNewGroup**: Integer; //_splitted group ID_</sub> |
 | 6114 | OnHouseAfterDestroyed<sub><br/>Occurs after a house is destroyed and has been completely removed from the game,<br/>meaning the area it previously occupied can be used.<br/>If you need more information about the house use the OnHouseDestroyed event.</sub> | <sub>**aHouseType**: TKMHouseType; <br> **aOwner**: Word; <br> **TKMHandID**: Word; <br> **aX**: Word; <br> **aY**: Word;</sub> |
 | 5057 | OnHouseBuilt<sub><br/>Occurs when player has built a house.</sub> | <sub>**aHouse**: Integer;</sub> |
