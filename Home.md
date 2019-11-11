@@ -28,3 +28,4 @@ This is a replica of original Krom's KaM Remake [wiki page](https://github.com/K
 * [Project Compilation](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation)<br>
 * [Project Compilation (rus)](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation-(rus))<br>
 * [Text Color](https://github.com/reyandme/kam_remake/wiki/TextColor)<br>
+* [Dedicated server setup instructions](https://github.com/reyandme/kam_remake/wiki/Setup-dedicated-server-instructions-(on-Unix-Linux))
