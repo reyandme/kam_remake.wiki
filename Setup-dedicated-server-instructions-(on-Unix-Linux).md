@@ -42,3 +42,5 @@ Code:
 ps aux | grep KaM
 
 Get the ps (process id) in the second column
+
+(c) Rolly from Discord
