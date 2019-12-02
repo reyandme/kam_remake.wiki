@@ -27,6 +27,6 @@ Optional (can be ignored or skipped with conditional switches):
 8. Now you can open ".\KaM Remake.groupproj" (if you have Delphi XE+) project and compile the project and/or its utility tools. Or ".\KaM Remake.dpr" if you have older Delphi version.
 
 #### Project compilation on Lazarus details 
-* Download Lazarus version 2.0.6 **32-bit** or higher with FPC (free pascal compiler) 3.2.0 or higher.
+* Download Lazarus version 2.0.6 **32-bit** or higher with FPC (free pascal compiler) 3.2.0 or higher. Latest version could be found at [Lazarus snapshot repository](https://sourceforge.net/projects/lazarus-snapshots/)
 * Start lazarus. Open menu Package -> Online package manager. Choose BGRABitmap and install it. After package it will be unzipped and installed. Choose 'Rebuild lazarus' on request.
 * Now you can open KaM_Remake.lpi and compile project
