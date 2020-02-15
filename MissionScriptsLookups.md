@@ -2,6 +2,15 @@
 
 This page contains lookup tables for the indexes used in dynamic (.script) and static (.dat) scripts to represent things like unit and house types.
 
+For dynamic scripts those consts could included into main map script via 
+```
+{$INCLUDE consts.script}
+``` 
+directive with next script provided:
+[consts.script](https://github.com/reyandme/kam_remake/blob/master/ScriptingPlugins/ScriptsLib/consts.script).
+
+The consts.script should be placed in the map directory, as well as main map script file.
+
 
 ## Unit types
 | Index | Unit type |
