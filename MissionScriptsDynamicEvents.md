@@ -57,6 +57,7 @@ Other scripts functions:
 | 7000+ | OnHousePlanDigged<sub><br/>Occurs when house plan is digged.</sub> | <sub>**aHouse**: Integer;</sub> |
 | 5871 | OnHousePlanPlaced<sub><br/>Occurs when player has placed a house plan.</sub> | <sub>**aPlayer**: Integer; <br> **aX**: Word; <br> **aY**: Word; <br> **aType**: TKMHouseType;</sub> |
 | 6298 | OnHousePlanRemoved<sub><br/>Occurs when player has removed a house plan.</sub> | <sub>**aPlayer**: Integer; <br> **aX**: Word; <br> **aY**: Word; <br> **aType**: TKMHouseType;</sub> |
+| 10750 | OnHouseWareCountChanged<sub><br/>Occurs when ware count is changed in house</sub> | <sub>**aHouse**: Integer; <br> **aWare**: TKMWareType; <br> **aCnt**: Word; //_current ware count in house (after change)_ <br> **aChangeCnt**: Integer; //_ware change count. if aChangeCnt > 0 count increased, if aChangeCnt < 0 then decreased_</sub> |
 | 6216 | OnMarketTrade<sub><br/>Occurs when a trade happens in a market (at the moment when resources are exchanged by serfs).</sub> | <sub>**aMarket**: Integer; <br> **aFrom**: TKMWareType; <br> **aTo**: TKMWareType;</sub> |
 | 5057 | OnMissionStart<sub><br/>Occurs immediately after the mission is loaded.</sub> | <sub></sub> |
 | 5964 | OnPlanFieldPlaced<sub><br/>Occurs when player has placed a field plan.</sub> | <sub>**aPlayer**: Integer; <br> **aX**: Word; <br> **aY**: Word;</sub> |
