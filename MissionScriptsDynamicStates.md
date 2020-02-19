@@ -22,6 +22,7 @@ Other scripts functions:
 
 | Ver<br>sion | State Description | Parameters<br>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
+| 7000+ | AIArmyType<sub><br/>Gets AI army type</sub> | <sub>**aPlayer**: Byte;</sub> | <sub>TKMArmyType</sub> |
 | 7000+ | AIAutoAttackRange<sub><br/>Gets AI auto attack range.<br/>Returns -1 if used with wrong parameters</sub> | <sub>**aPlayer**: Byte;</sub> | <sub>Integer</sub> |
 | 7000+ | AIAutoBuild<sub><br/>Gets whether the AI should build and manage his own village<br/>Returns False if used with wrong parameters</sub> | <sub>**aPlayer**: Byte;</sub> | <sub>Boolean</sub> |
 | 7000+ | AIAutoDefence<sub><br/>Gets whether the AI should position his soldiers automatically<br/>Returns False if used with wrong parameters</sub> | <sub>**aPlayer**: Byte;</sub> | <sub>Boolean</sub> |
@@ -56,6 +57,7 @@ Other scripts functions:
 | 7000+ | GroupOrder<sub><br/>Returns current order of the specified group</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>TKMGroupOrder //TKMGroupOrder</sub> |
 | 5057 | GroupOwner<sub><br/>Returns the owner of the specified group or -1 if Group ID invalid</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer //Player ID</sub> |
 | 5932 | GroupType<sub><br/>Returns the type of the specified group or -1 if Group ID invalid</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer //Group type</sub> |
+| 10940 | HouseAllowAllyToView<sub><br/>Return if specified house is allowed to be viewed by his allies</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | 5057 | HouseAt<sub><br/>Returns the ID of the house at the specified location or -1 if no house exists there</sub> | <sub>**aX**: Word; <br> **aY**: Word;</sub> | <sub>Integer //House ID</sub> |
 | 6516 | HouseBarracksRallyPointX<sub><br/>Returns X coordinate of Rally Point of specified barracks or 0 if BarracksID is invalid</sub> | <sub>**aBarracks**: Integer;</sub> | <sub>Integer //X coordinate</sub> |
 | 6516 | HouseBarracksRallyPointY<sub><br/>Returns Y coordinate of Rally Point of specified barracks or 0 if BarracksID is invalid</sub> | <sub>**aBarracks**: Integer;</sub> | <sub>Integer //Y coordinate</sub> |
