@@ -1,0 +1,25 @@
+### Advanced mission scripts features
+
+Its possible to include other scripts into main script with 
+
+`{$INCLUDE other.script}` directive.
+
+Included script also can have nested inclusion.
+
+Also supported directives are:
+
+```
+{$DEFINE some_var} //Define some directive variable, that could be checked in IFDEF / IFNDEF directives
+````
+```
+{$IFDEF some_var} //Check if some_var was previously defined with DEFINE directive
+
+{$ENDIF} //End of IFDEF directive block
+```
+```
+{$IDNDEF some_var} //Check if some_var was not previously defined with DEFINE directive
+
+{$ELSE}  //otherwise
+
+{$ENDIF} //End of IFNDEF block
+```
