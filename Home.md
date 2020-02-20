@@ -19,6 +19,7 @@ This is a replica of original Krom's KaM Remake [wiki page](https://github.com/K
     * [Mission Scripts Dynamic Utils](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicUtils)<br>
     * [Mission Scripts Custom Console Commands](https://github.com/reyandme/kam_remake/wiki/Mission-Scripts-Custom-Console-Commands)<br>
     * [Mission Scripts Dynamic Tutorial](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicTutorial)<br>
+    * [Mission Scripts Dynamic Advanced Features](https://github.com/reyandme/kam_remake/wiki/MissionScriptDynamic-Features)<br>
     * [Mission Scripts Hints](https://github.com/reyandme/kam_remake/wiki/MissionScriptsHints)<br>
     * [Mission Scripts Lookups](https://github.com/reyandme/kam_remake/wiki/MissionScriptsLookups)<br>
     * [Mission Scripts Lookups (rus)](https://github.com/reyandme/kam_remake/wiki/Mission-Scripts-Lookups-(rus))<br>
