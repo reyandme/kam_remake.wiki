@@ -13,13 +13,19 @@ Also supported directives are:
 ````
 ```
 {$IFDEF some_var} //Check if some_var was previously defined with DEFINE directive
-
+...
+//code to include if some_var is defined
+...
 {$ENDIF} //End of IFDEF directive block
 ```
 ```
 {$IDNDEF some_var} //Check if some_var was not previously defined with DEFINE directive
-
+...
+//code to include if some_var is not defined
+...
 {$ELSE}  //otherwise
-
+...
+//code to include if some_var is defined
+...
 {$ENDIF} //End of IFNDEF block
 ```
