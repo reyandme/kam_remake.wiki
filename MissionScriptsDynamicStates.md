@@ -20,7 +20,7 @@ Other scripts functions:
 * [Mission Scripts Dynamic Utils](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicUtils)
 <br />
 
-| Ver<br/>sion | State Description | Parameters<br/>and types | Returns |
+| Ver<br/>sion | State description | Parameters<br/>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
 | 7000+ | AIArmyType<sub><br/>Gets AI army type</sub> | <sub>**aPlayer**: Byte;</sub> | <sub>TKMArmyType</sub> |
 | 7000+ | AIAutoAttackRange<sub><br/>Gets AI auto attack range.<br/>Returns -1 if used with wrong parameters</sub> | <sub>**aPlayer**: Byte;</sub> | <sub>Integer</sub> |
@@ -94,6 +94,7 @@ Other scripts functions:
 | 5345 | IsFieldAt<sub><br/>Returns true if the specified player has a corn field at the specified location.<br/>If player index is -1 it will return true if any player has a corn field at the specified tile</sub> | <sub>**aPlayer**: Shortint; <br/> **X**: Word; <br/> **Y**: Word;</sub> | <sub>Boolean //Is field</sub> |
 | 7000+ | IsFieldPlanAt<sub><br/>Returns true if the specified player has a field plan (ftCorn) at the specified location.<br/>If aPlayer index is -1 it will return true if any player has field plan at the specified location.<br/>If Corn (Field) Plan found then aPlayer will contain its player id</sub> | <sub>**var aPlayer**: Integer; <br/> **X**: Word; <br/> **Y**: Word;</sub> | <sub>Boolean //Is field plan found</sub> |
 | 7000+ | IsHousePlanAt<sub><br/>Returns true if the specified player has a house plan of the specified type at the specified location.<br/>If aPlayer index is -1 it will return true if any player has house plan of the specified type at the specified location.<br/>If aHouseType is htNone it will return if the specified player has a house plan of the any type at the specified location.<br/>If aPlayer index is -1 and aHouseType is htNone it will return if any player has a house plan of the any type at the specified location.<br/>If house plan found then after execution aPlayer will contain its player id and aHouseType its type</sub> | <sub>**var aPlayer**: Integer; <br/> **var aHouseType**: TKMHouseType; <br/> **X**: Word; <br/> **Y**: Word;</sub> | <sub>Boolean //Is house plan found</sub> |
+| 11230 | IsMissionBlockColorSelection<sub><br/>Returns if color selection is locked for current mission</sub> | <sub></sub> | <sub>Boolean</sub> |
 | 7000+ | IsMissionBlockFullMapPreview<sub><br/>Returns if full map preview is blocked for current mission</sub> | <sub></sub> | <sub>Boolean</sub> |
 | 7000+ | IsMissionBlockPeacetime<sub><br/>Returns if peacetime is locked for current mission</sub> | <sub></sub> | <sub>Boolean</sub> |
 | 7000+ | IsMissionBlockTeamSelection<sub><br/>Returns if team selection is locked for current mission</sub> | <sub></sub> | <sub>Boolean</sub> |
@@ -111,9 +112,9 @@ Other scripts functions:
 | 6216 | KaMRandomI<sub><br/>Returns a random integer such that: 0 <= Number</sub> | <sub>**aMax:Integer**: ;</sub> | <sub>Integer //Number 0 to aMax</sub> |
 | 6611 | LocationCount<sub><br/>Returns the number of player locations available on the map (including AIs),<br/>regardless of whether the location was taken in multiplayer (use PlayerEnabled to check if a location is being used)</sub> | <sub></sub> | <sub>Integer //Number of locations</sub> |
 | 6613 | MapHeight<sub><br/>Returns the height of the map</sub> | <sub></sub> | <sub>Integer //Height</sub> |
-| 11000 | MapTileHasOnlyTerrainKind<sub><br/>Check if tile at XY coordinates has only requested terrain kind. F.e. water, but no transition with shallow or stone.</sub> | <sub>**X**: Integer; <br/> **Y**: Integer; <br/> **TerKind**: ; <br/> **TKMTerrainKind**: ;</sub> | <sub>Boolean //Tile has only requested terrain kind</sub> |
+| 11000 | MapTileHasOnlyTerrainKind<sub><br/>Check if tile at XY coordinates has only requested terrain kind. F.e. water, but no transition with shallow or stone.</sub> | <sub>**X**: Integer; <br/> **Y**: Integer; <br/> **TerKind**: TKMTerrainKind;</sub> | <sub>Boolean //Tile has only requested terrain kind</sub> |
 | 11000 | MapTileHasOnlyTerrainKinds<sub><br/>Check if tile at XY coordinates has only requested terrain kinds. F.e. water and stone, but no dirt</sub> | <sub>**X**: Integer; <br/> **Y**: Integer; <br/> **TerKinds**: ; <br/> **array of TKMTerrainKind**: ;</sub> | <sub>Boolean //Tile has only requested terrain kinds</sub> |
-| 11000 | MapTileHasTerrainKind<sub><br/>Check if tile at XY coordinates has a part of requested terrain kind. F.e. water tile has corner transition with dirt</sub> | <sub>**X**: Integer; <br/> **Y**: Integer; <br/> **TerKind**: ; <br/> **TKMTerrainKind**: ;</sub> | <sub>Boolean //Tile has requested terrain kind part</sub> |
+| 11000 | MapTileHasTerrainKind<sub><br/>Check if tile at XY coordinates has a part of requested terrain kind. F.e. water tile has corner transition with dirt</sub> | <sub>**X**: Integer; <br/> **Y**: Integer; <br/> **TerKind**: TKMTerrainKind;</sub> | <sub>Boolean //Tile has requested terrain kind part</sub> |
 | 6587 | MapTileHeight<sub><br/>Returns the height of the terrain at the top left corner (vertex) of the tile at the specified XY coordinates.</sub> | <sub>**X**: Integer; <br/> **Y**: Integer;</sub> | <sub>Integer //Height (0..100)</sub> |
 | 11000 | MapTileIsCoal<sub><br/>Check coal deposit size at the specified XY coordinates.</sub> | <sub>**X**: Integer; <br/> **Y**: Integer;</sub> | <sub>Word //Coal deposit size at X, Y</sub> |
 | 11000 | MapTileIsGold<sub><br/>Check gold deposit size at the specified XY coordinates.</sub> | <sub>**X**: Integer; <br/> **Y**: Integer;</sub> | <sub>Word //Gold deposit size at X, Y</sub> |
