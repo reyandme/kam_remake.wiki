@@ -20,6 +20,7 @@ Other scripts functions:
 * [Mission Scripts Dynamic Events](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicEvents)
 * [Mission Scripts Dynamic States](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicStates)
 * [Mission Scripts Dynamic Utils](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicUtils)
+
 Dynamic scripts usefull info:
 * [Mission Scripts Dynamic Types](https://github.com/reyandme/kam_remake/wiki/Mission-Script-Dynamic-Types)
 * [Mission Scripts Lookups](https://github.com/reyandme/kam_remake/wiki/MissionScriptsLookups)
