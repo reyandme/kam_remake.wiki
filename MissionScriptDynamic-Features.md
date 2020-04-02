@@ -10,6 +10,8 @@ Also supported directives are:
 
 ```
 {$DEFINE some_var} //Define some directive variable, that could be checked in IFDEF / IFNDEF directives
+
+{$UNDEF some_var} //Undefine previously defined directive
 ````
 ```
 {$IFDEF some_var} //Check if some_var was previously defined with DEFINE directive
