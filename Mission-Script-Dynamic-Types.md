@@ -23,6 +23,19 @@ end;
 TKMFieldType = (ftNone, ftRoad, ftCorn, ftWine)
 ```
 ``` 
+TKMUnitType = (utNone, utAny,
+    utSerf,          utWoodcutter,    utMiner,         utAnimalBreeder,
+    utFarmer,        utLamberjack,    utBaker,         utButcher,
+    utFisher,        utWorker,        utStoneCutter,   utSmith,
+    utMetallurgist,  utRecruit,
+    utMilitia,      utAxeFighter,   utSwordsman,     utBowman,
+    utArbaletman,   utPikeman,      utHallebardman,  utHorseScout,
+    utCavalry,      utBarbarian,
+    utPeasant,      utSlingshot,    utMetalBarbarian,utHorseman,
+    utWolf,         utFish,         utWatersnake,   utSeastar,
+    utCrab,         utWaterflower,  utWaterleaf,    utDuck)
+```
+``` 
 TKMHouseType = (htNone, htAny, 
       htArmorSmithy,     htArmorWorkshop,   htBakery,        htBarracks,      htButchers,
       htCoalMine,        htFarm,            htFisherHut,     htGoldMine,      htInn,
@@ -45,7 +58,7 @@ TKMTerrainTileBrief = record
   Height: Byte;
   Obj: Word;
   UpdateTerrain,UpdateRotation,UpdateHeight,UpdateObject: Boolean;
-end');
+end')
 ```
 ```
 TKMAIAttackTarget = (
