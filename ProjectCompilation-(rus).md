@@ -23,7 +23,13 @@
 3. Now to revert several replaced files - Right-click inside project folder and select Git > Revert. Revert all the changes made to project files in ".\data" folder. (Нет необходимости)
 4. Скопируйте файлы "*.rx" из папки с оригинальной игрой ".\data\gfx\res" в папку с проектом ".\SpriteResource\"
 5. Скопируйте папки "Sounds", "Music", "data" из предыдущей версии KAM Remake в папку с проектом. **Если попросит заменить нажмите нет**.
-6. У вас не будет нашего модуля "KM_NetAuthSecure.pas" так что в файле "KaM_Remake.inc" закоментируйте строчку "{$DEFINE USESECUREAUTH}"
-7. Если у вас не установлен madExcept то в файле "KaM_Remake.inc" закоментируйте строчку "{$DEFINE USE_MAD_EXCEPT}"
-6. Запустите Delphi/Lazarus и откройте проект RXXPacker. Скомпелируйте и запустите его. Нажмите кнопку Pack to RXX File
+6. У вас не будет нашего модуля "KM_NetAuthSecure.pas" так что в файле "KaM_Remake.inc" закомментируйте строчку, например так 
+```pascal
+{.$DEFINE USESECUREAUTH}
+```
+7. Если у вас не установлен madExcept то в файле "KaM_Remake.inc" закомментируйте строчку, например так 
+```pascal
+{.$DEFINE USE_MAD_EXCEPT}
+```
+6. Запустите Delphi/Lazarus и откройте проект RXXPacker. Скомпилируйте и запустите его. Нажмите кнопку Pack to RXX File
 7. Теперь можно компилировать проект.
