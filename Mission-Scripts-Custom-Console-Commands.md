@@ -40,8 +40,8 @@ begin
     and States.PlayerIsAI(aAIPlayerId)
     and U.InRangeS(aEquipModifier, 0.5, 1.5) then
   begin
-    EquipRate := States.AIEquipRate(aPlayer, 0); //Get AI EquipRate
-    Actions.AIEquipRate(aAIPlayerId, t, Round(EquipRate*aEquipModifier)); //Update Equip modifier of AI player from console   
+    EquipRate := States.AIEquipRate(aHandID, 0); //Get AI EquipRate
+    Actions.AIEquipRate(aAIPlayerId, 0, Round(EquipRate*aEquipModifier)); //Update Equip modifier of AI player from console   
   end;    
 end;
 ```
@@ -49,4 +49,4 @@ Then command invokation could be
 ```pascal
 /setequiprate 2 'Let\'s make game more difficult!' true 1.5
 ```
-Then AI player 2 equip rate will increate in 1.5 times.
+Then AI player 2 equip rate for leather will increase in 1.5 times.
