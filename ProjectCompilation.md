@@ -22,8 +22,8 @@ Optional (can be ignored or skipped with conditional switches):
 3. Now to revert several replaced files - Right-click inside project folder and select Git > Revert. Revert all the changes made to project files in ".\data" folder.
 4. You won't have our private network authentication unit, so open ".\KaM Remake.inc" file with Notepad and place a dot like so `"{.$DEFINE USESECUREAUTH}"`. This will make Delphi skip all the code within `USESECUREAUTH` clauses. This authentication unit makes it harder for someone to join a multiplayer game using an unofficial client that they compiled themselves. If you somehow have our private network authentication unit (or you wrote your own) then you can skip this step.
 5. Copy all the `*`.rx files from `".\data\gfx\res\"` to `".\SpriteResource\"` folder.
-6. Launch the Delphi/Lazarus and open ".\Utils\RXXPacker\RXXPacker.dpr" project. Compile and launch it. Select all the available items and press "Repack". This will convert sprites to format we use in game.
-7. If you don't have madExcept installed, then open ".\KaM Remake.inc" file with Notepad and place a dot like so `"{.$DEFINE USE_MAD_EXCEPT}"`. This will make Delphi skip all the code within `USE_MAD_EXCEPT` clauses. If you have madExcept installed - skip this step.
+6. Launch the Delphi/Lazarus and open ".\Utils\RXXPacker\RXXPacker.dpr" project. Compile and launch it. Make sure all available items are selected, then press "Pack to RXX file". This will convert sprites to format we use in game.
+7. If you don't have madExcept installed (it's free for non-commercial use), then open ".\KaM Remake.inc" file with Notepad and place a dot like so `"{.$DEFINE USE_MAD_EXCEPT}"`. This will make Delphi skip all the code within `USE_MAD_EXCEPT` clauses. If you have madExcept installed - skip this step.
 8. Now you can open ".\KaM Remake.groupproj" (if you have Delphi XE+) project and compile the project and/or its utility tools. Or ".\KaM Remake.dpr" if you have older Delphi version.
 
 #### Project compilation on Lazarus details 
