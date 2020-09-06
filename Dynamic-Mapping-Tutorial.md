@@ -1,6 +1,6 @@
 Dynamic Mapping Tutorial by grayter
 
-[Check it out](https://github.com/reyandme/kam_remake/tree/master/Dynamic%20Mapping%20Tutorial)
+[Check it out](https://github.com/reyandme/kam_remake/tree/master/Docs/Dynamic%20Mapping%20Tutorial)
 
 
 Due to lack of proper handling variant missions in KaM Remake I invented the way to store map as text and restore it during mission start. Example is taken from mission 5 of my campaign On Foreign Lands - Empire Reborn. Map is generated dynamically based on player decision in mission 4.
@@ -133,7 +133,7 @@ NOTE: CampaignData record is not accessible from single missions so you need rep
 	
 Of course our script works for now, bot looks very ugly. Since 8000+ we can use PASCAL INCLUDE STATEMENT **{$I maputils.script}** so we can move all our map generating code into maputils.script and then include it in main script.
 
-[Here](https://github.com/reyandme/kam_remake/tree/master/Dynamic%20Mapping%20Tutorial) you can find all maps that was parsed and merged into final version of mission 5 campaign On Foreign Lands – Empire Reborn.
+[Here](https://github.com/reyandme/kam_remake/tree/master/Docs/Dynamic%20Mapping%20Tutorial) you can find all maps that was parsed and merged into final version of mission 5 campaign On Foreign Lands – Empire Reborn.
 I hope you will create something original based on my tutorial!
 
 -Grayter
