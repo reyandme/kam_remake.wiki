@@ -71,6 +71,7 @@ Dynamic scripts usefull info:
 | 5057 | GiveUnit<sub><br/>Give player a single citizen and returns the unit ID or -1 if the unit was not able to be added</sub> | <sub>**aPlayer**: Word; <br/> **aType**: Word; <br/> **X**: Word; <br/> **Y**: Word; <br/> **aDir**: Word;</sub> | <sub>Integer</sub> |
 | 5057 | GiveWares<sub><br/>Adds amount of wares to players 1st Store</sub> | <sub>**aPlayer**: Word; <br/> **aType**: Word; <br/> **aCount**: Word;</sub> | <sub></sub> |
 | 5165 | GiveWeapons<sub><br/>Adds amount of weapons to players 1st Barracks</sub> | <sub>**aPlayer**: Word; <br/> **aType**: Word; <br/> **aCount**: Word;</sub> | <sub></sub> |
+| 12600 | GroupAllowAllyToSelect<sub><br/>Allows allies to select and view specified group</sub> | <sub>**aGroupID**: Integer; <br/> **aAllow**: Boolean;</sub> | <sub></sub> |
 | 6277 | GroupBlockOrders<sub><br/>Disables (Disable = True) or enables (Disable = False) control over specifed warriors group</sub> | <sub>**aGroupID**: Integer; <br/> **aBlock**: Boolean;</sub> | <sub></sub> |
 | 5993 | GroupDisableHungryMessage<sub><br/>Sets whether the specified group will alert the player when they become hungry<br/>(true to disable hunger messages, false to enable them)</sub> | <sub>**aGroupID**: Integer; <br/> **aDisable**: Boolean;</sub> | <sub></sub> |
 | 5993 | GroupHungerSet<sub><br/>Set hunger level for all group members</sub> | <sub>**aGroupID**: Integer; <br/> **aHungerLevel**: Integer; //_Hunger level (ticks until death)_</sub> | <sub></sub> |
@@ -91,8 +92,8 @@ Dynamic scripts usefull info:
 | 5441 | HouseAddRepair<sub><br/>Reduces damage to the specified house</sub> | <sub>**aHouseID**: Integer; <br/> **aRepair**: Word;</sub> | <sub></sub> |
 | 5057 | HouseAddWaresTo<sub><br/>Add wares to the specified house</sub> | <sub>**aHouseID**: Integer; <br/> **aType**: Word; <br/> **aCount**: Word;</sub> | <sub></sub> |
 | 5057 | HouseAllow<sub><br/>Sets whether the player is allowed to build the specified house.<br/>Note: The house must still be unlocked normally (e.g. sawmill for farm), use HouseUnlock to override that.</sub> | <sub>**aPlayer**: Word; <br/> **aHouseType**: Word; <br/> **aAllowed**: Boolean;</sub> | <sub></sub> |
-| 10940 | HouseAllowAllyToView<sub><br/>Allows allies to view specified house</sub> | <sub>**aHouseID**: Integer; <br/> **aAllow**: Boolean;</sub> | <sub></sub> |
-| 10940 | HouseAllowAllyToViewAll<sub><br/>Allows allies to view all houses of specified player</sub> | <sub>**aPlayer**: Byte; <br/> **aAllow**: Boolean;</sub> | <sub></sub> |
+| 10940 | HouseAllowAllyToSelect<sub><br/>Allows allies to view specified house</sub> | <sub>**aHouseID**: Integer; <br/> **aAllow**: Boolean;</sub> | <sub></sub> |
+| 10940 | HouseAllowAllyToSelectAll<sub><br/>Allows allies to view all houses of specified player</sub> | <sub>**aPlayer**: Shortint; <br/> **aAllow**: Boolean;</sub> | <sub></sub> |
 | 5174 | HouseBarracksEquip<sub><br/>Equips the specified unit from the specified barracks.<br/>Returns the number of units successfully equipped.</sub> | <sub>**aHouseID**: Integer; <br/> **aUnitType**: Integer; <br/> **aCount**: Integer;</sub> | <sub>Integer</sub> |
 | 6125 | HouseBarracksGiveRecruit<sub><br/>Adds a recruit inside the specified barracks</sub> | <sub>**aHouseID**: Integer;</sub> | <sub></sub> |
 | 5057 | HouseDeliveryBlock<sub><br/>Sets delivery blocking for the specified house</sub> | <sub>**aHouseID**: Integer; <br/> **aDeliveryBlocked**: Boolean;</sub> | <sub></sub> |
@@ -166,6 +167,7 @@ Dynamic scripts usefull info:
 | 7000+ | StopLoopedOGG<sub><br/>Stops playing a looped sound that was previously started with either Actions.PlayOGGLooped or Actions.PlayOGGAtLocationLooped.</sub> | <sub>**aSoundIndex**: Integer; //_value that was returned by either of those functions when the looped sound was started._</sub> | <sub></sub> |
 | 6222 | StopLoopedWAV<sub><br/>Stops playing a looped sound that was previously started with either Actions.PlayWAVLooped or Actions.PlayWAVAtLocationLooped.</sub> | <sub>**aSoundIndex**: Integer; //_value that was returned by either of those functions when the looped sound was started._</sub> | <sub></sub> |
 | 7000+ | StopSound<sub><br/>Stops playing any sound that was previously started by any of PlayWAV***, PlayOGG*** or PlaySound*** functions</sub> | <sub>**aSoundIndex**: Integer; //_value that was returned by either of those functions when the sound was started._</sub> | <sub></sub> |
+| 12600 | UnitAllowAllyToSelect<sub><br/>Allows allies to select and view specified unit<br/>For warriors: allow to select their group</sub> | <sub>**aUnitID**: Integer; <br/> **aAllow**: Boolean;</sub> | <sub></sub> |
 | 5993 | UnitBlock<sub><br/>Sets whether the specified player can train/equip the specified unit type</sub> | <sub>**aPlayer**: Byte; <br/> **aType**: Word; <br/> **aBlock**: Boolean;</sub> | <sub></sub> |
 | 5057 | UnitDirectionSet<sub><br/>Makes the specified unit face a certain direction.<br/>Note: Only works on idle units so as not to interfere with game logic and cause crashes.<br/>Returns true on success or false on failure.</sub> | <sub>**aUnitID**: Integer; <br/> **aDirection**: Integer;</sub> | <sub>Boolean</sub> |
 | 7000+ | UnitDismiss<sub><br/>Dismiss the specified unit</sub> | <sub>**aUnitID**: Integer;</sub> | <sub></sub> |

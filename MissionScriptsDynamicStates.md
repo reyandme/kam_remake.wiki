@@ -55,6 +55,7 @@ Dynamic scripts usefull info:
 | 11000 | GameSpeed<sub><br/>Get the game speed</sub> | <sub></sub> | <sub>Single //Game speed</sub> |
 | 11000 | GameSpeedChangeAllowed<sub><br/>Return true if game speed change is allowed</sub> | <sub></sub> | <sub>Boolean //Is game speed change allowed</sub> |
 | 5057 | GameTime<sub><br/>Get the number of game ticks since mission start</sub> | <sub></sub> | <sub>Cardinal //Ticks (~10 per second)</sub> |
+| 12600 | GroupAllowAllyToSelect<sub><br/>Return if specified unit is allowed to be selected and viewed by his allies</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
 | 7000+ | GroupAssignedToDefencePosition<sub><br/>Returns true if target Group is assigned to the Defence Position at coordinates X, Y</sub> | <sub>**aGroupID**: Integer; <br/> **X**: Integer; <br/> **Y**: Integer;</sub> | <sub>Boolean //Group assigned to Defence position</sub> |
 | 5057 | GroupAt<sub><br/>Returns the ID of the group of the unit on the specified tile or -1 if no group exists there</sub> | <sub>**aX**: Word; <br/> **aY**: Word;</sub> | <sub>Integer //Group ID</sub> |
 | 5272 | GroupColumnCount<sub><br/>Returns the number of columns (units per row) of the specified group</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer //Column count</sub> |
@@ -67,7 +68,7 @@ Dynamic scripts usefull info:
 | 7000+ | GroupOrder<sub><br/>Returns current order of the specified group</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>TKMGroupOrder //TKMGroupOrder</sub> |
 | 5057 | GroupOwner<sub><br/>Returns the owner of the specified group or -1 if Group ID invalid</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer //Player ID</sub> |
 | 5932 | GroupType<sub><br/>Returns the type of the specified group or -1 if Group ID invalid</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer //Group type</sub> |
-| 10940 | HouseAllowAllyToView<sub><br/>Return if specified house is allowed to be viewed by his allies</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
+| 10940 | HouseAllowAllyToSelect<sub><br/>Return if specified house is allowed to be selected and viewed by his allies</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | 5057 | HouseAt<sub><br/>Returns the ID of the house at the specified location or -1 if no house exists there</sub> | <sub>**aX**: Word; <br/> **aY**: Word;</sub> | <sub>Integer //House ID</sub> |
 | 6516 | HouseBarracksRallyPointX<sub><br/>Returns X coordinate of Rally Point of specified barracks or 0 if BarracksID is invalid</sub> | <sub>**aBarracks**: Integer;</sub> | <sub>Integer //X coordinate</sub> |
 | 6516 | HouseBarracksRallyPointY<sub><br/>Returns Y coordinate of Rally Point of specified barracks or 0 if BarracksID is invalid</sub> | <sub>**aBarracks**: Integer;</sub> | <sub>Integer //Y coordinate</sub> |
@@ -183,6 +184,7 @@ Dynamic scripts usefull info:
 | 6331 | StatUnitLostMultipleTypesCount<sub><br/>Returns the number of the specified unit types lost by the specified player.</sub> | <sub>**aPlayer**: Byte; <br/> **aTypes**: set of Byte; //_Set of unit types eg. [0, 5, 13]_</sub> | <sub>Integer //Number of lost units</sub> |
 | 6328 | StatUnitMultipleTypesCount<sub><br/>Returns number of specified unit types for specified player.</sub> | <sub>**aPlayer**: Byte; <br/> **aTypes**: set of Byte; //_Set of unit types eg. [0, 5, 13]_</sub> | <sub>Integer //Total number of  units</sub> |
 | 5057 | StatUnitTypeCount<sub><br/>Returns number of specified unit type for specified player</sub> | <sub>**aPlayer**: Byte; <br/> **aUnitType**: Byte;</sub> | <sub>Integer //Number of units</sub> |
+| 12600 | UnitAllowAllyToSelect<sub><br/>Return if specified unit is allowed to be selected and viewed by his allies<br/>For warriors returns if allies can select their group</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Boolean</sub> |
 | 5057 | UnitAt<sub><br/>Returns the ID of the unit on the specified tile or -1 if no unit exists there</sub> | <sub>**aX**: Word; <br/> **aY**: Word;</sub> | <sub>Integer //Unit ID</sub> |
 | 5057 | UnitCarrying<sub><br/>Returns the ware a serf is carrying, or -1 if the unit is not a serf or is not carrying anything</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //Ware type</sub> |
 | 5057 | UnitDead<sub><br/>Returns true if the unit is dead</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Boolean //Dead</sub> |
