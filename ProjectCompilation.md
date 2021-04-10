@@ -36,6 +36,11 @@ Optional (can be ignored or skipped with conditional switches):
 1. If you don't have madExcept installed (it's free for non-commercial use), then open ".\KaM Remake.inc" file with Notepad and place a dot like so `"{.$DEFINE USE_MAD_EXCEPT}"`.
    * This will make Delphi skip all the code within `USE_MAD_EXCEPT` clauses.
    * If you have madExcept installed - skip this step.
+   * If you want to install it check [official website](http://madshi.net/)
+1. If you don't have VirtualTreeView installed, then open ".\KaM Remake.inc" file with Notepad and place a dot like so `"{.$DEFINE USE_VIRTUAL_TREEVIEW}"`.
+   * This will make Delphi skip all the code within `USE_VIRTUAL_TREEVIEW` clauses.
+   * If you have VirtualTreeView installed - skip this step.
+   * If you want to install it check [official website](https://www.jam-software.com/virtual-treeview) and their [github repo](https://github.com/JAM-Software/Virtual-TreeView)
 1. Now you can open ".\KaM Remake.groupproj" (if you have Delphi XE+) project and compile the project and/or its utility tools. Or ".\KaM Remake.dpr" if you have older Delphi version.
 
 #### Project compilation on Lazarus details 
