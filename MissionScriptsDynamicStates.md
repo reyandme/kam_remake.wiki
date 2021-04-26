@@ -55,7 +55,7 @@ Dynamic scripts usefull info:
 | 11000 | GameSpeed<sub><br/>Get the game speed</sub> | <sub></sub> | <sub>Single //Game speed</sub> |
 | 11000 | GameSpeedChangeAllowed<sub><br/>Return true if game speed change is allowed</sub> | <sub></sub> | <sub>Boolean //Is game speed change allowed</sub> |
 | 5057 | GameTime<sub><br/>Get the number of game ticks since mission start</sub> | <sub></sub> | <sub>Cardinal //Ticks (~10 per second)</sub> |
-| 12600 | GroupAllowAllyToSelect<sub><br/>Return if specified unit is allowed to be selected and viewed by his allies</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
+| 12600 | GroupAllowAllyToSelect<sub><br/>Return if specified group is allowed to be selected and viewed by his allies</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
 | 7000+ | GroupAssignedToDefencePosition<sub><br/>Returns true if target Group is assigned to the Defence Position at coordinates X, Y</sub> | <sub>**aGroupID**: Integer; <br/> **X**: Integer; <br/> **Y**: Integer;</sub> | <sub>Boolean //Group assigned to Defence position</sub> |
 | 5057 | GroupAt<sub><br/>Returns the ID of the group of the unit on the specified tile or -1 if no group exists there</sub> | <sub>**aX**: Word; <br/> **aY**: Word;</sub> | <sub>Integer //Group ID</sub> |
 | 5272 | GroupColumnCount<sub><br/>Returns the number of columns (units per row) of the specified group</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer //Column count</sub> |
@@ -72,6 +72,7 @@ Dynamic scripts usefull info:
 | 5057 | HouseAt<sub><br/>Returns the ID of the house at the specified location or -1 if no house exists there</sub> | <sub>**aX**: Word; <br/> **aY**: Word;</sub> | <sub>Integer //House ID</sub> |
 | 6516 | HouseBarracksRallyPointX<sub><br/>Returns X coordinate of Rally Point of specified barracks or 0 if BarracksID is invalid</sub> | <sub>**aBarracks**: Integer;</sub> | <sub>Integer //X coordinate</sub> |
 | 6516 | HouseBarracksRallyPointY<sub><br/>Returns Y coordinate of Rally Point of specified barracks or 0 if BarracksID is invalid</sub> | <sub>**aBarracks**: Integer;</sub> | <sub>Integer //Y coordinate</sub> |
+| 12600 | HouseBarracksRecruitsCount<sub><br/>Return number of recruits in the specified barracks or 0 if BarracksID is invalid</sub> | <sub>**aBarracks**: Integer;</sub> | <sub>Integer</sub> |
 | 6285 | HouseBuildingProgress<sub><br/>Returns building progress of the specified house</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Word //Building progress</sub> |
 | 5993 | HouseCanReachResources<sub><br/>Returns true if the specified house can reach the resources that it mines (coal, stone, fish, etc.)</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean //Reachable</sub> |
 | 5057 | HouseDamage<sub><br/>Returns the damage of the specified house or -1 if House ID invalid</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer //House damage</sub> |
@@ -96,6 +97,7 @@ Dynamic scripts usefull info:
 | 5345 | HouseTypeToOccupantType<sub><br/>Returns the type of unit that should occupy the specified type of house, or -1 if no unit should occupy it.</sub> | <sub>**aHouseType**: Integer;</sub> | <sub>Integer //Unit type</sub> |
 | 6220 | HouseUnlocked<sub><br/>Returns true if the specified player can build the specified house type (unlocked and allowed).</sub> | <sub>**aPlayer**: Word; <br/> **aHouseType**: Word;</sub> | <sub>Boolean //House unlocked</sub> |
 | 5099 | HouseWareBlocked<sub><br/>Returns true if the specified ware in the specified storehouse or barracks is blocked</sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: Integer;</sub> | <sub>Boolean //Ware blocked</sub> |
+| 12600 | HouseWareBlockedTakeOut<sub><br/>Returns true if the specified ware in the specified storehouse or barracks is blocked for taking out (yellow triangle)</sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: Integer;</sub> | <sub>Boolean //Ware blocked for taking out</sub> |
 | 5165 | HouseWeaponsOrdered<sub><br/>Returns the number of the specified weapon ordered to be produced in the specified house</sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: Integer;</sub> | <sub>Integer //Number of ordered weapons</sub> |
 | 5099 | HouseWoodcutterChopOnly<sub><br/>Returns true if the specified woodcutter's hut is on chop-only mode</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean //Chop-only</sub> |
 | 7000+ | HouseWoodcutterMode<sub><br/>Returns woodcutter mode value for the specified woodcutter's hut<br/>Possible values for woodcutter mode are:<br/>0 - Chop And Plant<br/>1 - Chop only<br/>2 - Plant only</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer //woodcutter mode as Integer value</sub> |
