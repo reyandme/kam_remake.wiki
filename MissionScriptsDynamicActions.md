@@ -93,7 +93,7 @@ Dynamic scripts usefull info:
 | 5057 | HouseAddWaresTo<sub><br/>Add wares to the specified house</sub> | <sub>**aHouseID**: Integer; <br/> **aType**: Word; <br/> **aCount**: Word;</sub> | <sub></sub> |
 | 5057 | HouseAllow<sub><br/>Sets whether the player is allowed to build the specified house.<br/>Note: The house must still be unlocked normally (e.g. sawmill for farm), use HouseUnlock to override that.</sub> | <sub>**aPlayer**: Word; <br/> **aHouseType**: Word; <br/> **aAllowed**: Boolean;</sub> | <sub></sub> |
 | 10940 | HouseAllowAllyToSelect<sub><br/>Allows allies to view specified house</sub> | <sub>**aHouseID**: Integer; <br/> **aAllow**: Boolean;</sub> | <sub></sub> |
-| 10940 | HouseAllowAllyToSelectAll<sub><br/>Allows allies to view all houses of specified player</sub> | <sub>**aPlayer**: Shortint; <br/> **aAllow**: Boolean;</sub> | <sub></sub> |
+| 10940 | HouseAllowAllyToSelectAll<sub><br/>Allows allies to view all houses of specified player, or for all players, if aPlayer is -1</sub> | <sub>**aPlayer**: Shortint; <br/> **aAllow**: Boolean;</sub> | <sub></sub> |
 | 5174 | HouseBarracksEquip<sub><br/>Equips the specified unit from the specified barracks.<br/>Returns the number of units successfully equipped.</sub> | <sub>**aHouseID**: Integer; <br/> **aUnitType**: Integer; <br/> **aCount**: Integer;</sub> | <sub>Integer</sub> |
 | 6125 | HouseBarracksGiveRecruit<sub><br/>Adds a recruit inside the specified barracks</sub> | <sub>**aHouseID**: Integer;</sub> | <sub></sub> |
 | 5057 | HouseDeliveryBlock<sub><br/>Sets delivery blocking for the specified house</sub> | <sub>**aHouseID**: Integer; <br/> **aDeliveryBlocked**: Boolean;</sub> | <sub></sub> |
