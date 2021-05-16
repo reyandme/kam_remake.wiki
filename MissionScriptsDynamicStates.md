@@ -29,6 +29,7 @@ Dynamic scripts usefull info:
 | Ver<br/>sion | State description | Parameters<br/>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
 | 7000+ | AIArmyType<sub><br/>Gets AI army type</sub> | <sub>**aPlayer**: Byte;</sub> | <sub>TKMArmyType</sub> |
+| 13000 | AIAutoAttack<sub><br/>Gets AI AutoAttack (True or False)</sub> | <sub>**aPlayer**: Byte;</sub> | <sub>Boolean</sub> |
 | 7000+ | AIAutoAttackRange<sub><br/>Gets AI auto attack range.<br/>Returns -1 if used with wrong parameters</sub> | <sub>**aPlayer**: Byte;</sub> | <sub>Integer</sub> |
 | 7000+ | AIAutoBuild<sub><br/>Gets whether the AI should build and manage his own village<br/>Returns False if used with wrong parameters</sub> | <sub>**aPlayer**: Byte;</sub> | <sub>Boolean</sub> |
 | 7000+ | AIAutoDefence<sub><br/>Gets whether the AI should position his soldiers automatically<br/>Returns False if used with wrong parameters</sub> | <sub>**aPlayer**: Byte;</sub> | <sub>Boolean</sub> |
