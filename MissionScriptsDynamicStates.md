@@ -83,6 +83,7 @@ Dynamic scripts usefull info:
 | 7000+ | HouseDeliveryMode<sub><br/>Returns delivery mode ID, where<br/>ID = 0 delivery blocked<br/>ID = 1 delivery allowed<br/>ID = 2 take ware out allowed<br/>if no house was found then ID = 1 is returned</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer //Blocked</sub> |
 | 5057 | HouseDestroyed<sub><br/>Returns true if the house is destroyed</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean //Destroyed</sub> |
 | 7000+ | HouseFlagPoint<sub><br/>Returns House Flag Point of specified house or KMPoint(0,0) if aHouseId is invalid</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>TKMPoint //Flag Point</sub> |
+| 12982 | HouseGetAllUnitsIn<sub><br/>Returns an array with IDs for all the units in the specified house</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>array of Integer //Array of unit IDs</sub> |
 | 5057 | HouseHasOccupant<sub><br/>Returns true if the specified house currently has an occupant</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean //Has occupant</sub> |
 | 5345 | HouseIsComplete<sub><br/>Returns true if the specified house is fully built</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | 5057 | HouseOwner<sub><br/>Returns the owner of the specified house or -1 if House ID invalid</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer //Player ID</sub> |
@@ -152,12 +153,8 @@ Dynamic scripts usefull info:
 | 6287 | MarketToWare<sub><br/>Returns type of ToWare in specified market, or -1 if no ware is selected</sub> | <sub>**aMarketID**: Integer;</sub> | <sub>Integer //Ware type</sub> |
 | 6216 | MarketValue<sub><br/>Returns the relative market value of the specified resource type,<br/>which is a rough indication of the cost to produce that resource.<br/>These values are constant within one KaM Remake release, but may change in future KaM Remake releases.<br/>The TradeRatio is calculated as: MarketLossFactor * MarketValue(To) / (MarketValue(From).<br/>If the TradeRatio is >= 1, then the number of From resources required to receive 1 To resource is: Round(TradeRatio).<br/>If the trade ratio is < 1 then the number of To resources received for trading 1 From resource is: Round(1 / TradeRatio)</sub> | <sub>**aRes**: Integer;</sub> | <sub>Single //Value</sub> |
 | 7000+ | MissionAuthor<sub><br/>Returns mission author</sub> | <sub></sub> | <sub>UnicodeString</sub> |
-| 7000+ | MissionBigDesc<sub><br/>Returns mission big description</sub> | <sub></sub> | <sub>UnicodeString</sub> |
-| 7000+ | MissionBigDescLibx<sub><br/>Returns mission big description Libx ID</sub> | <sub></sub> | <sub>Integer</sub> |
 | 7000+ | MissionDifficulty<sub><br/>Returns mission difficulty for current game</sub> | <sub></sub> | <sub>TKMMissionDifficulty</sub> |
 | 7000+ | MissionDifficultyLevels<sub><br/>Returns allowed mission difficulty levels</sub> | <sub></sub> | <sub>TKMMissionDifficultySet</sub> |
-| 7000+ | MissionSmallDesc<sub><br/>Returns mission small description</sub> | <sub></sub> | <sub>UnicodeString</sub> |
-| 7000+ | MissionSmallDescLibx<sub><br/>Returns mission small description Libx ID</sub> | <sub></sub> | <sub>Integer</sub> |
 | 11300 | MissionVersion<sub><br/>Returns mission version</sub> | <sub></sub> | <sub>UnicodeString</sub> |
 | 5057 | PeaceTime<sub><br/>Length of peacetime in ticks (multiplayer)</sub> | <sub></sub> | <sub>Cardinal //Ticks (~10 per second)</sub> |
 | 5057 | PlayerAllianceCheck<sub><br/>Check how player 1 feels towards player 2 (order matters).<br/>Returns true for ally, false for enemy</sub> | <sub>**aPlayer1**: Byte; <br/> **aPlayer2**: Byte;</sub> | <sub>Boolean //Allied</sub> |
@@ -201,6 +198,7 @@ Dynamic scripts usefull info:
 | 7000+ | UnitHPMax<sub><br/>Returns max hitpoints for specified unit or -1 if Unit ID invalid</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //HitPoints</sub> |
 | 5057 | UnitHunger<sub><br/>Returns the hunger level of the specified unit as number of ticks until death or -1 if Unit ID invalid</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //Hunger level</sub> |
 | 6523 | UnitIdle<sub><br/>Returns true if specified unit is idle (has no orders/action)</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Boolean //Idle</sub> |
+| 12982 | UnitInHouse<sub><br/>Returns HouseID where specified Unit is placed or -1 if Unit not found or Unit is not in any house</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //HouseId, where unit is placed</sub> |
 | 5057 | UnitLowHunger<sub><br/>Gives the hunger level when a unit will try to eat in ticks until death</sub> | <sub></sub> | <sub>Integer //Hunger in ticks</sub> |
 | 5057 | UnitMaxHunger<sub><br/>Gives the maximum hunger level a unit can have in ticks until death</sub> | <sub></sub> | <sub>Integer //Hunger in ticks</sub> |
 | 5057 | UnitOwner<sub><br/>Returns the owner of the specified unit or -1 if Unit ID invalid</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //Player ID</sub> |
