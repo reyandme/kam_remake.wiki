@@ -85,7 +85,8 @@ Dynamic scripts usefull info:
 | 5057 | HouseDestroyed<sub><br/>Returns true if the house is destroyed</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean //Destroyed</sub> |
 | 7000+ | HouseFlagPoint<sub><br/>Returns House Flag Point of specified house or KMPoint(0,0) if aHouseId is invalid</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>TKMPoint //Flag Point</sub> |
 | 12982 | HouseGetAllUnitsIn<sub><br/>Returns an array with IDs for all the units in the specified house</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>array of Integer //Array of unit IDs</sub> |
-| 5057 | HouseHasOccupant<sub><br/>Returns true if the specified house currently has an occupant</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean //Has occupant</sub> |
+| 5057 | HouseHasOccupant<sub><br/>@Deprecated<br/>Returns true if the specified house currently has a worker</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean //Has worker</sub> |
+| 13050 | HouseHasWorker<sub><br/>Returns true if the specified house currently has a worker</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean //Has worker</sub> |
 | 5345 | HouseIsComplete<sub><br/>Returns true if the specified house is fully built</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | 5057 | HouseOwner<sub><br/>Returns the owner of the specified house or -1 if House ID invalid</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer //Player ID</sub> |
 | 7000+ | HousePosition<sub><br/>Returns the Entrance Point of the specified house or (-1;-1) point if House ID invalid</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>TKMPoint //TKMPoint</sub> |
@@ -99,7 +100,8 @@ Dynamic scripts usefull info:
 | 5057 | HouseType<sub><br/>Returns the type of the specified house</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer //House type</sub> |
 | 6284 | HouseTypeMaxHealth<sub><br/>Returns max health of the specified house type</sub> | <sub>**aHouseType**: Integer;</sub> | <sub>Word //Max health</sub> |
 | 6001 | HouseTypeName<sub><br/>Returns the the translated name of the specified house type.<br/>Note: To ensure multiplayer consistency the name is returned as a number encoded within a markup which is<br/>decoded on output, not the actual translated text.<br/>Therefore string operations like LowerCase will not work.</sub> | <sub>**aHouseType**: Byte;</sub> | <sub>AnsiString //House type name</sub> |
-| 5345 | HouseTypeToOccupantType<sub><br/>Returns the type of unit that should occupy the specified type of house, or -1 if no unit should occupy it.</sub> | <sub>**aHouseType**: Integer;</sub> | <sub>Integer //Unit type</sub> |
+| 5345 | HouseTypeToOccupantType<sub><br/>@Deprecated<br/>Returns the type of unit that should work in the specified type of house, or -1 if no unit should work in it.</sub> | <sub>**aHouseType**: Integer;</sub> | <sub>Integer //Unit type</sub> |
+| 13050 | HouseTypeToWorkerType<sub><br/>Returns the type of unit that should occupy the specified type of house, or -1 if no unit should occupy it.</sub> | <sub>**aHouseType**: Integer;</sub> | <sub>Integer //Unit type</sub> |
 | 6220 | HouseUnlocked<sub><br/>Returns true if the specified player can build the specified house type (unlocked and allowed).</sub> | <sub>**aPlayer**: Word; <br/> **aHouseType**: Word;</sub> | <sub>Boolean //House unlocked</sub> |
 | 5099 | HouseWareBlocked<sub><br/>Returns true if the specified ware in the specified storehouse or barracks is blocked</sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: Integer;</sub> | <sub>Boolean //Ware blocked</sub> |
 | 12600 | HouseWareBlockedTakeOut<sub><br/>Returns true if the specified ware in the specified storehouse or barracks is blocked for taking out (yellow triangle)</sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: Integer;</sub> | <sub>Boolean //Ware blocked for taking out</sub> |
