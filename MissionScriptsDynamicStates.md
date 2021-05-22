@@ -196,13 +196,13 @@ Dynamic scripts usefull info:
 | 5057 | <a id="UnitDead">UnitDead</a><sub><br/>Returns true if the unit is dead</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Boolean //Dead</sub> |
 | 5165 | <a id="UnitDirection">UnitDirection</a><sub><br/>Returns the direction the specified unit is facing</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //Direction (0..7)</sub> |
 | 7000+ | <a id="UnitDismissable">UnitDismissable</a><sub><br/>Returns the 'Dismissable' status of specified unit</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Boolean //is unit dismissable</sub> |
-| 5997 | <a id="UnitHome">UnitHome</a><sub><br/>Returns the ID of the house which is the home of the specified unit or -1 if the unit does not have a home</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //House ID</sub> |
+| 5997 | <a id="UnitHome">UnitHome</a><sub><br/>Returns the ID of the house which is the home of the specified unit (house where he works) or -1 if the unit does not have a home</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //House ID</sub> |
 | 7000+ | <a id="UnitHPCurrent">UnitHPCurrent</a><sub><br/>Returns current hitpoints for specified unit or -1 if Unit ID invalid</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //HitPoints</sub> |
 | 7000+ | <a id="UnitHPInvulnerable">UnitHPInvulnerable</a><sub><br/>See if unit is invulnerable</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Boolean //true or false</sub> |
 | 7000+ | <a id="UnitHPMax">UnitHPMax</a><sub><br/>Returns max hitpoints for specified unit or -1 if Unit ID invalid</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //HitPoints</sub> |
 | 5057 | <a id="UnitHunger">UnitHunger</a><sub><br/>Returns the hunger level of the specified unit as number of ticks until death or -1 if Unit ID invalid</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //Hunger level</sub> |
 | 6523 | <a id="UnitIdle">UnitIdle</a><sub><br/>Returns true if specified unit is idle (has no orders/action)</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Boolean //Idle</sub> |
-| 12982 | <a id="UnitInHouse">UnitInHouse</a><sub><br/>Returns HouseID where specified Unit is placed or -1 if Unit not found or Unit is not in any house</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //HouseId, where unit is placed</sub> |
+| 12982 | <a id="UnitInHouse">UnitInHouse</a><sub><br/>Returns HouseID where specified Unit is now, at this particular moment, or -1 if Unit not found or Unit is not in any house</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //HouseId, where unit is placed</sub> |
 | 5057 | <a id="UnitLowHunger">UnitLowHunger</a><sub><br/>Gives the hunger level when a unit will try to eat in ticks until death</sub> | <sub></sub> | <sub>Integer //Hunger in ticks</sub> |
 | 5057 | <a id="UnitMaxHunger">UnitMaxHunger</a><sub><br/>Gives the maximum hunger level a unit can have in ticks until death</sub> | <sub></sub> | <sub>Integer //Hunger in ticks</sub> |
 | 5057 | <a id="UnitOwner">UnitOwner</a><sub><br/>Returns the owner of the specified unit or -1 if Unit ID invalid</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer //Player ID</sub> |
