@@ -105,7 +105,7 @@ Build is made bat scripts, placed in the `\bat\` directory
 @SET ScriptingEditorDir_LOCAL=C:\Repositories\ScriptingEditor
 
 @REM Path to KMR older version, f.e. r6720 or other Beta version
-@SET KMRPrevVersionDir_LOCAL=С:\Пames\KaM Remake r6720
+@SET KMRPrevVersionDir_LOCAL=С:\Games\KaM Remake r6720
 
 @REM Path to folder with KMR videos
 @SET KMRVideosDir_LOCAL=C:\KMR_Videos\
