@@ -51,7 +51,7 @@ Optional (can be ignored or skipped with conditional switches):
 
 ### Instructions for project build, creating installation exe file
 
-Build is made bat scripts, placed in the `/bat/` directory
+Build is made bat scripts, placed in the `\bat\` directory
 
 #### Pre-requirements
 
