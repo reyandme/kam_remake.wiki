@@ -122,4 +122,5 @@ Build is made bat scripts, placed in the `\bat\` directory
 @SET BuildFullDir_LOCAL=C:\KaM_Remake Beta
 ```
 
-To build installation exe file you will need to run `\bat\make_beta_and_installer.bat` and wait till the message that InnoSetup Compilation is complete. It could take up to 5-10 minutes.
+To build installation exe file you will need to run `\bat\make_beta_and_installer.bat` (in your `kam_remake` repository). It could take up to 5-10 minutes. At the end there should be a message that InnoSetup Compilation is complete. 
+If you did not get this message that means installation fails. You will see what was the last step and check details in the corresponding log file
