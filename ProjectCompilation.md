@@ -65,7 +65,8 @@ Build is made bat scripts, placed in the `\bat\` directory
 * KaM Remake video files (renamed original videos). Could be taken from any released beta version
 * KaM Remake older versions, f.e. r6720
 
-1. Clone `kam_remake_maps` repository [kam_remake_maps](https://github.com/reyandme/kam_remake_maps) to some folder on you hard drive
+1. Clone [kam_remake](https://github.com/reyandme/kam_remake) repository to some folder on you hard drive
+1. Clone [kam_remake_maps](https://github.com/reyandme/kam_remake_maps) repository to some folder on you hard drive
 1. Clone `ScriptingEditor` repository to some folder on you hard drive, if you have access to it. Otherwise skip this step
 1. Clone `kam_remake_private` repository to some folder on you hard drive, if you have access to it. Otherwise skip this step
 1. Create file `\bat\rsvars_local.bat` in the project directory and set variables in it:
@@ -116,3 +117,5 @@ Build is made bat scripts, placed in the `\bat\` directory
 @REM Path to the folder, where new build will be made
 @SET BuildFullDir_LOCAL=C:\KaM_Remake Beta
 ```
+
+To build installation exe file you will need to run 
