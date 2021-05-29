@@ -68,7 +68,7 @@ Build is made bat scripts, placed in the `\bat\` directory
 1. Clone `kam_remake_maps` repository [kam_remake_maps](https://github.com/reyandme/kam_remake_maps) to some folder on you hard drive
 1. Clone `ScriptingEditor` repository to some folder on you hard drive, if you have access to it. Otherwise skip this step
 1. Clone `kam_remake_private` repository to some folder on you hard drive, if you have access to it. Otherwise skip this step
-1. Create file `\bat\rsvars_local.bat` in the project directory and set local variables:
+1. Create file `\bat\rsvars_local.bat` in the project directory and set variables in it:
 
 ```
 @REM Variable which ensures this script (rsvars_local.bat) was called
