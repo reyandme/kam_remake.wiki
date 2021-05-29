@@ -49,6 +49,9 @@ Optional (can be ignored or skipped with conditional switches):
 * Now you can open KaM_Remake.lpi and compile project
 
 
+***
+
+
 ### Instructions for project build, creating installation exe file
 
 Build is made bat scripts, placed in the `\bat\` directory
@@ -70,6 +73,7 @@ Build is made bat scripts, placed in the `\bat\` directory
 1. Clone `ScriptingEditor` repository to some folder on you hard drive, if you have access to it. Otherwise skip this step
 1. Clone `kam_remake_private` repository to some folder on you hard drive, if you have access to it. Otherwise skip this step
 1. Create file `\bat\rsvars_local.bat` in the project directory and set variables in it:
+
 
 ```
 @REM Variable which ensures this script (rsvars_local.bat) was called
@@ -118,4 +122,4 @@ Build is made bat scripts, placed in the `\bat\` directory
 @SET BuildFullDir_LOCAL=C:\KaM_Remake Beta
 ```
 
-To build installation exe file you will need to run 
+To build installation exe file you will need to run `\bat\make_beta_and_installer.bat` and wait till the message that InnoSetup Compilation is complete. It could take up to 5-10 minutes.
