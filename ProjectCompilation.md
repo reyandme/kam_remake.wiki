@@ -41,7 +41,9 @@ Optional (can be ignored or skipped with conditional switches):
    * This will make Delphi skip all the code within `USE_VIRTUAL_TREEVIEW` clauses.
    * If you have VirtualTreeView installed - skip this step.
    * If you want to install it check [official website](https://www.jam-software.com/virtual-treeview) and their [github repo](https://github.com/JAM-Software/Virtual-TreeView)
-1. Now you can open ".\KaM Remake.groupproj" (if you have Delphi XE+) project and compile the project and/or its utility tools. Or ".\KaM Remake.dpr" if you have older Delphi version.
+1. Now you can open ".\KaM Remake.groupproj" (if you have Delphi XE+) project and compile the project and/or its utility tools. Or ".\KaM Remake.dpr" if you have older Delphi version. <br /> 
+If you open ".\KaM Remake.groupproj" there will be 2 projects with the name `KaM_Remake.exe`. Second in the list used for not full project compilation (faster version) and should be used cautionaly to avoid unexpected results due to not full recompilation of the sources. <br />
+So make sure you select first `KaM_Remake.exe` project in the projects list on the very first compilation (just double click on it). 
 
 #### Project compilation on Lazarus details 
 * Download Lazarus version 2.0.6 **32-bit** or higher with FPC (free pascal compiler) 3.2.0 or higher. Latest Lazarus version could be found at [Lazarus snapshot repository](https://sourceforge.net/projects/lazarus-snapshots/)
