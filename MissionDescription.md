@@ -44,6 +44,9 @@ Twenty Seven
 Author
 Map Author
 
+Version
+v2.0
+
 SmallDesc
 Story about faith and honor
 
