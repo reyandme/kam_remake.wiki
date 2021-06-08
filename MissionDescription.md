@@ -5,6 +5,9 @@
 ##### `Author`
 Text string. Author(s) of the map.
 
+##### `Version`
+Text string. Version of the map.
+
 ##### `BigDesc`
 Text string. Large description shown in SingleMap menu when player chooses the map
 
