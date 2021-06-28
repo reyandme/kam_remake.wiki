@@ -1,7 +1,11 @@
 # Tutorial
 This is a quick guide to help you get started with dynamic scripts.
 
-First you need a nice enviroment to edit your scripts. We don't have a fancy IDE (yet), but Notepad++ is a nice text editor with syntax highlighting that I'd highly recommend:
+## Tools
+
+### Notepad++
+
+First you need a nice environment to edit your scripts. We don't have a fancy IDE (yet), but Notepad++ is a nice text editor with syntax highlighting that I'd highly recommend:
 
 http://notepad-plus-plus.org/
 
@@ -38,6 +42,7 @@ Check trailing double-quotes for both path and "$(FULL_CURRENT_PATH)". They are 
 * press 'Run'
 * Script validator window opens with ready validation result!
 
+### VS Code
 
 There is also autocomplete plugin for Visual Studio Code users, provided by @RandomLyrics.
 [Usage example](https://i.imgur.com/NNsmoF3.gif)
@@ -67,6 +72,8 @@ Installation instructions:
 * Done. Try typing snippets in your script like presented on .gif above :)
 
 You should also know how to use the Script Validator. Run ScriptValidator.exe from the main KaM Remake folder. Browse to a script file and click validate. It will show you any warnings/errors about the script, which saves you from restarting the mission just to check for minor errors in the script.
+
+## Writing
 
 Next, lets write your first script!
  * Make a new map in the KaM Remake editor, give player 1 a storehouse, some supplies and serfs/labourers, and save it in singleplayer as "Hello World".
