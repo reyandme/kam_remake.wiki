@@ -21,7 +21,7 @@ Also supported directives are:
 {$ENDIF} //End of IFDEF directive block
 ```
 ```
-{$IDNDEF some_var} //Check if some_var was not previously defined with DEFINE directive
+{$IFNDEF some_var} //Check if some_var was not previously defined with DEFINE directive
 ...
 //code to include if some_var is not defined
 ...
