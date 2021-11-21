@@ -31,3 +31,25 @@ Also supported directives are:
 ...
 {$ENDIF} //End of IFNDEF block
 ```
+
+### Using procedural types
+working example:
+```
+type TProcEvt = procedure;
+
+procedure tst;
+begin
+  Actions.ShowMsg(-1, 'Tst');
+end;
+
+procedure TryCallbck(p: TProcEvt);
+begin
+  p();
+end;
+
+procedure OnMissionStart();
+begin
+  TryCallbck(@tst); // Use @ to call with a pointer to procedure tst
+end;
+```
+script shows 'Tst' message
