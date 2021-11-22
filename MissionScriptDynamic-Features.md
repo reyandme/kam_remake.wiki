@@ -2,7 +2,7 @@
 
 Its possible to include other scripts into main script with 
 
-`{$INCLUDE other.script}` directive.
+`{$INCLUDE other.script}` or `{$I other.script}` directive.
 
 Included script also can have nested inclusion.
 
