@@ -23,6 +23,7 @@ Run `TranslationManager.exe` from the main KaM Remake folder and select your cam
 ##### Audio
 Place the mission briefing audio as MP3 files in each mission folder, for example `Campaigns\My Campaign\MYC01\MYC01.eng.mp3`. You can provide the audio in any language by using the appropriate language code instead of eng.
 
+##### Shared audio files
 In campaign mission you can play sounds via dynamic scripts. Campaigns allow you to use shared audio files. It will reduce overall campaign size if you use same sounds in the different campaign missions.
 
 Shared sound files should be placed in the 'Sounds' subfolder of the main campaign folder, with XYZ campaign prefix in the file name (f.e. `Campaigns\The Shattered Kingdom\Sounds\TSK.waterfall.ogg`).
@@ -66,3 +67,12 @@ hand 3: Greedy King
 Campaign missions could use dynamic scripts, as an every other mission. But you can save some data, f.e. related to campaign progress, which will be accesible in the script of every mission. 
 
 More info read here: [Global campaign data](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamic#global-campaign-data)
+
+##### Campaign shared scripts
+Other usefull scripting feature is ability to use **shared scripts**, which is similar to shared sounds feature.
+
+Mission script can include other scripts with `{$INCLUDE other.script}` directive (more info here: [Advanced mission scripts features](https://github.com/reyandme/kam_remake/wiki/MissionScriptDynamic-Features))
+
+You can place some utility or other often used script in the `Campaigns\My Campaign name\Scripts\utils.script`. Then you can include it in every campaign mission via `{$INCLUDE utils.script}` directive. 
+
+Scripts inside campaign mission folder override shared scripts with the same name in the `Campaigns\My Campaign name\Scripts` folder, so f.e. if you have `Campaigns\My Campaign name\Scripts\utils.script` and also `Campaigns\My Campaign name\MCN01\utils.script` then the latter will be included, if you add `{$INCLUDE utils.script}` line into the `Campaigns\My Campaign name\MCN01\MCN01.script`
