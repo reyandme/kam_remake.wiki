@@ -59,4 +59,10 @@ when 1st hand is human player, and 2 others are AI's then in the game they will 
 ```
 hand 1: You (Hero)
 hand 2: Kind prince
-hand 3: Greedy King```
+hand 3: Greedy King
+```
+
+#### Campaign global script data
+Campaign missions could use dynamic scripts, as an every other mission. But you can save some data, f.e. related to campaign progress, which will be accesible in the script of every mission. 
+
+More info read here: [Global campaign data](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamic#global-campaign-data)
