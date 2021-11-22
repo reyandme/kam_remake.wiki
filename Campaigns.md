@@ -23,6 +23,12 @@ Run `TranslationManager.exe` from the main KaM Remake folder and select your cam
 ##### Audio
 Place the mission briefing audio as MP3 files in each mission folder, for example `Campaigns\My Campaign\MYC01\MYC01.eng.mp3`. You can provide the audio in any language by using the appropriate language code instead of eng.
 
+In campaign mission you can play sounds via dynamic scripts. Campaigns allow you to use shared audio files. It will reduce overall campaign size if you use same sounds in the different campaign missions.
+
+Shared sound files should be placed in the 'Sounds' subfolder of the main campaign folder, with XYZ campaign prefix in the file name (f.e. `Campaigns\The Shattered Kingdom\Sounds\TSK.waterfall.ogg`).
+
+F.e. if you want to play sound via script command `Actions.PlayOgg(0, 'waterfall', 1)` called in the `TSK01.script` of the TSK01 mission, then script engine will try to play `Campaigns\The Shattered Kingdom\TSK01\TSK01.waterfall.ogg` audio file, and if it does not exist then it will try to play  `Campaigns\The Shattered Kingdom\Sounds\TSK.waterfall.ogg`
+
 #### Campaign texts 
 Campaign texts could be set in text.eng.libx, as said above.
 List of special IDs:
