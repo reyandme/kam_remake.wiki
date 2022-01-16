@@ -12,8 +12,8 @@ This instruction explains how to compile a working project.
  * Original "Knights and Merchants: The Peasants Rebellion" data files
 
 Optional (can be ignored or skipped with conditional switches):
- * madExcept installed
- * OpenAL drivers installed
+ * [madExcept(http://madshi.net/) installed
+ * OpenAL drivers installed (you already should have it, if sound in the Remake works for you)
 
 #### Walkthrough
 
