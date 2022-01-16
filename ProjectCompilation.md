@@ -28,15 +28,15 @@ Optional (can be ignored or skipped with conditional switches):
    * This authentication unit makes it harder for someone to join a multiplayer game using an unofficial client that they compiled themselves.
    * If you somehow have our private network authentication unit (or you wrote your own) then you can skip this step.
 1. Copy all the `*`.rx files from `".\data\gfx\res\"` to `".\SpriteResource\"` folder.
+1. If you don't have madExcept installed (it's free for non-commercial use), then open ".\KaM Remake.inc" file with Notepad and place a dot like so `"{.$DEFINE USE_MAD_EXCEPT}"`.
+   * This will make Delphi skip all the code within `USE_MAD_EXCEPT` clauses.
+   * If you have madExcept installed - skip this step.
+   * If you want to install it check [official website](http://madshi.net/)
 1. Use RXXPacker util to generate RXX files. This will convert sprites to the format that we use in the Remake.
    * Launch the Delphi/Lazarus and open ".\Utils\RXXPacker\RXXPacker.dpr" project.
    * Compile and launch the project.
    * Make sure all available items are selected, then press "Pack to RXX file".
    * The program will work on it silently. When it's done, all rx* files on the list will be deselected, and label above the button will change to "XXX ms".
-1. If you don't have madExcept installed (it's free for non-commercial use), then open ".\KaM Remake.inc" file with Notepad and place a dot like so `"{.$DEFINE USE_MAD_EXCEPT}"`.
-   * This will make Delphi skip all the code within `USE_MAD_EXCEPT` clauses.
-   * If you have madExcept installed - skip this step.
-   * If you want to install it check [official website](http://madshi.net/)
 1. If you don't have VirtualTreeView installed, then open ".\KaM Remake.inc" file with Notepad and place a dot like so `"{.$DEFINE USE_VIRTUAL_TREEVIEW}"`.
    * This will make Delphi skip all the code within `USE_VIRTUAL_TREEVIEW` clauses.
    * If you have VirtualTreeView installed - skip this step.
