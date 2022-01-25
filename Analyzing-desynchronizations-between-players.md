@@ -21,3 +21,4 @@ To export player command from replay, you can use:
 Export data -> 
 - Random checks
 - GIC from rpl
+Those events can also be logged (see: F11 -> Logs)
