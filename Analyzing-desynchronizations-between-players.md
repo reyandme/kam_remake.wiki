@@ -39,3 +39,23 @@ Export data ->
 - GIC from rpl
 
 Those events can also be logged (see: F11 -> Logs)
+
+## Check both replays for which commands were issued
+
+After exporting data, you can see what kind of commands were issued:
+```
+[gicTempDoNothing]
+ 17403 1244675611 40h 03h 0 0 0 0 0 0 0 0 0 0 0 0 
+[gicGameAutoSave]
+ 17403 0 2Fh 03h 236 81 145 120 251 195 229 64 0 0 0 0 
+[gicGamePlayerChange]
+ 17406 0 36h 00h 3 0 0 0 0 0 0 0 0 0 0 0 
+[gicGamePlayerChange]
+ 17406 0 36h 00h 75 105 110 103 104 116 115 32 68 122 97 112 
+```
+Now we need to check, what happened right before the tick mentioned on screenshot:
+
+![](https://i.imgur.com/gMj0LTX.png)
+
+In this example, gicGameAutoSave was the command issued on tick 17403.
+So, it is likely that this command was not issued by player who had the crash report.
