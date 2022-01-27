@@ -48,7 +48,7 @@ Dynamic scripts usefull info:
 
 | Ver<br/>sion | Event description | Parameters<br/>and types |
 | ------- | ------------------------------------ | -------------- |
-| 6570 | <a id="OnBeacon">OnBeacon</a><sub><br/>Occurs when a player places a beacon on the map.</sub> | <sub>**aPlayer**: Integer; <br/> **aX**: Word; <br/> **aY**: Word;</sub> |
+| 6570 | <a id="OnBeacon">OnBeacon</a><sub><br/>Occurs when a player places a beacon on the map.</sub> | <sub>**aPlayer**: Integer; <br/> **aX**: Integer; <br/> **aY**: Integer;</sub> |
 | 7000+ | <a id="OnFieldBuilt">OnFieldBuilt</a><sub><br/>Occurs when player built a field.</sub> | <sub>**aPlayer**: Integer; <br/> **aX**: Word; <br/> **aY**: Word;</sub> |
 | 11000 | <a id="OnGameSpeedChanged">OnGameSpeedChanged</a><sub><br/>Occurs when game speed was changed</sub> | <sub>**aSpeed**: Single;</sub> |
 | 11200 | <a id="OnGroupBeforeOrderSplit">OnGroupBeforeOrderSplit</a><sub><br/>Occurs right before the group gets order to split.<br/>Split parameters could be altered by script and returned to the game to be used there<br/>aNewType: new group leader unit type<br/>aNewCnt: new group members count<br/>aMixed: is new group can have the only unit type or a could have any unit type from original group</sub> | <sub>**aGroup**: Integer; //_group ID, which got split order_ <br/> **var aNewType**: TKMUnitType; <br/> **var aNewCnt**: Integer; <br/> **var aMixed**: Boolean;</sub> |
