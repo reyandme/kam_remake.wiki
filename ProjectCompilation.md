@@ -31,7 +31,7 @@ Optional (can be ignored or skipped with conditional switches):
    * This will make Delphi skip all the code within `USE_MAD_EXCEPT` clauses.
    * If you have madExcept installed - skip this step.
    * If you want to install it check [official website](http://madshi.net/)
-1. If you don't have access to the private repo with sprites: Copy all .rxx files from your Remake installation (use newest possible version - usually, beta from Discord) from data\Sprites directory.
+1. If you don't have access to the private repo with sprites: Copy all files from data\Sprites in your Remake installation to data\Sprites directory. Use newest possible version - usually, beta from Discord will be fine.
 1. If you have access to the private repo with sprites: Use RXXPacker util to generate RXX files. This will convert sprites to the format that we use in the Remake.
    * Copy all the `*`.rx files from `".\data\gfx\res\"` to `".\SpriteResource\"` folder.
    * Launch the Delphi/Lazarus and open ".\Utils\RXXPacker\RXXPacker.dpr" project.
