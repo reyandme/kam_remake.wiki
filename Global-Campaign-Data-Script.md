@@ -1,6 +1,8 @@
 ### Global campaign data
 This feature allows you to store data between missions in a campaign. 
-First you have to declare global TKMCampaignData type. You can do it 2 ways:
+First you have to declare global TKMCampaignData type. 
+
+You can do it in two ways:
 #### Using campaigndata.script
 Create a file in your campaign folder `campaigndata.script`. In that file you must put the definition of the data you want to store. We recommend using a record so you can easily add more data in the future. Here is an example `campaigndata.script`:
 
@@ -37,6 +39,8 @@ var CampaignData: TKMCampaignData;
 `{$INCLUDE campdata.script}`. It will be included from the shared scripts directory `Campaigns\The Shattered Kingdom\Scripts\`.
 
 In every mission script, where CampaignData variable is used you have to include `campdata.script` by by adding `{$INCLUDE campdata.script}`.
+
+***
 
 The data can then be accessed and modified with the global variable `CampaignData` (the type is TKMCampaignData), for example: `CampaignData.Mission1.TimeOfVictory`. The data is stored in the user's campaign progress file (Saves\Campaigns.dat).
  * The data will be loaded when a campaign mission is started, and saved whenever the user exits, regardless of whether they won the mission. This allows you to record information about failed attempts. If you only want to record data when the user wins the mission, you should only save data into the global variable `CampaignData` within the event `OnPlayerVictory`.
