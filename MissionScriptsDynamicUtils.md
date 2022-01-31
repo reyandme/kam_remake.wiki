@@ -27,6 +27,70 @@ Dynamic scripts usefull info:
 * [Mission Scripts Advanced Features](https://github.com/reyandme/kam_remake/wiki/MissionScriptDynamic-Features)
 <br />
 
+
+***
+
+* <a href="#AbsI">AbsI</a>
+* <a href="#AbsS">AbsS</a>
+* <a href="#ArrayElementCount">ArrayElementCount</a>
+* <a href="#ArrayElementCountB">ArrayElementCountB</a>
+* <a href="#ArrayElementCountI">ArrayElementCountI</a>
+* <a href="#ArrayElementCountS">ArrayElementCountS</a>
+* <a href="#ArrayHasElement">ArrayHasElement</a>
+* <a href="#ArrayHasElementB">ArrayHasElementB</a>
+* <a href="#ArrayHasElementI">ArrayHasElementI</a>
+* <a href="#ArrayHasElementS">ArrayHasElementS</a>
+* <a href="#ArrayRemoveIndexI">ArrayRemoveIndexI</a>
+* <a href="#ArrayRemoveIndexS">ArrayRemoveIndexS</a>
+* <a href="#BoolToStr">BoolToStr</a>
+* <a href="#CeilTo">CeilTo</a>
+* <a href="#ColorBrightness">ColorBrightness</a>
+* <a href="#CompareString">CompareString</a>
+* <a href="#CompareText">CompareText</a>
+* <a href="#CopyString">CopyString</a>
+* <a href="#DeleteString">DeleteString</a>
+* <a href="#EnsureRangeI">EnsureRangeI</a>
+* <a href="#EnsureRangeS">EnsureRangeS</a>
+* <a href="#FloorTo">FloorTo</a>
+* <a href="#Format">Format</a>
+* <a href="#FormatFloat">FormatFloat</a>
+* <a href="#IfThen">IfThen</a>
+* <a href="#IfThenI">IfThenI</a>
+* <a href="#IfThenS">IfThenS</a>
+* <a href="#InAreaI">InAreaI</a>
+* <a href="#InAreaS">InAreaS</a>
+* <a href="#InRangeI">InRangeI</a>
+* <a href="#InRangeS">InRangeS</a>
+* <a href="#InsertString">InsertString</a>
+* <a href="#KMPoint">KMPoint</a>
+* <a href="#LowerCase">LowerCase</a>
+* <a href="#MaxI">MaxI</a>
+* <a href="#MaxInArrayI">MaxInArrayI</a>
+* <a href="#MaxInArrayS">MaxInArrayS</a>
+* <a href="#MaxS">MaxS</a>
+* <a href="#MinI">MinI</a>
+* <a href="#MinInArrayI">MinInArrayI</a>
+* <a href="#MinInArrayS">MinInArrayS</a>
+* <a href="#MinS">MinS</a>
+* <a href="#MoveString">MoveString</a>
+* <a href="#Pos">Pos</a>
+* <a href="#Power">Power</a>
+* <a href="#RandomRangeI">RandomRangeI</a>
+* <a href="#RGBDecToBGRHex">RGBDecToBGRHex</a>
+* <a href="#RGBToBGRHex">RGBToBGRHex</a>
+* <a href="#RoundTo">RoundTo</a>
+* <a href="#Sqr">Sqr</a>
+* <a href="#StringReplace">StringReplace</a>
+* <a href="#SumI">SumI</a>
+* <a href="#SumS">SumS</a>
+* <a href="#TimeToString">TimeToString</a>
+* <a href="#TimeToTick">TimeToTick</a>
+* <a href="#Trim">Trim</a>
+* <a href="#TrimLeft">TrimLeft</a>
+* <a href="#TrimRight">TrimRight</a>
+* <a href="#TruncTo">TruncTo</a>
+* <a href="#UpperCase">UpperCase</a>
+
 | Ver<br/>sion | Utility function<br/> description | Parameters<br/>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
 | 7000+ | <a id="AbsI">AbsI</a><sub><br/>Returns absolute value of specified integer</sub> | <sub>**aValue**: Integer;</sub> | <sub>Integer</sub> |

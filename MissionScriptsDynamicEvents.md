@@ -46,6 +46,53 @@ Dynamic scripts usefull info:
 * [Mission Scripts Advanced Features](https://github.com/reyandme/kam_remake/wiki/MissionScriptDynamic-Features)
 <br />
 
+
+***
+
+* <a href="#OnBeacon">OnBeacon</a>
+* <a href="#OnFieldBuilt">OnFieldBuilt</a>
+* <a href="#OnGameSpeedChanged">OnGameSpeedChanged</a>
+* <a href="#OnGroupBeforeOrderSplit">OnGroupBeforeOrderSplit</a>
+* <a href="#OnGroupHungry">OnGroupHungry</a>
+* <a href="#OnGroupOrderAttackHouse">OnGroupOrderAttackHouse</a>
+* <a href="#OnGroupOrderAttackUnit">OnGroupOrderAttackUnit</a>
+* <a href="#OnGroupOrderLink">OnGroupOrderLink</a>
+* <a href="#OnGroupOrderMove">OnGroupOrderMove</a>
+* <a href="#OnGroupOrderSplit">OnGroupOrderSplit</a>
+* <a href="#OnHouseAfterDestroyed">OnHouseAfterDestroyed</a>
+* <a href="#OnHouseBuilt">OnHouseBuilt</a>
+* <a href="#OnHouseDamaged">OnHouseDamaged</a>
+* <a href="#OnHouseDestroyed">OnHouseDestroyed</a>
+* <a href="#OnHousePlanDigged">OnHousePlanDigged</a>
+* <a href="#OnHousePlanPlaced">OnHousePlanPlaced</a>
+* <a href="#OnHousePlanRemoved">OnHousePlanRemoved</a>
+* <a href="#OnHouseRepaired">OnHouseRepaired</a>
+* <a href="#OnHouseWareCountChanged">OnHouseWareCountChanged</a>
+* <a href="#OnMarketTrade">OnMarketTrade</a>
+* <a href="#OnMissionStart">OnMissionStart</a>
+* <a href="#OnPeacetimeEnd">OnPeacetimeEnd</a>
+* <a href="#OnPlanFieldPlaced">OnPlanFieldPlaced</a>
+* <a href="#OnPlanFieldRemoved">OnPlanFieldRemoved</a>
+* <a href="#OnPlanRoadDigged">OnPlanRoadDigged</a>
+* <a href="#OnPlanRoadPlaced">OnPlanRoadPlaced</a>
+* <a href="#OnPlanRoadRemoved">OnPlanRoadRemoved</a>
+* <a href="#OnPlanWinefieldDigged">OnPlanWinefieldDigged</a>
+* <a href="#OnPlanWinefieldPlaced">OnPlanWinefieldPlaced</a>
+* <a href="#OnPlanWinefieldRemoved">OnPlanWinefieldRemoved</a>
+* <a href="#OnPlayerDefeated">OnPlayerDefeated</a>
+* <a href="#OnPlayerVictory">OnPlayerVictory</a>
+* <a href="#OnRoadBuilt">OnRoadBuilt</a>
+* <a href="#OnTick">OnTick</a>
+* <a href="#OnUnitAfterDied">OnUnitAfterDied</a>
+* <a href="#OnUnitAttacked">OnUnitAttacked</a>
+* <a href="#OnUnitDied">OnUnitDied</a>
+* <a href="#OnUnitTrained">OnUnitTrained</a>
+* <a href="#OnUnitWounded">OnUnitWounded</a>
+* <a href="#OnWareProduced">OnWareProduced</a>
+* <a href="#OnWarriorEquipped">OnWarriorEquipped</a>
+* <a href="#OnWarriorWalked">OnWarriorWalked</a>
+* <a href="#OnWinefieldBuilt">OnWinefieldBuilt</a>
+
 | Ver<br/>sion | Event description | Parameters<br/>and types |
 | ------- | ------------------------------------ | -------------- |
 | 6570 | <a id="OnBeacon">OnBeacon</a><sub><br/>Occurs when a player places a beacon on the map.</sub> | <sub>**aPlayer**: Integer; <br/> **aX**: Integer; <br/> **aY**: Integer;</sub> |
