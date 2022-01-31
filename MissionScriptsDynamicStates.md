@@ -24,7 +24,6 @@ Dynamic scripts usefull info:
 * [Mission Scripts Lookups](https://github.com/reyandme/kam_remake/wiki/MissionScriptsLookups)
 * [Mission Scripts Custom Console Commands](https://github.com/reyandme/kam_remake/wiki/Mission-Scripts-Custom-Console-Commands)
 * [Mission Scripts Advanced Features](https://github.com/reyandme/kam_remake/wiki/MissionScriptDynamic-Features)
-<br />
 
 
 ***
@@ -217,6 +216,7 @@ Dynamic scripts usefull info:
 * <a href="#UnitUnlocked">UnitUnlocked</a>
 * <a href="#WareTypeName">WareTypeName</a>
 * <a href="#WarriorInFight">WarriorInFight</a>
+<br />
 
 | Ver<br/>sion | State description | Parameters<br/>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |

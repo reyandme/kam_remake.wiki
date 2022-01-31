@@ -44,7 +44,6 @@ Dynamic scripts usefull info:
 * [Mission Scripts Lookups](https://github.com/reyandme/kam_remake/wiki/MissionScriptsLookups)
 * [Mission Scripts Custom Console Commands](https://github.com/reyandme/kam_remake/wiki/Mission-Scripts-Custom-Console-Commands)
 * [Mission Scripts Advanced Features](https://github.com/reyandme/kam_remake/wiki/MissionScriptDynamic-Features)
-<br />
 
 
 ***
@@ -92,6 +91,7 @@ Dynamic scripts usefull info:
 * <a href="#OnWarriorEquipped">OnWarriorEquipped</a>
 * <a href="#OnWarriorWalked">OnWarriorWalked</a>
 * <a href="#OnWinefieldBuilt">OnWinefieldBuilt</a>
+<br />
 
 | Ver<br/>sion | Event description | Parameters<br/>and types |
 | ------- | ------------------------------------ | -------------- |

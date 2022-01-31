@@ -26,7 +26,6 @@ Dynamic scripts usefull info:
 * [Mission Scripts Lookups](https://github.com/reyandme/kam_remake/wiki/MissionScriptsLookups)
 * [Mission Scripts Custom Console Commands](https://github.com/reyandme/kam_remake/wiki/Mission-Scripts-Custom-Console-Commands)
 * [Mission Scripts Advanced Features](https://github.com/reyandme/kam_remake/wiki/MissionScriptDynamic-Features)
-<br />
 
 
 ***
@@ -182,6 +181,7 @@ Dynamic scripts usefull info:
 * <a href="#UnitHungerSet">UnitHungerSet</a>
 * <a href="#UnitKill">UnitKill</a>
 * <a href="#UnitOrderWalk">UnitOrderWalk</a>
+<br />
 
 | Ver<br/>sion | Action description | Parameters<br/>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
