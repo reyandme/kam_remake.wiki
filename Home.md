@@ -24,6 +24,7 @@ This is a replica of original Krom's KaM Remake [wiki page](https://github.com/K
     * [Mission Scripts Hints](https://github.com/reyandme/kam_remake/wiki/MissionScriptsHints)<br>
     * [Mission Scripts Lookups](https://github.com/reyandme/kam_remake/wiki/MissionScriptsLookups)<br>
     * [Mission Scripts Lookups (rus)](https://github.com/reyandme/kam_remake/wiki/Mission-Scripts-Lookups-(rus))<br>
+    * [Global Campaign Data Script](https://github.com/reyandme/kam_remake/wiki/Global-Campaign-data-script)<br>
   * [Mission Scripts Static](https://github.com/reyandme/kam_remake/wiki/MissionScriptsStatic)<br>
 * [Modding Graphics](https://github.com/reyandme/kam_remake/wiki/Modding-graphics)<br>
 * [Dynamic Mapping Tutorial](https://github.com/reyandme/kam_remake/wiki/Dynamic-Mapping-Tutorial)<br>
