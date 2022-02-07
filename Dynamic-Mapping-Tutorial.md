@@ -37,7 +37,7 @@ Next step will be create mission script and divide it into variants using if sta
         end;
     end;
 	
-Now, we need to parse maps we would like to include in our variant mission. To parse that map we can use script "mapper.script" you can find [here](https://github.com/reyandme/kam_remake/blob/master/Dynamic%20Mapping%20Tutorial/mapper.script).
+Now, we need to parse maps we would like to include in our variant mission. To parse that map we can use script "mapper.script" you can find [here](https://github.com/reyandme/kam_remake/blob/master/Docs/Dynamic%20Mapping%20Tutorial/mapper.script).
 NOTE: Maps which will be merged should satisfy following conditions:
 1. Human player should be numbered as 1 in game (0 in script)
 1. AI players should be numbered from 2 - X (1 - (X-1) in script)
