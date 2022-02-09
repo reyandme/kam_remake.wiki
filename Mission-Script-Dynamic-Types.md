@@ -80,7 +80,7 @@ TKMArmyType = (
 TKMMissionDifficulty = (mdNone, mdEasy3, mdEasy2, mdEasy1, mdNormal, mdHard1, mdHard2, mdHard3)
 ```
 ```
-TKMMissionDifficultySet = set of TKMMissionDifficulty)
+TKMMissionDifficultySet = set of TKMMissionDifficulty
 ```
 ```
 TKMTileOverlay = (toNone, toDig1, toDig2, toDig3, toDig4, toRoad)
