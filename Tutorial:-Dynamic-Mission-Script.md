@@ -1,4 +1,4 @@
-# Tutorial
+# Dynamic Mission Script Tutorial
 This is a quick guide to help you get started with dynamic scripts.
 
 ## Tools
