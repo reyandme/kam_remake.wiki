@@ -4,6 +4,7 @@
 * [MissionScriptsDynamicStates](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicStates)
 * [MissionScriptsDynamicActions](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicActions)
 * [MissionScriptsDynamicUtils](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicUtils)
+* [MissionScriptsDynamicTypes](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicTypes)
 * [MissionScriptsDynamicTutorial](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicTutorial)
 * [MissionScriptsHints](https://github.com/reyandme/kam_remake/wiki/MissionScriptsHints)
 * [MissionScriptsLookups](https://github.com/reyandme/kam_remake/wiki/MissionScriptsLookups)
