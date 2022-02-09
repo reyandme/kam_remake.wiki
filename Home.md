@@ -15,7 +15,7 @@ This is a replica of original Krom's KaM Remake [wiki page](https://github.com/K
     * [Mission Scripts Dynamic Events](https://github.com/reyandme/kam_remake/wiki/Events:-Dynamic-Mission-Script)<br>
     * [Mission Scripts Dynamic Events (rus)](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicEvents-(rus))<br>
     * [Mission Scripts Dynamic Actions](https://github.com/reyandme/kam_remake/wiki/Actions:-Dynamic-Mission-Script)<br>
-    * [Mission Scripts Dynamic States](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicStates)<br>
+    * [Mission Scripts Dynamic States](https://github.com/reyandme/kam_remake/wiki/States:-Dynamic-Mission-Script)<br>
     * [Mission Scripts Dynamic Utils](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicUtils)<br>
     * [Mission Scripts Dynamic Types](https://github.com/reyandme/kam_remake/wiki/Mission-Scripts-Dynamic-Types)<br>
     * [Mission Scripts Custom Console Commands](https://github.com/reyandme/kam_remake/wiki/Mission-Scripts-Custom-Console-Commands)<br>
