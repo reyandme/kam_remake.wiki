@@ -54,11 +54,11 @@ Above line means that when `PlayerDefeated` event comes from the game, we check 
 ***
 
 #### Other resources
- * **Events list**: [MissionScriptsDynamicEvents](Events:-Dynamic-Mission-Script)
- * **Actions list**: [MissionScriptsDynamicActions](MissionScriptsDynamicActions)
- * **States list**: [MissionScriptsDynamicStates](MissionScriptsDynamicStates)
- * **Utils list**: [MissionScriptsDynamicUtils](MissionScriptsDynamicUtils)
- * **Lookup tables** (unit/house/ware types): [MissionScriptsLookups](MissionScriptsLookups)
- * **Scripting tutorial**: [MissionScriptsDynamicTutorial](MissionScriptsDynamicTutorial)
- * **Scripting hints**: [MissionScriptsHints](MissionScriptsHints)
+ * [Events list](https://github.com/reyandme/kam_remake/wiki/Events:-Dynamic-Mission-Script)
+ * [Actions list](https://github.com/reyandme/kam_remake/wiki/Actions:-Dynamic-Mission-Script)
+ * [States list](https://github.com/reyandme/kam_remake/wiki/States:-Dynamic-Mission-Script)
+ * [Utils list](https://github.com/reyandme/kam_remake/wiki/Utils:-Dynamic-Mission-Script)
+ * [Lookup tables (unit/house/ware types)](https://github.com/reyandme/kam_remake/wiki/Lookup-Tables:-Dynamic-Mission-Script)
+ * [Scripting tutorial](https://github.com/reyandme/kam_remake/wiki/Tutorial:-Dynamic-Mission-Script)
+ * [Scripting hints*](https://github.com/reyandme/kam_remake/wiki/Hints:-Dynamic-Mission-Script)
  * **Language reference**: [Delphi basics](http://www.delphibasics.co.uk/) (note: our scripts don't have all the features of Delphi, but this is still a useful reference)
