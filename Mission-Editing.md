@@ -1,5 +1,5 @@
-* [MissionDescription](https://github.com/reyandme/kam_remake/wiki/MissionDescription)
-* [MissionScriptsDynamic](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamic)
+* [Mission Description](https://github.com/reyandme/kam_remake/wiki/MissionDescription)
+* [Mission Scripts Dynamic](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamic)
   * [Events](https://github.com/reyandme/kam_remake/wiki/Events:-Dynamic-Mission-Script)<br>
   * [Events (rus)](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicEvents-(rus))<br>
   * [Actions](https://github.com/reyandme/kam_remake/wiki/Actions:-Dynamic-Mission-Script)<br>
