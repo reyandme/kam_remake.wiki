@@ -1,4 +1,4 @@
-#### Types
+#### Dynamic Mission Script Types
 
 
 There are several KMR types that could be used in the Mission Dynamic scripts and that are required for some [Actions](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicActions) or [Events](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamicEvents).
