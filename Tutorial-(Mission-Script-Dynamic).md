@@ -171,7 +171,7 @@ Thanks for reading, happy scripting!
 
 
 ## Resources
- * *Lookup tables* (unit/house/ware types): [MissionScriptsLookups](https://github.com/reyandme/kam_remake/wiki/MissionScriptsLookups)
+ * *Lookup tables* (unit/house/ware types): [MissionScriptsLookups](https://github.com/reyandme/kam_remake/wiki/Lookup-Tables-(Mission-Script-Dynamic))
  * *Scripting reference*: [MissionScriptsDynamic](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamic)
  * *Language reference*: [Delphi basics](http://www.delphibasics.co.uk/) - our scripts don't have all the features of Delphi, but this is still a useful reference
 
