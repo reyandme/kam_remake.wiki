@@ -66,12 +66,12 @@ hand 3: Greedy King
 #### Campaign global script data
 Campaign missions could use dynamic scripts, as an every other mission. But you can save some data, f.e. related to campaign progress, which will be accesible in the script of every mission. 
 
-More info read here: [Global campaign data](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamic#global-campaign-data)
+More info read here: [Global campaign data](https://github.com/reyandme/kam_remake/wiki/Global-Campaign-Data-Script-(Mission-Script-Dynamic))
 
 ##### Campaign shared scripts
 Other usefull scripting feature is ability to use **shared scripts**, which is similar to shared sounds feature.
 
-Mission script can include other scripts with `{$INCLUDE other.script}` directive (more info here: [Advanced mission scripts features](https://github.com/reyandme/kam_remake/wiki/MissionScriptDynamic-Features))
+Mission script can include other scripts with `{$INCLUDE other.script}` directive (more info here: [Advanced mission scripts features](https://github.com/reyandme/kam_remake/wiki/Advanced-Features-(Mission-Script-Dynamic))
 
 You can place some utility or other often used script in the `Campaigns\My Campaign name\Scripts\utils.script`. Then you can include it in every campaign mission via `{$INCLUDE utils.script}` directive. 
 
