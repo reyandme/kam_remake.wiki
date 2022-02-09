@@ -54,7 +54,7 @@ Above line means that when `PlayerDefeated` event comes from the game, we check 
 ***
 
 #### Other resources
- * **Events list**: [MissionScriptsDynamicEvents](MissionScriptsDynamicEvents)
+ * **Events list**: [MissionScriptsDynamicEvents](Events:-Dynamic-Mission-Script)
  * **Actions list**: [MissionScriptsDynamicActions](MissionScriptsDynamicActions)
  * **States list**: [MissionScriptsDynamicStates](MissionScriptsDynamicStates)
  * **Utils list**: [MissionScriptsDynamicUtils](MissionScriptsDynamicUtils)
