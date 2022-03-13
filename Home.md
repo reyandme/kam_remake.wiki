@@ -2,10 +2,18 @@ Welcome to the KaM Remake wiki!
 
 This is a replica of original Krom's KaM Remake [wiki page](https://github.com/Kromster80/kam_remake/wiki) with only changes in scripting functions. 
 
+How can you help?
+
+* [Contributions](https://github.com/reyandme/kam_remake/wiki/Contributions)<br>
+* Programming contributions
+  * [Project Compilation](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation)<br>
+  * [Project Compilation (rus)](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation-(rus))<br>
+  * [Analyzing desynchronizations between players](https://github.com/reyandme/kam_remake/wiki/Analyzing-desynchronizations-between-players)<br>
+
+Knowledge base:
 * [AI](https://github.com/reyandme/kam_remake/wiki/AI)<br>
 * [Campaigns](https://github.com/reyandme/kam_remake/wiki/Campaigns)<br>
 * [Campaigns rus](https://github.com/reyandme/kam_remake/wiki/Campaigns-(rus))<br>
-* [Contributions](https://github.com/reyandme/kam_remake/wiki/Contributions)<br>
 * [Controls](https://github.com/reyandme/kam_remake/wiki/Controls)<br>
 * [Glossary](https://github.com/reyandme/kam_remake/wiki/Glossary)<br>
 * [House Unlocking Order](https://github.com/reyandme/kam_remake/wiki/House-unlocking-order)<br>
@@ -28,7 +36,5 @@ This is a replica of original Krom's KaM Remake [wiki page](https://github.com/K
   * [Mission Scripts Static](https://github.com/reyandme/kam_remake/wiki/MissionScriptsStatic)<br>
 * [Modding Graphics](https://github.com/reyandme/kam_remake/wiki/Modding-graphics)<br>
 * [Dynamic Mapping Tutorial](https://github.com/reyandme/kam_remake/wiki/Dynamic-Mapping-Tutorial)<br>
-* [Project Compilation](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation)<br>
-* [Project Compilation (rus)](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation-(rus))<br>
 * [Text Color](https://github.com/reyandme/kam_remake/wiki/TextColor)<br>
 * [Dedicated server setup instructions](https://github.com/reyandme/kam_remake/wiki/Setup-dedicated-server-instructions-(on-Unix))
