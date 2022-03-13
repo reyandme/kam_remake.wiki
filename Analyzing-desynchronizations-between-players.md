@@ -44,6 +44,10 @@ Those events can also be logged (see: F11 -> Logs)
 
 After exporting data, you can see what kind of commands were issued:
 ```
+legend:
+[CommandName]
+tick_number random_number command_type hand_id data data data ...
+
 [gicTempDoNothing]
  17403 1244675611 40h 03h 0 0 0 0 0 0 0 0 0 0 0 0 
 [gicGameAutoSave]
