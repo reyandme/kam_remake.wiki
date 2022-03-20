@@ -47,7 +47,7 @@ If you open ".\KaM Remake.groupproj" there will be 2 projects with the name `KaM
 So make sure you select first `KaM_Remake.exe` project in the projects list on the very first compilation (just double click on it). 
 
 #### Project compilation on Lazarus details 
-* Download Lazarus version 2.0.6 **32-bit** or higher with FPC (free pascal compiler) 3.2.0 or higher. Latest Lazarus version could be found at [Lazarus snapshot repository](https://sourceforge.net/projects/lazarus-snapshots/)
+* Download Lazarus version 2.0.6 **32-bit** or higher with FPC (free pascal compiler) 3.2.0 or higher. Latest Lazarus version could be found at [Lazarus project repository](https://sourceforge.net/projects/lazarus/files/Lazarus%20Windows%2032%20bits/)
 * Start lazarus. Open menu Package -> Online package manager. Choose BGRABitmap and install it. After package it will be unzipped and installed. Choose 'Rebuild lazarus' on request.
 * Now you can open KaM_Remake.lpi and compile project
 
