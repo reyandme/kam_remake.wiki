@@ -6,10 +6,11 @@ This instruction explains how to compile a working project.
 #### Pre-requirements
 
  * Microsoft Windows OS: XP or higher (we did not test 95, 98, Me, 2000, but they would probably work as well)
- * Delphi (version 2009 or higher) or Lazarus (32bit, version 2.0.6 or higher). 
+ * Delphi (version 2009 or higher)
  * GIT client (TortoiseGit, GitHub for Windows or any other of your choice)
  * OpenGL 1.5 compliant GPU
  * Original "Knights and Merchants: The Peasants Rebellion" data files
+ * Lazarus (32bit, version 2.0.6 or higher) may be needed for Linux dedicated server
 
 Optional (can be ignored or skipped with conditional switches):
  * [madExcept](http://madshi.net/) installed
@@ -47,6 +48,10 @@ If you open ".\KaM Remake.groupproj" there will be 2 projects with the name `KaM
 So make sure you select first `KaM_Remake.exe` project in the projects list on the very first compilation (just double click on it). 
 
 #### Project compilation on Lazarus details 
+| :warning: **Warning** |
+|-----------------------|
+| At this moment, the Remake cannot be built on Lazarus.|
+
 * Download Lazarus version 2.0.6 **32-bit** or higher with FPC (free pascal compiler) 3.2.0 or higher. Latest Lazarus version could be found at [Lazarus project repository](https://sourceforge.net/projects/lazarus/files/Lazarus%20Windows%2032%20bits/)
 * Start lazarus. Open menu Package -> Online package manager. Choose BGRABitmap and install it. After package it will be unzipped and installed. Choose 'Rebuild lazarus' on request.
 * Now you can open KaM_Remake.lpi and compile project
