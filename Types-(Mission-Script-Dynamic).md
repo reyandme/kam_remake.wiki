@@ -111,7 +111,24 @@ TKMUnitType = (utNone, utAny,
       utKnight,       utBarbarian,
       utRebel,        utRogue,        utWarrior,       utVagabond,
       utWolf,         utFish,         utWatersnake,    utSeastar,
-      utCrab,         utWaterflower,  utWaterleaf,     utDuck);
+      utCrab,         utWaterflower,  utWaterleaf,     utDuck)
+```
+```
+TKMUnitTypeSet = set of TKMUnitType
+```
+```
+TKMWareType = (wtNone,
+      wtTrunk,    wtStone,         wtTimber,     wtIronOre,      wtGoldOre,
+      wtCoal,     wtIron,          wtGold,       wtWine,         wtCorn,
+      wtBread,    wtFlour,         wtLeather,    wtSausage,      wtPig,
+      wtSkin,     wtWoodenShield,  wtIronShield, wtLeatherArmor, wtIronArmor,
+      wtAxe,      wtSword,         wtLance,      wtPike,         wtBow,
+      wtCrossbow, wtHorse,         wtFish,
+      // Special ware types
+      wtAll,     wtWarfare, wtFood)
+```
+```
+TKMWareTypeSet = set of TKMWareType 
 ```
 ```
 TKMGroupOrder = (goNone, goWalkTo, goAttackHouse, goAttackUnit, goStorm)
