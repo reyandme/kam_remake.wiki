@@ -20,7 +20,85 @@ TKMPoint = record
 end;
 ```
 ```
+TKMGroupType = (gtNone, gtAny, gtMelee, gtAntiHorse, gtRanged, gtMounted)
+```
+```
+TKMGroupTypeSet = set of TKMGroupType
+```
+```
+TKMDirection = (dirNA, dirN, dirNE, dirE, dirSE, dirS, dirSW, dirW, dirNW)
+```
+```
+TKMDeliveryMode = (dmClosed, dmDelivery, dmTakeOut)
+```
+```
+TKMWoodcutterMode = (wmChopAndPlant, wmChop, wmPlant)
+```
+```
+TKMHandHouseLock = (hlNone, hlDefault, hlBlocked, hlGranted)
+```
+```
+TKMTerrainPassability = (tpNone, tpWalk, tpWalkRoad, tpBuildNoObj, tpBuild, tpMakeRoads, tpCutTree, tpFish, tpCrab, tpWolf, tpElevate, tpWorker, tpOwn, tpFactor)
+```
+```
+TKMAIDefencePosType = (dtFrontLine, dtBackLine)
+```
+```
+TKMAIAttackType = (aatOnce, aatRepeating)
+```
+```
+TKMAIRepairMode = (rmNone, rmRepairNever, rmRepairAlways, rmRepairManual)
+```
+```
+TKMAIAttackTarget = (attClosestUnit, attClosestBuildingFromArmy, attClosestBuildingFromStartPos, attCustomPosition)
+```
+```
+TKMArmyType = (atIronThenLeather, atLeather, atIron, atIronAndLeather)
+```
+```
+TKMAIAttackInfo = record
+  UID: Integer; 
+  AttackType: TKMAIAttackType; 
+  HasOccured: Boolean; 
+  Delay: Cardinal; 
+  TotalMen: Integer; 
+  MeleeGroupCount: Integer; 
+  AntiHorseGroupCount: Integer; 
+  RangedGroupCount: Integer; 
+  MountedGroupCount: Integer; 
+  RandomGroups: Boolean; 
+  Target: TKMAIAttackTarget; 
+  CustomPosition: TKMPoint; 
+end
+```
+```
+TKMDefencePositionInfo = record
+  UID: Integer;  
+  X, Y: Integer;  
+  Radius: Integer;  
+  GroupID: Integer;  
+  Dir: TKMDirection; 
+  GroupType: TKMGroupType;  
+  PositionType: TKMAIDefencePosType;  
+end
+```
+```
 TKMFieldType = (ftNone, ftRoad, ftCorn, ftWine)
+```
+```
+TKMHouseType = (htNone, htAny, 
+  htArmorSmithy,     htArmorWorkshop,   htBakery,        htBarracks,      htButchers,
+  htCoalMine,        htFarm,            htFishermans,    htGoldMine,      htInn,
+  htIronMine,        htIronSmithy,      htMarket,        htMetallurgists, htMill,
+  htQuarry,          htSawmill,         htSchool,        htSiegeWorkshop, htStables,
+  htStore,           htSwine,           htTannery,       htTownHall,      htWatchTower,
+  htWeaponSmithy,    htWeaponWorkshop,  htVineyard,      htWoodcutters    )
+```
+```
+TKMHouseTypeSet = set of TKMHouseType
+```
+```
+TKMGroupOrder = (goNone, goWalkTo, goAttackHouse, goAttackUnit, goStorm)
 ```
 ``` 
 TKMUnitType = (utNone, utAny,
