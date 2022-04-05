@@ -175,3 +175,9 @@ TKMTerrainKind = (
 ```
 TKMTileMaskKind = (mkNone, mkSoft1, mkSoft2, mkSoft3, mkStraight, mkGradient)
 ```
+```
+TReplaceFlags = (rfReplaceAll, rfIgnoreCase) //Needed for string util Utils.StringReplace
+```
+```
+TKMFont = (fntAntiqua, fntGame, fntGrey, fntMetal, fntMini, fntOutline, fntArial, fntMonospaced)
+```
