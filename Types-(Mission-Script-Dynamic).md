@@ -102,25 +102,16 @@ TKMGroupOrder = (goNone, goWalkTo, goAttackHouse, goAttackUnit, goStorm)
 ```
 ``` 
 TKMUnitType = (utNone, utAny,
-    utSerf,          utWoodcutter,    utMiner,         utAnimalBreeder,
-    utFarmer,        utLamberjack,    utBaker,         utButcher,
-    utFisher,        utWorker,        utStoneCutter,   utSmith,
-    utMetallurgist,  utRecruit,
-    utMilitia,      utAxeFighter,   utSwordsman,     utBowman,
-    utArbaletman,   utPikeman,      utHallebardman,  utHorseScout,
-    utCavalry,      utBarbarian,
-    utPeasant,      utSlingshot,    utMetalBarbarian,utHorseman,
-    utWolf,         utFish,         utWatersnake,   utSeastar,
-    utCrab,         utWaterflower,  utWaterleaf,    utDuck)
-```
-``` 
-TKMHouseType = (htNone, htAny, 
-      htArmorSmithy,     htArmorWorkshop,   htBakery,        htBarracks,      htButchers,
-      htCoalMine,        htFarm,            htFisherHut,     htGoldMine,      htInn,
-      htIronMine,        htIronSmithy,      htMarketplace,   htMetallurgists, htMill,
-      htQuary,           htSawmill,         htSchool,        htSiegeWorkshop, htStables,
-      htStore,           htSwine,           htTannery,       htTownHall,      htWatchTower,
-      htWeaponSmithy,    htWeaponWorkshop,  htWineyard,      htWoodcutters    )
+      utSerf,         utWoodcutter,   utMiner,         utAnimalBreeder,
+      utFarmer,       utCarpenter,    utBaker,         utButcher,
+      utFisher,       utBuilder,      utStonemason,    utSmith,
+      utMetallurgist, utRecruit,
+      utMilitia,      utAxeFighter,   utSwordFighter,  utBowman,
+      utCrossbowman,  utLanceCarrier, utPikeman,       utScout,
+      utKnight,       utBarbarian,
+      utRebel,        utRogue,        utWarrior,       utVagabond,
+      utWolf,         utFish,         utWatersnake,    utSeastar,
+      utCrab,         utWaterflower,  utWaterleaf,     utDuck);
 ```
 ```
 TKMGroupOrder = (goNone, goWalkTo, goAttackHouse, goAttackUnit, goStorm)
@@ -147,14 +138,6 @@ TKMAIAttackTarget = (
 )
 ```
 ```
-TKMArmyType = (
-  atIronThenLeather,
-  atLeather,
-  atIron,
-  atIronAndLeather
-)
-```
-```
 TKMMissionDifficulty = (mdNone, mdEasy3, mdEasy2, mdEasy1, mdNormal, mdHard1, mdHard2, mdHard3)
 ```
 ```
@@ -173,5 +156,5 @@ TKMTerrainKind = (
       tkGold,         tkIron,         tkWater,        tkFastWater, tkLava)
 ```
 ```
-TKMTileMaskKind = (mkNone, mkSoft1, mkSoft2, mkSoft3, mkStraight)
+TKMTileMaskKind = (mkNone, mkSoft1, mkSoft2, mkSoft3, mkStraight, mkGradient)
 ```
