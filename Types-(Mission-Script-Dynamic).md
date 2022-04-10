@@ -39,6 +39,7 @@ There are several KMR types that could be used in the Mission Dynamic scripts an
 * <a href="#TKMWareType">TKMWareType</a>
 * <a href="#TKMWareTypeSet">TKMWareTypeSet</a>
 * <a href="#TKMWoodcutterMode">TKMWoodcutterMode</a>
+* <a href="#TReplaceFlags">TReplaceFlags</a>
 
 | Version | Type name | Elements |
 | ------- | ------------------------------------ | -------------- |
@@ -76,3 +77,4 @@ There are several KMR types that could be used in the Mission Dynamic scripts an
 | - | <a id="TKMWareType">TKMWareType</a><sub><br/>Ware type</sub> | <sub>**wtNone**</sub><br/><sub>**wtTrunk**</sub><br/><sub>**wtStone**</sub><br/><sub>**wtTimber**</sub><br/><sub>**wtIronOre**</sub><br/><sub>**wtGoldOre**</sub><br/><sub>**wtCoal**</sub><br/><sub>**wtIron**</sub><br/><sub>**wtGold**</sub><br/><sub>**wtWine**</sub><br/><sub>**wtCorn**</sub><br/><sub>**wtBread**</sub><br/><sub>**wtFlour**</sub><br/><sub>**wtLeather**</sub><br/><sub>**wtSausage**</sub><br/><sub>**wtPig**</sub><br/><sub>**wtSkin**</sub><br/><sub>**wtWoodenShield**</sub><br/><sub>**wtIronShield**</sub><br/><sub>**wtLeatherArmor**</sub><br/><sub>**wtIronArmor**</sub><br/><sub>**wtAxe**</sub><br/><sub>**wtSword**</sub><br/><sub>**wtLance**</sub><br/><sub>**wtPike**</sub><br/><sub>**wtBow**</sub><br/><sub>**wtCrossbow**</sub><br/><sub>**wtHorse**</sub><br/><sub>**wtFish**</sub><br/><sub>**wtAll**</sub><br/><sub>**wtWarfare**</sub><br/><sub>**wtFood**</sub>
 | - | <a id="TKMWareTypeSet">TKMWareTypeSet</a><sub><br/>Ware type set</sub> | <sub>**set of TKMWareType;**</sub>
 | - | <a id="TKMWoodcutterMode">TKMWoodcutterMode</a><sub><br/>Woodcutting mode</sub> | <sub>**wmChopAndPlant**</sub><br/><sub>**wmChop**</sub><br/><sub>**wmPlant**</sub>
+| - | <a id="TReplaceFlags">TReplaceFlags</a><sub><br/>Replace flags</sub> | <sub>**rfReplaceAll**</sub><br/><sub>**rfIgnoreCase**</sub>
