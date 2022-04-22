@@ -30,6 +30,8 @@ Shared sound files should be placed in the 'Sounds' subfolder of the main campai
 
 F.e. if you want to play sound via script command `Actions.PlayOgg(0, 'waterfall', 1)` called in the `TSK01.script` of the TSK01 mission, then script engine will try to play `Campaigns\The Shattered Kingdom\TSK01\TSK01.waterfall.ogg` audio file, and if it does not exist then it will try to play  `Campaigns\The Shattered Kingdom\Sounds\TSK.waterfall.ogg`
 
+Also you can use language potfixes, f.e. `TSK.waterfall.eng.ogg` will be played when under English locale and `TSK.waterfall.rus.ogg` will be played when under Russian.
+
 #### Campaign texts 
 Campaign texts could be set in text.eng.libx, as said above.
 List of special IDs:
