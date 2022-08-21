@@ -54,11 +54,12 @@ Above line means that when `PlayerDefeated` event comes from the game, we check 
 ***
 
 #### Other resources
- * [Events list](https://github.com/reyandme/kam_remake/wiki/Events:-Dynamic-Mission-Script)
- * [Actions list](https://github.com/reyandme/kam_remake/wiki/Actions:-Dynamic-Mission-Script)
- * [States list](https://github.com/reyandme/kam_remake/wiki/States:-Dynamic-Mission-Script)
- * [Utils list](https://github.com/reyandme/kam_remake/wiki/Utils:-Dynamic-Mission-Script)
- * [Lookup tables (unit/house/ware types)](https://github.com/reyandme/kam_remake/wiki/Lookup-Tables:-Dynamic-Mission-Script)
- * [Scripting tutorial](https://github.com/reyandme/kam_remake/wiki/Tutorial:-Dynamic-Mission-Script)
- * [Scripting hints*](https://github.com/reyandme/kam_remake/wiki/Hints:-Dynamic-Mission-Script)
+ * [Events list](https://github.com/reyandme/kam_remake/wiki/Events-(Mission-Script-Dynamic))
+ * [Actions list](https://github.com/reyandme/kam_remake/wiki/Actions-(Mission-Script-Dynamic))
+ * [States list](https://github.com/reyandme/kam_remake/wiki/States-(Mission-Script-Dynamic))
+ * [Utils list](https://github.com/reyandme/kam_remake/wiki/Utils-(Mission-Script-Dynamic))
+ * [Types list](https://github.com/reyandme/kam_remake/wiki/Types-(Mission-Script-Dynamic))
+ * [Lookup tables (unit/house/ware types)](https://github.com/reyandme/kam_remake/wiki/Lookup-Tables-(Mission-Script-Dynamic))
+ * [Scripting tutorial](https://github.com/reyandme/kam_remake/wiki/Tutorial-(Mission-Script-Dynamic))
+ * [Scripting hints](https://github.com/reyandme/kam_remake/wiki/Hints-(Mission-Script-Dynamic))
  * **Language reference**: [Delphi basics](http://www.delphibasics.co.uk/) (note: our scripts don't have all the features of Delphi, but this is still a useful reference)
