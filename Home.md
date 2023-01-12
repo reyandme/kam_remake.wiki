@@ -21,7 +21,6 @@ Knowledge base:
   * [Mission Description](https://github.com/reyandme/kam_remake/wiki/MissionDescription)<br>
   * [Mission Scripts Dynamic](https://github.com/reyandme/kam_remake/wiki/MissionScriptsDynamic)<br>
     * [Events](https://github.com/reyandme/kam_remake/wiki/Events-(Mission-Script-Dynamic))<br>
-    * [Events (rus)](https://github.com/reyandme/kam_remake/wiki/Events-(Mission-Script-Dynamic)-%5Brus%5D)<br>
     * [Actions](https://github.com/reyandme/kam_remake/wiki/Actions-(Mission-Script-Dynamic))<br>
     * [States](https://github.com/reyandme/kam_remake/wiki/States-(Mission-Script-Dynamic))<br>
     * [Utils](https://github.com/reyandme/kam_remake/wiki/Utils-(Mission-Script-Dynamic))<br>
