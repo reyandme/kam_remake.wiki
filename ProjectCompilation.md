@@ -10,8 +10,9 @@ This instruction explains how to compile a working project.
    * We use the free Embarcadero Delphi community edition: https://www.embarcadero.com/products/delphi/starter/free-download
  * GIT client (TortoiseGit, GitHub for Windows or any other of your choice)
  * OpenGL 1.5 compliant GPU
- * Original "Knights and Merchants: The Peasants Rebellion" data files
- * Lazarus (32bit, version 2.0.6 or higher) may be needed for Linux dedicated server
+ * Original "Knights and Merchants: The Peasants Rebellion" installed
+ * Latest KaM Remake installed
+ * Lazarus (32bit, version 2.0.6 or higher) (needed for Linux dedicated server)
 
 Optional (can be ignored or skipped with conditional switches):
  * [madExcept](http://madshi.net/) installed
@@ -23,29 +24,31 @@ Optional (can be ignored or skipped with conditional switches):
    * Right-click in a folder where you want the project to be (e.g. `"C:\My Documents\"`) and select from drop-down menu "Git Clone"
    * Specify path to our repository, `"https://github.com/reyandme/kam_remake"` and destination folder (e.g. `"C:\My Documents\kam_remake\"`). Git will do its job in couple of minutes.
    * From now on paths in this guide will be written as relative, so e.g. `".\Maps"` means `"C:\My Documents\kam_remake\Maps\"`
-1. Copy resource files from your "Knights and Merchants: The Peasants Rebellion" installation.
+2. Copy resource files from your "Knights and Merchants: The Peasants Rebellion" installation.
    * You need `".\data"` folder, copy whole of it into project folder. When asked - replace all of the existing files/folders.
-1. You won't have our private network authentication unit, so open `".\KaM Remake.inc"` file with Notepad and place a dot like so `"{.$DEFINE USESECUREAUTH}"` to disable it.
+3. Copy resource files from your "KaM Remake" installation.
+   * You need `".\data"` folder, copy whole of it into project folder. When asked - replace all of the existing files/folders.
+4. You won't have our private network authentication unit, so open `".\KaM Remake.inc"` file with Notepad and place a dot like so `"{.$DEFINE USESECUREAUTH}"` to disable it.
    * This will make Delphi skip all the code within `USESECUREAUTH` clauses.
    * This authentication unit makes it harder for someone to join a multiplayer game using an unofficial client that they compiled themselves.
    * If you somehow have our private network authentication unit (or you wrote your own) then you can skip this step.
-1. If you don't have madExcept installed (it's free for non-commercial use), then open `".\KaM Remake.inc"` file with Notepad and place a dot like so `"{.$DEFINE USE_MAD_EXCEPT}"` to disable it.
+5. If you don't have madExcept installed (it's free for non-commercial use), then open `".\KaM Remake.inc"` file with Notepad and place a dot like so `"{.$DEFINE USE_MAD_EXCEPT}"` to disable it.
    * This will make Delphi skip all the code within `USE_MAD_EXCEPT` clauses.
    * If you have madExcept installed - skip this step.
    * If you want to install it check [official website](http://madshi.net/)
-1. If you don't have access to the private repo with sprites: Copy all files from `"data\Sprites"` in your Remake installation to `".\data\Sprites"` directory. Use newest possible version - usually, beta from Discord will be fine.
-1. If you have access to the private repo with sprites: Use RXXPacker util to generate RXX files. This will convert sprites to the format that we use in the Remake.
+6. If you don't have access to the private repo with sprites: Copy all files from `"data\Sprites"` in your Remake installation to `".\data\Sprites"` directory. Use newest possible version - usually, beta from Discord will be fine.
+7. If you have access to the private repo with sprites: Use RXXPacker util to generate RXX files. This will convert sprites to the format that we use in the Remake.
    * Copy all the `*`.rx files from `".\data\gfx\res\"` to `".\SpriteResource\"` folder.
    * Launch the Delphi/Lazarus and open ".\Utils\RXXPacker\RXXPacker.dpr" project.
    * Compile and launch the project.
    * Check the paths are correct relative to RXXPacker.exe (typically "..\..\SpriteResource\" for RX, "..\..\SpriteInterp\Output\" for interpolated and "..\..\data\Sprites\" for destination)
    * Ensure all 6 available items are selected, then press "Pack selected".
    * The program will work displaying progress on the right.
-1. If you don't have VirtualTreeView installed, then open ".\KaM Remake.inc" file with Notepad and place a dot like so `"{.$DEFINE USE_VIRTUAL_TREEVIEW}"`.
+8. If you don't have VirtualTreeView installed, then open ".\KaM Remake.inc" file with Notepad and place a dot like so `"{.$DEFINE USE_VIRTUAL_TREEVIEW}"`.
    * This will make Delphi skip all the code within `USE_VIRTUAL_TREEVIEW` clauses.
    * If you have VirtualTreeView installed - skip this step.
    * If you want to install it check [official website](https://www.jam-software.com/virtual-treeview) and their [github repo](https://github.com/JAM-Software/Virtual-TreeView)
-1. Now you can open ".\KaMProjectGroup.groupproj" (if you have Delphi XE+) project and compile the project and/or its utility tools. Or ".\KaM Remake.dpr" if you have older Delphi version. <br /> 
+9. Now you can open ".\KaMProjectGroup.groupproj" (if you have Delphi XE+) project and compile the project and/or its utility tools. Or ".\KaM Remake.dpr" if you have older Delphi version. <br /> 
 If you open ".\KaM Remake.groupproj" there will be 2 projects with the name `KaM_Remake.exe`. Second in the list used for not full project compilation (faster version) and should be used with caution to avoid unexpected results due to not full recompilation of the sources. <br />
 So make sure you select first `KaM_Remake.exe` project in the projects list on the very first compilation (just double click on it). 
 
