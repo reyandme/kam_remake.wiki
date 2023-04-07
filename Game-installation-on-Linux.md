@@ -42,8 +42,9 @@ ___
 
 4. Install KaM Remake, if you do the 3rd optional step above, proton will generate a shell script file at `/tmp/proton_<user_name>/run`:
 ![image](https://user-images.githubusercontent.com/12547840/230603175-945fbe64-82b1-4ee9-8011-748722ce0b68.png)
-You need to replace the last line to point to KaM Remake installer (replace `c:\\windows\\system32\\steam.exe "${@:-${DEF_CMD[@]}}"` with KaM Remake installer path):
+You need to replace the last line to point to KaM Remake installer (replace `c:\\windows\\system32\\steam.exe "${@:-${DEF_CMD[@]}}"` with KaM Remake installer path) then run this shell script `/tmp/proton_<user_name>/run`:
 ![image](https://user-images.githubusercontent.com/12547840/230604324-7f4e839e-6439-4bca-940b-a4059a6b6d7a.png)
+
 
 
 4'. Install KaM Remake, if you don't do the 3rd optional step above and want to use your own wine, you need to point your WINEPREFIX to proton wine prefix folder (compatdata folder), this prefix folder should be the same as in the generated shell script file:
