@@ -1,6 +1,6 @@
 Welcome to the KaM Remake wiki!
 
-This is a replica of original Krom's KaM Remake [wiki page](https://github.com/Kromster80/kam_remake/wiki) with only changes in scripting functions. 
+This is a replica of original Krom's KaM Remake [wiki page](https://github.com/Kromster80/kam_remake/wiki) with mainly changes in scripting functions. 
 
 How can you help?
 
