@@ -9,7 +9,7 @@ This guide is for you if:
 - or you want the latest beta release features from [Discord](https://discord.gg/UkkYceR)
 - or you want to import maps or campaigns from [Knight's Tavern](https://www.knights-tavern.com/) but encounter the infamous error "Can't open the map cos it has too big  dimensions" due to Kam Remake version mismatch (old version of Kam Remake couldn't load recent maps/campaign)
 
-This guild will use steam's proton to install KaM Remake and launch game.
+This guide will use steam's proton to install KaM Remake and launch game.
 
 Duration: 10 mins
 
