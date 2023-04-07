@@ -68,6 +68,13 @@ WINEPREFIX="/home/<user_name>/path/to/steam/steamapps/compatdata/253900/pfx/" wi
 
 8. Next ... until the installation is finished.
 
+9. [Optional] Depends on your proton/wine and/or sound quality or the annoyance with the nagging popup "OpenAL could not be initialized." Redo the 4th step above to run the OpenAL installer which is inside KaM Remake installation folder:
+![image](https://user-images.githubusercontent.com/12547840/230620984-f4f1fbe2-0099-4acf-af16-701af917bc6d.png)
+or
+```sh
+WINEPREFIX="/home/<user_name>/path/to/steam/steamapps/compatdata/253900/pfx/" wine "/full/path/to/KaM Remake Beta r15122/oalinst.exe"
+```
+
 ___
 ### Last step: ###
 ![image](https://user-images.githubusercontent.com/12547840/230596944-28a73a98-0a60-4db0-8e13-726777105963.png)
