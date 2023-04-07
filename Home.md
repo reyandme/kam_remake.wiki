@@ -2,6 +2,9 @@ Welcome to the KaM Remake wiki!
 
 This is a replica of original Krom's KaM Remake [wiki page](https://github.com/Kromster80/kam_remake/wiki) with mainly changes in scripting functions. 
 
+* [Game installation](https://github.com/reyandme/kam_remake/wiki/Contributions)<br>
+  * [Game installation on linux](https://github.com/reyandme/kam_remake/wiki/Contributions)<br>
+
 How can you help?
 
 * [Contributions](https://github.com/reyandme/kam_remake/wiki/Contributions)<br>
