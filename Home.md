@@ -39,4 +39,4 @@ Knowledge base:
 * [Modding Graphics](https://github.com/reyandme/kam_remake/wiki/Modding-graphics)<br>
 * [Dynamic Mapping Tutorial](https://github.com/reyandme/kam_remake/wiki/Dynamic-Mapping-Tutorial)<br>
 * [Text Color](https://github.com/reyandme/kam_remake/wiki/TextColor)<br>
-* [Dedicated server setup instructions](https://github.com/reyandme/kam_remake/wiki/Setup-dedicated-server-instructions-(on-Unix))
+* [Dedicated server setup instructions (on Unix)](https://github.com/reyandme/kam_remake/wiki/Setup-dedicated-server-instructions-(on-Unix))
