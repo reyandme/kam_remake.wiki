@@ -23,7 +23,7 @@ Optional (can be ignored or skipped with conditional switches):
 1. Clone the project onto your PC using Git client:
    * Right-click in a folder where you want the project to be (e.g. `"C:\My Documents\"`) and select from drop-down menu "Git Clone"
    * Specify path to our repository, `"https://github.com/reyandme/kam_remake"` and destination folder (e.g. `"C:\My Documents\kam_remake\"`). Git will do its job in couple of minutes.
-   * **After cloning: ** right click and choose "Show more options -> TortoiseGIT -> Submodule update". This should update external dependencies. Some might fail, ignore until it turns out you need them.
+   * **After cloning:** right click and choose "Show more options -> TortoiseGIT -> Submodule update". This should update external dependencies. Some might fail, ignore until it turns out you need them.
    * From now on paths in this guide will be written as relative, so e.g. `".\Maps"` means `"C:\My Documents\kam_remake\Maps\"`
 2. Copy resource files from your "Knights and Merchants: The Peasants Rebellion" installation.
    * You need `".\data"` folder, copy whole of it into project folder. When asked - replace all of the existing files/folders.
