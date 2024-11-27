@@ -12,6 +12,7 @@ How can you help?
   * [Project Compilation](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation)<br>
   * [Project Compilation (rus)](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation-(rus))<br>
   * [Analyzing desynchronizations between players](https://github.com/reyandme/kam_remake/wiki/Analyzing-desynchronizations-between-players)<br>
+  * [Building the project](https://github.com/reyandme/kam_remake/wiki/Building-the-project)<br />
 
 Knowledge base:
 * [AI](https://github.com/reyandme/kam_remake/wiki/AI)<br>
