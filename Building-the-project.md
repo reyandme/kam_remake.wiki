@@ -24,7 +24,7 @@ fpcupdeluxe is used to configure FPC compiler and Lazarus to compile linux dedic
 [fpcupdeluxe github repo](https://github.com/LongDirtyAnimAlf/fpcupdeluxe/releases)<br>
   * Download and run latest fpcupdeluxe version (tested on the version v2.4.0e)
   * Choose directory to install fcupdeluxe. 
-  * On the `Basic` tab choose `Install/update FPC + Lazarus`. Tested on FPC v3.2.0, Lazarus v3.4. Neccesary packes will be downloaded and insalled into the chosen folder.
+  * On the `Basic` tab choose `Install/update FPC + Lazarus`. Tested on FPC v3.2.0, Lazarus v3.4. Needed packets will be downloaded and installed into the chosen folder.
   * On the `Cross` tab choose CPU `i386` and OS `linux` and click `Install compiler` to install linux x86 compiler
   * On the `Cross` tab choose CPU `x86_64` and OS `linux` and click `Install compiler` to install linux x64 compiler
 6. Create file `\bat\rsvars_local.bat` in the project directory and set variables in it as shown in the `\bat\rsvars_local_example.bat` file
