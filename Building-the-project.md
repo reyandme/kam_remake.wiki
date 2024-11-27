@@ -68,5 +68,13 @@ Build is made using bat scripts, which are located in the `\bat\` directory.
 @SET BuildFullDir_LOCAL=C:\KaM_Remake Beta
 ```
 
+1. fpcupdeluxe installation.
+fpcupdeluxe is used to configure FPC compiler and Lazarus to compile linux dedicated servers.
+
+[fpcupdeluxe web site](https://wiki.freepascal.org/fpcupdeluxe)
+[fpcupdeluxe github repo](https://github.com/LongDirtyAnimAlf/fpcupdeluxe/releases)
+
+
+
 To build installation exe file you will need to run `\bat\make_beta_and_installer.bat` (in your `kam_remake` repository). It could take up to 5-10 minutes. At the end there should be a message that InnoSetup Compilation is complete. 
 If you did not get this message that means installation fails. You will see what was the last step and check details in the corresponding log file.
