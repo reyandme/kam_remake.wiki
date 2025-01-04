@@ -4,7 +4,7 @@ If you want to install Remake it on Linux, it is recommended to use KaM: TPR ins
 ## Known issues
 - Remake's **window may disappear**, if you have more than 1 screen (especially on **GNOME**, or after display setup changes).
 
-  **Workaround:** in Remake settings file (*WINE_PREFIX/drive_c/users/youruser/Documents/My Games/Knights and Merchants Remake/KaM Remake Settings.xml*) **in \<Main\> section**, set **Position="2" FixedPosition="True"**, then restart Remake to force to regenerate it.
+  **Workaround:** in Remake settings file (*WINE_PREFIX/drive_c/users/youruser/Documents/My Games/Knights and Merchants Remake/KaM Remake Settings.xml*) **in \<Main\> ---> \<Window\> section**, set **Position="2" FixedPosition="True"**, then restart Remake to force to regenerate it.
 
   More details in https://trello.com/c/f5SiYudH/2262-disappearing-remake-window-under-linux 
 - **videos are disabled** under Wine - otherwise they would crash the game
