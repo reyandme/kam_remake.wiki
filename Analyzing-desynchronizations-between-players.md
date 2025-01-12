@@ -63,3 +63,6 @@ Now we need to check, what happened right before the tick mentioned on screensho
 
 In this example, gicGameAutoSave was the command issued on tick 17403.
 So, it is likely that this command was not issued by player who had the crash report.
+
+## Check replay inconsistency
+Replay inconsistency will not crash (or does it only do that with a debug build?), so to find out the tick number (through bisecting), use F11 -> "Pause before tick".
