@@ -58,10 +58,10 @@ When clicked on units icons in queue:
 <b>Ctrl + Replay view/Spectating player hotkey</b>, or <b>Double Click</b> on players row, in spectator's panel: changes screen position to selected player
 
 ### Building tab
-<b>Q</b> road plan
-<b>W</b> field plan
-<b>E</b> wine plan
-<b>R</b> cancel plan
+<b>Q</b> road plan<br>
+<b>W</b> field plan<br>
+<b>E</b> wine plan<br>
+<b>R</b> cancel plan<br>
 
 ### Other
 <b>F11</b> will show developers panel and menu<br>
