@@ -8,7 +8,7 @@ Default keyboard shortcuts and mouse controls list. Keyboard hotkey's can be cha
 <b>Shift + 1-9, 0</b> will link selected warriors group to group assigned to with Ctrl + 1-9, 0 keys<br>
 <b>Shift + Left click</b> orders production x100<br>
 <b>Shift + Right click</b> orders production x1000<br>
-<b>Right click<b> when barracks or woodcutter is selected, sets rally or cutting point respectively.
+<b>Right click</b> when barracks or woodcutter is selected, sets rally or cutting point respectively.
 
 ### Navigation
 <b>Esc</b> closes the open message or active tab in the game menu<br>
