@@ -36,10 +36,10 @@ Speedup multiplier can be changed in XML settings file. It also works in multipl
 <b>L</b> link with another group<br>
 <b>F</b> supply with food<br>
 <b>X</b> start storm attack<br>
-<b>+</b> add a formation line<br> 
+<b>=</b> add a formation line<br> 
 <b>-</b> remove a formation line<br>
-<b><</b> rotate clockswise<br> 
-<b>></b> rotate counterclockswise<br>
+<b>,</b> rotate clockswise<br> 
+<b>.</b> rotate counterclockswise<br>
 
 ### School training orders
 When clicked on train button:
