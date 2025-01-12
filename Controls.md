@@ -4,6 +4,10 @@ Default keyboard shortcuts and mouse controls list. Keyboard hotkey's can be cha
 ### Basic
 <b>Left click</b> selects items, places build orders, orders production x1<br>
 <b>Right click</b> cancels build order, places orders for troops, orders production x10<br>
+<b>1-9, 0</b> will select units or houses assigned to with Ctrl + 1-9, 0 keys<br>
+<b>Shift + 1-9, 0</b> will link selected warriors group to group assigned to with Ctrl + 1-9, 0 keys<br>
+<b>Shift + Left click</b> orders production x100<br>
+<b>Shift + Right click</b> orders production x1000<br>
 
 ### Navigation
 <b>Esc</b> closes the open message or active tab in the game menu<br>
@@ -14,12 +18,6 @@ Default keyboard shortcuts and mouse controls list. Keyboard hotkey's can be cha
 <b>Mouse wheel</b> scrolling or <b>Page Up</b> and <b>Page Down</b> will zoom in and out<br>
 Holding <b>middle mouse button</b> will allow to move viewport around terrain<br>
 <b>Backspace</b> will reset zoom back to 100%<br>
-
-### Units and houses
-<b>1-9, 0</b> will select units or houses assigned to with Ctrl + 1-9, 0 keys<br>
-<b>Shift + 1-9, 0</b> will link selected warriors group to group assigned to with Ctrl + 1-9, 0 keys<br>
-<b>Shift + Left click</b> orders production x100<br>
-<b>Shift + Right click</b> orders production x1000<br>
 
 ### Singleplayer
 <b>P</b> pauses the game<br>
