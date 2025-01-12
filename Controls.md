@@ -57,11 +57,15 @@ When clicked on units icons in queue:
 ### While Spectating or watching Replay
 <b>Ctrl + Replay view/Spectating player hotkey</b>, or <b>Double Click</b> on players row, in spectator's panel: changes screen position to selected player
 
-### Map Editor
-<b>Ctrl + Z</b> shortcut to Undo button on the terrain panel<br>
-<b>Ctrl + Y</b> shortcut to Redo button on the terrain panel<br>
-<b>Shift + Right click</b> when barracks or woodcutters is selected sets rally or cutting point respectively.
+### Building tab
+<b>Q</b> road plan
+<b>W</b> field plan
+<b>E</b> wine plan
+<b>R</b> cancel plan
 
 ### Other
 <b>F11</b> will show developers panel and menu<br>
-Shift + Right click for barracks/woodcutters - rally/cutting point
+Map editor: 
+<b>Ctrl + Z</b> shortcut to Undo button on the terrain panel<br>
+<b>Ctrl + Y</b> shortcut to Redo button on the terrain panel<br>
+<b>Shift + Right click</b> for barracks/woodcutters - rally/cutting point
