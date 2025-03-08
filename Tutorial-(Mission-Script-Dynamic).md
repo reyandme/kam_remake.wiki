@@ -12,9 +12,9 @@ http://notepad-plus-plus.org/
 To set it up to automatically syntax highlight KaM Remake script files:
  * Click Settings -> Style Configurator
  * From the language list, select Pascal
- * In "User ext." enter script
+ * In "User ext." enter script<br/>
 Here's a screenshot of the Style Configurator after it's been setup correctly:
-http://i.imgur.com/b9ux7TA.png
+![image](http://i.imgur.com/b9ux7TA.png)
 
 Now when you open scripts they should be nice and colourful with syntax highlighting, which makes editing easier.
 
