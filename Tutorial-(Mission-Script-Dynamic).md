@@ -19,9 +19,9 @@ Here's a screenshot of the Style Configurator after it's been setup correctly:
 Now when you open scripts they should be nice and colourful with syntax highlighting, which makes editing easier.
 
 You could also add autocomplete plugin for Notepad++, provided by @Strangelove. It can be really useful to remind procedures names or its descriptions.
-Here it is screenshots with examples of how it works:
-[example1](http://i.imgur.com/OwBJeKm.png)
-[example2](http://i.imgur.com/NDjpyVZ.png)
+Here it is screenshots with examples of how it works: <br />
+![example1](http://i.imgur.com/OwBJeKm.png)<br />
+![example2](http://i.imgur.com/NDjpyVZ.png)
 
 To install autocomplete plugin for Notepad++ follow next steps:
 * download plugin file `pascal.xml` from the next [link](https://github.com/reyandme/kam_remake/blob/master/Docs/ScriptingPlugins/Notepad%2B%2B/pascal.xml)
