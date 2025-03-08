@@ -24,7 +24,8 @@ Here it is screenshots with examples of how it works: <br />
 ![example2](http://i.imgur.com/NDjpyVZ.png)
 
 To install autocomplete plugin for Notepad++ follow next steps:
-* download plugin file `pascal.xml` from the next [link](https://github.com/reyandme/kam_remake/blob/master/Docs/ScriptingPlugins/Notepad%2B%2B/pascal.xml)
+* download plugin file `pascal.xml` from the next [link](https://github.com/reyandme/kam_remake/blob/master/Docs/ScriptingPlugins/Notepad%2B%2B/pascal.xml)<br />
+![pascal.xml](https://i.imgur.com/vDmeLId.png)
 * copy it into `autoCompletion` folder inside your Notepad++ installation folder. For Windows users default Notepad++ directory is `C:\Program Files (x86)\Notepad++`, so you need to copy `pascal.xml` into `C:\Program Files (x86)\Notepad++\autoCompletion` in that case. For some old version of Notepad++ you may try `C:\Program Files (x86)\Notepad++\plugins\APIs` folder instead.
 * make sure you choose Pascal language in the Notepad++ while editing script
 * Done!
