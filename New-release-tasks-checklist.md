@@ -10,6 +10,12 @@
 - check game for memory leaks
 - ? make sure that players will not get a crash report, when the gamesave thread dies (maybe related to gic commands? see below)
 - last minute MP, SP map updates
+- prepare release announcement draft
+
+# release preparation
+- when building final release, ensure server and other utils are available separately on kamremake.com
+- post release announcement, promote it on socials
+
 
 
 # Complex tasks
