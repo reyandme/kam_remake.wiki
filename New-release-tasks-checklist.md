@@ -14,6 +14,7 @@ non-dev
 - last call for translators
 - last minute MP, SP map updates
 - prepare release announcement draft
+- prepare release video
 
 # release preparation
 - when building final release, ensure server and other utils are available separately on kamremake.com
