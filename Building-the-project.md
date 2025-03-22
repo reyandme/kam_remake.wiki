@@ -14,8 +14,7 @@ Build is made using bat scripts, which are located in the `\bat\` directory.
 * KaM Remake video files (renamed original videos). Could be taken from any released beta version
 * KaM Remake older versions, f.e. r6720
 
-1. Clone [kam_remake](https://github.com/reyandme/kam_remake) repository to some folder on you hard drive
-1. Clone [kam_remake_maps](https://github.com/reyandme/kam_remake_maps) repository to some folder on you hard drive
+1. Clone [kam_remake](https://github.com/reyandme/kam_remake), [kam_remake_maps](https://github.com/reyandme/kam_remake_maps) and [kam_remake_resources](https://github.com/reyandme/kam_remake_resources) repositories to some folder on you hard drive
 1. Clone `ScriptingEditor` repository to some folder on you hard drive, if you have access to it. Otherwise skip this step
 1. Clone `kam_remake_private` repository to some folder on you hard drive, if you have access to it. Otherwise skip this step
 1. fpcupdeluxe installation.
