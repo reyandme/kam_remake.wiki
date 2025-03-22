@@ -1,6 +1,7 @@
 # When development is ongoing
 - units balance changes should be done early enough, so there is time for testing and fixing campaigns
 - MP, SP map updates
+- do important library updates, ie. OverbyteICS
 
 # When release is nearing
 - call for translators
