@@ -11,7 +11,7 @@ dev
 - ? make sure that players will not get a crash report, when the gamesave thread dies (maybe related to gic commands? see below)
 
 non-dev
-- last call for translators
+- last call for translators: [Installer](https://github.com/reyandme/kam_remake/blob/master/Installer/Translations.iss), [Readme in .md files](https://github.com/reyandme/kam_remake/tree/master/Docs/Readme) and [game texts](https://github.com/reyandme/kam_remake/tree/master/data/text)
 - last minute MP, SP map updates
 - prepare release announcement draft
 - prepare release video
