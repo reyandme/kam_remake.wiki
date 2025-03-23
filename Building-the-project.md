@@ -8,6 +8,7 @@ Build is made using bat scripts, which are located in the `\bat\` directory.
 * .NET Framework (version 4.0 or higher)
 * GIT client (TortoiseGit, GitHub for Windows or any other of your choice)
 * Inno Setup (version 6 or higher)
+* [Pandoc](https://github.com/jgm/pandoc/releases/) for generating documentation
 * Lazarus cross-platform compilation (check further instructions)
 * Original "Knights and Merchants: The Peasants Rebellion" data files
 * Secure assets, such as `KM_NetAuthSecure.pas` and `CheckKaM.iss`. Installation could be made without them as an unofficial release (check further instructions)
