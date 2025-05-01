@@ -48,7 +48,8 @@ After you launch it and do initial configuration:
 1. Optionally, if there are any shortcuts in Programs list, hide/remove them. I hid "Knights and Merchants" and "steam".
 2. Click on **Run executable**, choose your KaM Remake installer and follow the steps.
 3. To start the game, on the Programs list, click **▶ (play)** next to KaM_Remake.
-4. To run Remake twice - useful, when in multiplayer, you want to preview your location in map editor - you can choose **Run executable** instead, browse to Remake's directory, and choose KaM_Remake.exe
+
+To run Remake twice - useful, when in multiplayer, you want to preview your location in map editor - click **Run executable**, browse to Remake's directory, and choose KaM_Remake.exe. _(If you chose custom path for Remake installation, ensure Bottles is allowed permissions to Remake's path - you can set it with Flatseal app)_
 
 # Why do we suggest to install this way?
 The Windows installer for Remake, needs to detect correctly installed Knights and Merchants: The Peasants Rebellion. TPR installers from GOG and original CD are simple, so typical user just runs them and installs Remake afterwards.
