@@ -2,7 +2,11 @@
 If you want to install Remake it on Linux, it is recommended to use KaM: TPR installers from **GOG** or from an **original CD** - they just work. But if you already bought TPR on **Steam**, there are a few more steps, but it's also possible.
 
 ## Known issues
-- Remake's **window may disappear**, if you have more than 1 screen (especially on **GNOME**, or after display setup changes).
+- in case when **fullscreen mode does not work properly** (ie. game disappears from your screen, or it's only partially visible), you are especially at risk if you:
+  - use GNOME
+  - have more than 1 screen 
+  - made changes to your display setup recently
+  - just installed the game and are unlucky
 
   **Workaround:** in Remake settings file (*WINE_PREFIX/drive_c/users/youruser/Documents/My Games/Knights and Merchants Remake/KaM Remake Settings.xml*) **in \<Main\> ---> \<Window\> section**, set **Position="2" FixedPosition="True"**, then restart Remake to force to regenerate it.
 
