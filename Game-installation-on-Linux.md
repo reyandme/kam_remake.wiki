@@ -13,6 +13,7 @@ If you want to install Remake it on Linux, it is recommended to use KaM: TPR ins
   More details in https://trello.com/c/f5SiYudH/2262-disappearing-remake-window-under-linux 
 - **videos are disabled** under Wine - otherwise they would crash the game
 - due to using Windows version of OpenAL, sound quality is slightly decreased
+- HiDPI scaling: Remake does not support it natively, so you need recent enough Wine version (9.17 or newer) for "dumb" window surface scaling, which should work the same way as it does on Windows
 
 # Configure Wine
 Decide if you need a Wine helper (a graphical launcher for Windows programs).
