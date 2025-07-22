@@ -19,10 +19,11 @@ non-dev
 # release preparation
 - when building final release, ensure server and other utils are available separately on kamremake.com
 - consider releasing patch and full installers
+- add lobby message for new version
 - post release announcement, promote it on socials
 
 # after release
-- add lobby messages for old and new versions
+- add lobby message for old version, advertising the new one
 
 
 
