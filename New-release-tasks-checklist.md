@@ -21,6 +21,9 @@ non-dev
 - consider releasing patch and full installers
 - post release announcement, promote it on socials
 
+# after release
+- add lobby messages for old and new versions
+
 
 
 # Complex tasks
