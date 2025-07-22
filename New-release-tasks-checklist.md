@@ -18,6 +18,7 @@ non-dev
 
 # release preparation
 - when building final release, ensure server and other utils are available separately on kamremake.com
+- consider releasing patch and full installers
 - post release announcement, promote it on socials
 
 
