@@ -17,6 +17,7 @@ non-dev
 - prepare release video
 
 # release preparation
+- consider NetProtocol revision change
 - when building final release, ensure server and other utils are available separately on kamremake.com
 - consider releasing patch and full installers
 - add lobby message for new version
