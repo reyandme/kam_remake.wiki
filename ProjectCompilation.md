@@ -16,7 +16,7 @@ This instruction explains how to compile a working project.
 
 Optional (can be ignored or skipped with conditional switches):
  * [madExcept](http://madshi.net/) installed
- * OpenAL drivers installed (you already should have it, if sound in the Remake works for you)
+ * OpenAL drivers installed (you already should have it, if sound in the KaM Remake works for you)
 
 #### Walkthrough
 
@@ -34,11 +34,11 @@ Optional (can be ignored or skipped with conditional switches):
    * This will make Delphi skip all the code within `USESECUREAUTH` clauses.
    * This authentication unit makes it harder for someone to join a multiplayer game using an unofficial client that they compiled themselves.
    * If you somehow have our private network authentication unit (or you wrote your own) then you can skip this step.
-5. If you don't have madExcept installed (it's free for non-commercial use), then open `".\KaM Remake.inc"` file with Notepad and place a dot like so `"{.$DEFINE USE_MAD_EXCEPT}"` to disable it.
+5. If you don't have madExcept installed, then open `".\KaM Remake.inc"` file with Notepad and place a dot like so `"{.$DEFINE USE_MAD_EXCEPT}"` to disable it.
    * This will make Delphi skip all the code within `USE_MAD_EXCEPT` clauses.
    * If you have madExcept installed - skip this step.
    * If you want to install it check [official website](http://madshi.net/)
-6. If you have access to the private repo with sprites: Use RXXPacker util to generate RXX and RXA files. This will convert sprites to the format that we use in the Remake.
+6. If you have access to the private repo with sprites: Use RXXPacker util to generate RXX and RXA files. This will convert sprites to the format that we use in the KaM Remake.
    * Copy all the `*`.rx files from `".\data\gfx\res\"` to `".\SpriteResource\"` folder.
    * Launch the Delphi/Lazarus and open ".\Utils\RXXPacker\RXXPacker.dpr" project.
    * Compile and launch the project.
@@ -51,7 +51,19 @@ Optional (can be ignored or skipped with conditional switches):
    * If you want to install it check [official website](https://www.jam-software.com/virtual-treeview) and their [github repo](https://github.com/JAM-Software/Virtual-TreeView)
 8. Now you can open ".\KaMProjectGroup.groupproj" (if you have Delphi XE+) project and compile the project and/or its utility tools. Or ".\KaM Remake.dpr" if you have older Delphi version. <br /> 
 If you open ".\KaM Remake.groupproj" there will be 2 projects with the name `KaM_Remake.exe`. Second in the list used for not full project compilation (faster version) and should be used with caution to avoid unexpected results due to not full recompilation of the sources. <br />
-So make sure you select first `KaM_Remake.exe` project in the projects list on the very first compilation (just double click on it). 
+So make sure you select first `KaM_Remake.exe` project in the projects list on the very first compilation (just double click on it).
+9. If you have rights to commit to the repository directly, make sure to enable Hook Script:
+   * Open TortoiseGit settings (down below in right-click menu in projects folder)
+   * Navigate to Hook Scripts
+   * Press [Add..] to configure the new script
+   * "Enable" checkbox should be set
+   * "Hook type" should be "Start Commit Hook"
+   * "Run for this repository" checkbox should be set
+   * "Commandline to execute" should be "bat\update_revision_precommit.bat"
+   * "Wait for the script to finish" checkbox should be set
+   * "Hide the script while running" checkbox should be set
+   * Confirm and apply the changes. Close the form
+   * When doing a commit for the first time now you will be asked to confirm the script run. Set the checkbox to not get asked about it again and "Run" it
 
 #### Project compilation on Lazarus details 
 | :warning: **Warning** |
