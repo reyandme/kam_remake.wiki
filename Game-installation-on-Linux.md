@@ -1,5 +1,5 @@
 # Introduction
-If you want to install Remake it on Linux, it is recommended to use KaM: TPR installers from **GOG** or from an **original CD** - they just work. But if you already bought TPR on **Steam**, there are a few more steps, but it's also possible.
+If you want to install Remake on Linux, it is recommended to use KaM: TPR installers from **GOG** or from an **original CD** - they just work. But if you already bought TPR on **Steam**, there are a few more steps, but it's also possible.
 
 ## Known issues
 - in case when **fullscreen mode does not work properly** (ie. game disappears from your screen, or it's only partially visible), you are especially at risk if you:
