@@ -17,6 +17,7 @@ Non-dev
 - Prepare release video
 
 # When Release Candidate is being made
+- Update changelog in `todo\Changelog xxx.txt`
 - Make a pre-RC build and test it
 - Change the NetProtocol revision (to be sure there are no hard to track issues with it)
 - Make DedicatedServer and other utils available separately on kamremake.com
