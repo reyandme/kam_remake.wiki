@@ -9,4 +9,4 @@
 * [Dynamic Mapping Tutorial](https://github.com/reyandme/kam_remake/wiki/Dynamic-Mapping-Tutorial)
 * [Project Compilation](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation)
 * [Text Color](https://github.com/reyandme/kam_remake/wiki/TextColor)
-* [Dedicated server setup instructions](https://github.com/reyandme/kam_remake/wiki/Setup-dedicated-server-instructions-(on-Unix))
+* [Dedicated server setup instructions (on Unix)](https://github.com/reyandme/kam_remake/wiki/Setup-dedicated-server-instructions-(on-Unix))
