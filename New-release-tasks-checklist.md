@@ -1,8 +1,12 @@
 # During regular development
 These tasks should be taken care of **long before Release Candidate**.
+## Dev
+- do important library updates, ie. OverbyteICS
+## Non-dev
 - game balance changes (of military units) for new release should be agreed upon very early - testing single- and multiplayer balance takes a very long time and is subject to heated discussions
 - gathering maps (SP, MP), which were created or modified during beta cycle. The point is to do as much work as possible, but late fixes can land until RC/final versions, as map updates are low risk.
-- do important library updates, ie. OverbyteICS
+- prepare a "human readable" changelog - a basis for later newspost for kamremake.com (and for the video). It should include the most important changes from a player's point of view.
+
 
 
 # When Release Candidate is nearing
@@ -15,15 +19,15 @@ These tasks should be taken care of **long before Release Candidate**.
 - Last call for translators: [Installer](https://github.com/reyandme/kam_remake/blob/master/Installer/Translations.iss), [Readme in .md files](https://github.com/reyandme/kam_remake/tree/master/Docs/Readme) and [game texts](https://github.com/reyandme/kam_remake/tree/master/data/text)
 - Last minute MP, SP map updates
 - Prepare release announcement draft
-- Prepare release banner
-- Prepare release video
+- Prepare release banner, which will be used for advertising on socials (see past kamremake.com newsposts for inspiration)
+- Optional (when there's a volunteer and the release is a major one): prepare release video, detailing the most important (and visually pleasing) changes
 
 # When Release Candidate is being made
 - Update changelog in `todo\Changelog xxx.txt`
 - Make a pre-RC build and test it
-- Change the NetProtocol revision (to be sure there are no hard to track issues with it)
+- Change the NetProtocol revision (to be sure there are no hard to track issues with it, resulting from different server/client net code)
 - Make DedicatedServer and other utils available separately on kamremake.com
-- Consider releasing update from previous version
+- Consider releasing update (patch) installer from previous version
 - Add lobby message for new version on Master Server
 - Post release announcement, promote it on socials (Fb, Reddit, etc.)
 
