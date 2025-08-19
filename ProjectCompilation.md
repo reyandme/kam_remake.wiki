@@ -5,17 +5,17 @@ This instruction explains how to compile a working project.
 
 #### Pre-requirements
 
- * Microsoft Windows OS: XP or higher (we did not test 95, 98, Me, 2000, but they would probably work as well)
+ * Microsoft Windows
  * Delphi (version 2009 or higher)
    * We use the free Embarcadero Delphi community edition: https://www.embarcadero.com/products/delphi/starter/free-download
  * GIT client (TortoiseGit, GitHub for Windows or any other of your choice)
  * OpenGL 1.5 compliant GPU
  * Original "Knights and Merchants: The Peasants Rebellion" installed
  * Latest KaM Remake installed
- * Lazarus (32bit, version 2.0.6 or higher) (needed for Linux dedicated server)
 
 Optional (can be ignored or skipped with conditional switches):
  * [madExcept](http://madshi.net/) installed
+ * Lazarus (32bit, version 2.0.6 or higher) (needed if you need to compile Linux dedicated server)
  * OpenAL drivers installed (you already should have it, if sound in the KaM Remake works for you)
 
 #### Walkthrough
