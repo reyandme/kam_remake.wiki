@@ -44,3 +44,4 @@ Disable desync debugs and precautions, namely
 
 # After release
 - add lobby message for old version, advertising the new one
+- re-enable desync debugs in master branch, to ensure further development will not silently introduce loads of MP desync issues
