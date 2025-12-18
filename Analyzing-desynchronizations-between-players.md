@@ -35,14 +35,16 @@ This is why it is important to enable immediate failures in beta/testing builds,
 
 ## Potential causes of desyncs
 
-- not everything gets serialized, fields get init with different values in game or after save/load
-- UI interactions affect the game, not everything goes through GIP
-- not everything uses gRandom
-- incorrect sequence of events between game and save/load
-- some things depend on viewport position (often that's sfx)
-- some things depend on game settings (sound, gfx, etc), which differ between players
-- non-deterministic results on different game clients, ie. 8087CW discrepancies
-- multiplayer packets may be unevenly lost for disconnected players, in result some of them don't get a GIC command
+- A - not everything gets initialized, fields get init with different values in game or after save/load
+- B - UI interactions affect the game, not everything goes through GIP
+- C1 - some things may use Random instead of our deterministic gRandom
+- C2 - some optional things may use our deterministic gRandom instead of Random
+- D - there could be incorrect sequence of events between game and save/load (some events may be lost or repeated)
+- E - some things may depend on viewport position (often thats sfx), linked with C1/C2
+- F1 - some things may depend on game settings (sound off, low GFX, etc)
+- F2 - some things depend on bad initialization (no sound)
+- G - 8087CW discrepancies (also for different threads)
+- H - multiplayer packets from disconnected players may be unevenly delivered to the remaining ones
 
 
 ## Mandatory requirements for checking desync issues
@@ -57,6 +59,16 @@ If they were disabled, no luck - ask project owners to reenable them for next be
 
 Also, it really helps if both players send their replays, so they can be compared against each other.
 
+## Ideas for the future - autotests
+
+GUI testing framework, that can simulate clicks. Check if something like Selenium exists for Delphi
+
+Review usage of unsafe patterns in code (ie. using types of Random function, that does not synchronize between players), eliminate them, then build a testcase into the code, to ban such wrong usage somehow?
+
+Net + game + GIP commands autotest:
+- run a normal game simulation 8-12P
+- ensure it has full GIP commands coverage
+- use a network testing framework for Delphi (TODO find the one Rey recommended) to introduce random network delay/errors.
 
 # Where to look in code
 
