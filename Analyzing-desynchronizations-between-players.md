@@ -70,6 +70,8 @@ Net + game + GIP commands autotest:
 - ensure it has full GIP commands coverage
 - use a network testing framework for Delphi (TODO find the one Rey recommended) to introduce random network delay/errors.
 
+Add testcases for various combinations of general game settings (sound, resolution, etc.) between players
+
 # Where to look in code
 
 The code responsible for game's flow of events is included in
