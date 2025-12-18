@@ -9,7 +9,7 @@ These bugs may result in:
 
 # Game Input Process - what makes multiplayer work well
 
-GIP (GameInputProcess) is Remake's code, which controls game input commands (GIC) - commands sent between all players/spectators to each during a game. These are player/spectator actions, which directly influences the state of the game and must be sent to other players/spectators - ie.:
+GIP (GameInputProcess) is Remake's code which takes care of in-game actions. Game input commands (GIC) are commands sent between all players/spectators to each during a game. These are player/spectator actions, which directly influence the state of the game and must be sent to other players/spectators - ie.:
 
 - making a building draft,
 - changing ware distribution slider,
@@ -20,17 +20,18 @@ What is not usually supposed to be a GIC command, is anything that does not infl
 
 ## When desynchronizations happen?
 
-The game's randomization function (KaMRandom) entropy (randomness seed) is based on GIC commands, and not on external entropy factors, because randomized values must be synchronized between all game clients. Desynchronization is a result of randomization function reporting different results on at least two game clients. In other words, if a GIC command is not sent to all players, they get desynchronized.
+The game's randomization function's entropy (randomness seed) is based on GIC commands, and not on external entropy factors, because randomized values must be synchronized between all game clients. Desynchronization usually happens, when randomization function is called  different number of times on the same tick between game clients, or if a GIC command is somehow not sent to all players.
 
 ### Example:
-- a serf is walking from point A to point B
-- at tick 100, entropy changes (due t difference in GIC commands sent to players), and game no longer gives the same random function results to all clients
-- there is random influence for serf picking a new direction
+- a serf is walking down a road, we have players A and B in game
+- at tick 100, something (the actual desync reason) happens
+- as a result, A and B game clients have different entropy for random function
+- when a serf needs a new direction, random function is used
 - so, as a result, at some point, the serf on client A goes to the right, and serf on client B goes to the left
-- at tick 120, serf in client A finds an obstacle, and changes direction (using KaMRandom function); but serf in client B keeps going straight
-- the game crashes with RNG mismatch, because A tried to issue KaMRandom function 1 more time than B thinks it was supposed to
+- at tick 140, serf in client A finds an obstacle, and changes direction (using random function); but serf in client B keeps going straight as he does not have obstacles ahead
+- the game crashes with RNG mismatch, because A tried to issue random function 1 more time than B thinks it was supposed to
 
-So, the actual issue happened at tick 100, but the error will show at tick 120 in release build.
+So, the actual issue happened at tick 100, but the error will show at tick 140 in release build.
 This is why it is important to enable immediate failures in beta/testing builds, so such issues can be found easily on the same tick it crashed.
 
 ## Potential causes of desyncs
@@ -57,8 +58,6 @@ To ensure it is possible to debug desync issues, there is a number of things tha
 
 If they were disabled, no luck - ask project owners to reenable them for next beta build.
 
-Also, it really helps if both players send their replays, so they can be compared against each other.
-
 ## Ideas for the future - autotests
 
 GUI testing framework, that can simulate clicks. Check if something like Selenium exists for Delphi
@@ -72,7 +71,7 @@ Net + game + GIP commands autotest:
 
 Add testcases for various combinations of general game settings (sound, resolution, etc.) between players
 
-# Where to look in code
+# Relevant Remake code
 
 The code responsible for game's flow of events is included in
 
@@ -90,8 +89,6 @@ TODO write how to compile, run it
 
 It can be very useful, to check which commands were ran, and in which order, for a specific player.
 You need to get a replay/report from the player whose game crashed, but also from a player who was the one that had a mismatch.
-
-TODO - how to see it in game? in logs?
 
 ## Export data
 
