@@ -33,8 +33,12 @@ The game's randomization function (KaMRandom) entropy (randomness seed) is based
 So, the actual issue happened at tick 100, but the error will show at tick 120 in release build.
 This is why it is important to enable immediate failures in beta/testing builds, so such issues can be found easily on the same tick it crashed.
 
+## Potential causes of desyncs
 
-Usually it's caused by a GIC command having nondeterministic (different) result on different PCs, usually caused by programming error, or simply not anticipating something will work differently on different game clients. Another reason can be when GIC command is only sent to some players in a lobby, due to a momentary network issue, game crash etc.
+- a GIC command having nondeterministic (different) result on different PCs, usually caused by programming error, or simply not anticipating something will work differently on different game clients
+- forgetting to add GIC command which influences game state - so it is never synchronized between players
+- when a GIC command is only sent to some players in a lobby, due to a momentary network issue, game crash etc.
+- ... TODO
 
 
 ## Mandatory requirements for checking desync issues
