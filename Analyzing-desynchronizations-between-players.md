@@ -35,10 +35,14 @@ This is why it is important to enable immediate failures in beta/testing builds,
 
 ## Potential causes of desyncs
 
-- a GIC command having nondeterministic (different) result on different PCs, usually caused by programming error, or simply not anticipating something will work differently on different game clients
-- forgetting to add GIC command which influences game state - so it is never synchronized between players
-- when a GIC command is only sent to some players in a lobby, due to a momentary network issue, game crash etc.
-- ... TODO
+- not everything gets serialized, fields get init with different values in game or after save/load
+- UI interactions affect the game, not everything goes through GIP
+- not everything uses gRandom
+- incorrect sequence of events between game and save/load
+- some things depend on viewport position (often that's sfx)
+- some things depend on game settings (sound, gfx, etc), which differ between players
+- non-deterministic results on different game clients, ie. 8087CW discrepancies
+- multiplayer packets may be unevenly lost for disconnected players, in result some of them don't get a GIC command
 
 
 ## Mandatory requirements for checking desync issues
