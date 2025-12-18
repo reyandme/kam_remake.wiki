@@ -6,7 +6,41 @@ These bugs may result in:
 * game crashes due to "Random check mismatch"
 * replay inconsistencies, which break such replays
 
-It's in work-in-progress state right now, so I will keep updating it, as I understand more.
+# Game Input Process - what makes multiplayer work well
+
+GIP (GameInputProcess) is Remake's code, which controls game input commands (GIC) - commands sent between all players/spectators to each during a game. These are player/spectator actions, which directly influences the state of the game and must be sent to other players/spectators - ie.:
+
+- making a building draft,
+- changing ware distribution slider,
+- feeding troops,
+- making a beacon with b button
+
+What is not usually supposed to be a GIC command, is anything that does not influence the game's state - ie. clicking on a building to see its menu, going to Setting menu to change your music volume, etc.
+
+## When desynchronizations happen?
+
+The game's randomization function (KaMRandom) is based on game actions, and not on external entropy, because randomized values must be synchronized between all game clients. Desynchronization is a result of randomization function reporting different results on at least two game clients.
+
+
+Usually it's caused by:
+
+- programming error, when 
+- TODO what other causes?
+
+In normal mode (in an official release), a desync will not be caught immediately, because we do not enforce debug checks for every tick - see also "Things that can help debugging" section. Desync reason will happen a few ticks earlier. For example, when 
+
+
+## Things that can help debugging 
+To ensure it is possible to debug desync issues, there is a number of things that should be enabled for debug builds (during Remake's beta cycle):
+
+- enable RNG check network packets on every tick (as opposed to every 10 ticks)
+- enable gicTempDoNothing GIP command, to ensure every tick does a GIP command
+- save RNG checks into .rng file, then they can be exported through F11 menu
+
+If they were disabled, no luck - ask project owners to reenable them for next beta build.
+
+Also, it really helps if both players send their replays, so they can be compared against each other.
+
 
 ## Where to look in code
 
