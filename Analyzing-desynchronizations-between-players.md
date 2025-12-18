@@ -3,8 +3,9 @@
 This article is supposed to help with analyzing desynchronization bugs.
 These bugs may result in:
 
-* game crashes due to "Random check mismatch"
-* replay inconsistencies, which break such replays
+- game crashes due to "Random check mismatch"
+- replay inconsistencies, which break such replays
+
 
 # Game Input Process - what makes multiplayer work well
 
@@ -19,18 +20,25 @@ What is not usually supposed to be a GIC command, is anything that does not infl
 
 ## When desynchronizations happen?
 
-The game's randomization function (KaMRandom) is based on game actions, and not on external entropy, because randomized values must be synchronized between all game clients. Desynchronization is a result of randomization function reporting different results on at least two game clients.
+The game's randomization function (KaMRandom) entropy (randomness seed) is based on GIC commands, and not on external entropy factors, because randomized values must be synchronized between all game clients. Desynchronization is a result of randomization function reporting different results on at least two game clients. In other words, if a GIC command is not sent to all players, they get desynchronized.
+
+### Example:
+- a serf is walking from point A to point B
+- at tick 100, entropy changes (due t difference in GIC commands sent to players), and game no longer gives the same random function results to all clients
+- there is random influence for serf picking a new direction
+- so, as a result, at some point, the serf on client A goes to the right, and serf on client B goes to the left
+- at tick 120, serf in client A finds an obstacle, and changes direction (using KaMRandom function); but serf in client B keeps going straight
+- the game crashes with RNG mismatch, because A tried to issue KaMRandom function 1 more time than B thinks it was supposed to
+
+So, the actual issue happened at tick 100, but the error will show at tick 120 in release build.
+This is why it is important to enable immediate failures in beta/testing builds, so such issues can be found easily on the same tick it crashed.
 
 
-Usually it's caused by:
-
-- programming error, when 
-- TODO what other causes?
-
-In normal mode (in an official release), a desync will not be caught immediately, because we do not enforce debug checks for every tick - see also "Things that can help debugging" section. Desync reason will happen a few ticks earlier. For example, when 
+Usually it's caused by a GIC command having nondeterministic (different) result on different PCs, usually caused by programming error, or simply not anticipating something will work differently on different game clients. Another reason can be when GIC command is only sent to some players in a lobby, due to a momentary network issue, game crash etc.
 
 
-## Things that can help debugging 
+## Mandatory requirements for checking desync issues
+In normal mode (in an official release), a desync will not be caught immediately, because we do not enforce debug checks for every tick.
 To ensure it is possible to debug desync issues, there is a number of things that should be enabled for debug builds (during Remake's beta cycle):
 
 - enable RNG check network packets on every tick (as opposed to every 10 ticks)
@@ -42,15 +50,15 @@ If they were disabled, no luck - ask project owners to reenable them for next be
 Also, it really helps if both players send their replays, so they can be compared against each other.
 
 
-## Where to look in code
+# Where to look in code
 
 The code responsible for game's flow of events is included in
 
-* src\game\gip\KM_GameInputProcess_Multi.pas
-* src\game\KM_Game.pas
-* src\net\KM_NetClientOverbyte.pas
+- src\game\gip\KM_GameInputProcess_Multi.pas
+- src\game\KM_Game.pas
+- src\net\KM_NetClientOverbyte.pas
 
-## Desyncs automatic testing with ParallelRunner
+### Desyncs automatic testing with ParallelRunner
 
 There is a tool called ParallelRunner, used for automatically running multiple games between AI players, in order to catch most obvious desynchronization bugs.
 
