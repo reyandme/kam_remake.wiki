@@ -66,13 +66,6 @@ See also https://kamremake.wiki.gg/
 
 The project always needs translations into new languages and improving existing translations. If you are willing to help, please contact us on Discord. It might require a new font set (see below).
 
-### Fonts
-
-KaM uses bitmap style fonts, meaning they must be custom made for new font sets. You edit the font as an image exported from the FontEditor in e.g. Photoshop and put the characters into the correct place on a grid.
-We would especially like these fonts to be made due to demand:
- * Greek (Windows-1253)
-
-
 ### Maintenance
 
 Track and file all bugreports into bugtracker (Trello - in future, GitHub project issues page)
