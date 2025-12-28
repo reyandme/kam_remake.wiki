@@ -4,6 +4,7 @@ This is a replica of original Krom's KaM Remake [wiki page](https://github.com/K
 
 * [Game installation](https://github.com/reyandme/kam_remake/wiki/Game-installation)<br>
   * [Game installation on linux](https://github.com/reyandme/kam_remake/wiki/Game-installation-on-Linux)<br>
+  * [Game installation on Mac](https://github.com/reyandme/kam_remake/wiki/Game-installation-on-Mac)<br>
 
 How can you help?
 
