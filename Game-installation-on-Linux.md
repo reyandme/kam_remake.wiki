@@ -11,7 +11,7 @@ If you want to install Remake on Linux, it is recommended to use KaM: TPR instal
   **Workaround:** in Remake settings file (*WINE_PREFIX/drive_c/users/youruser/Documents/My Games/Knights and Merchants Remake/KaM Remake Settings.xml*) **in \<Main\> ---> \<Window\> section**, set **Position="2" FixedPosition="True"**, then restart Remake to force to regenerate it.
 
   More details in https://trello.com/c/f5SiYudH/2262-disappearing-remake-window-under-linux 
-- if using Wine with enabled native Wayland support, **if Remake's window is invisible, you will get dropped from multiplayer game/lobby**. This is likely caused by GPU power-saving features of Wayland.
+- if using Wine with enabled native Wayland support, **if Remake's window is invisible, you will get dropped from multiplayer game/lobby**. This is likely caused by GPU power-saving features of Wayland. Lots of details for interested people in https://trello.com/c/Weu3EMqE/2358-power-saving-features-cause-mp-disconnection
 - **videos are disabled** under Wine - otherwise they would crash the game
 - if you're missing sounds, some distributions might not install all optional dependencies for Wine - ie. for Arch, you will need `lib32-alsa-plugins lib32-libpulse lib32-openal`
 - due to using Windows version of OpenAL, sound quality is slightly decreased
