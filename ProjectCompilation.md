@@ -30,8 +30,8 @@ Optional (can be ignored or skipped with conditional switches):
 3. Copy resources from your "KaM Remake" installation.
    * Copy all the folders from your "KaM Remake" installation. When asked - replace any of the existing files/folders.
    * You will need to revert any downgraded files (do the git > Revert)
-4. You won't have our private network authentication unit, so open `".\KaM Remake.inc"` file with Notepad and place a dot like so `"{.$DEFINE USESECUREAUTH}"` to disable it.
-   * This will make Delphi skip all the code within `USESECUREAUTH` clauses.
+4. You won't have our private network authentication unit, so open `".\KaM Remake.inc"` file with Notepad and remove a dot like so `"{$DEFINE DBG_SKIP_SECURE_AUTH}"` to disable it.
+   * This will make Delphi skip all the code within `DBG_SKIP_SECURE_AUTH` clauses.
    * This authentication unit makes it harder for someone to join a multiplayer game using an unofficial client that they compiled themselves.
    * If you somehow have our private network authentication unit (or you wrote your own) then you can skip this step.
 5. If you don't have madExcept installed, then open `".\KaM Remake.inc"` file with Notepad and place a dot like so `"{.$DEFINE USE_MAD_EXCEPT}"` to disable it.
