@@ -2,20 +2,30 @@
 If you want to install Remake on Linux, it is recommended to use KaM: TPR installers from **GOG** or from an **original CD** - they just work. But if you already bought TPR on **Steam**, there are a few more steps, but it's also possible.
 
 ## Known issues
-- in case when **fullscreen mode does not work properly** (ie. game disappears from your screen, or it's only partially visible), you are especially at risk if you:
-  - use GNOME
-  - have more than 1 screen 
-  - made changes to your display setup recently
-  - just installed the game and are unlucky
+### Fullscreen mode issues
+in case when **fullscreen mode does not work properly** (ie. game disappears from your screen, or it's only partially visible), you are especially at risk if you:
+- use GNOME
+- have more than 1 screen 
+- made changes to your display setup recently
+- just installed the game and are unlucky
 
   **Workaround:** in Remake settings file (*WINE_PREFIX/drive_c/users/youruser/Documents/My Games/Knights and Merchants Remake/KaM Remake Settings.xml*) **in \<Main\> ---> \<Window\> section**, set **Position="2" FixedPosition="True"**, then restart Remake to force to regenerate it.
 
-  More details in https://trello.com/c/f5SiYudH/2262-disappearing-remake-window-under-linux 
-- if using Wine with enabled native Wayland support, **if Remake's window is invisible, you will get dropped from multiplayer game/lobby**. This is likely caused by GPU power-saving features of Wayland. Lots of details for interested people in https://trello.com/c/Weu3EMqE/2358-power-saving-features-cause-mp-disconnection
+More details in https://trello.com/c/f5SiYudH/2262-disappearing-remake-window-under-linux 
+### Dropped from multiplayer game/lobby when window is invisible
+This happens when using Wine with enabled native Wayland support (available in Wine 10 or later). This is likely caused by GPU power-saving features of Wayland.
+
+Workaround: never fully cover your Remake window. _On GNOME, I just run Remake in fullscreen, and non-fullscreen windows are smaller because of the top bar_.
+
+Lots of details for interested people in https://trello.com/c/Weu3EMqE/2358-power-saving-features-cause-mp-disconnection
+### HiDPI scaling
+Remake does not support it natively, so you need recent enough Wine version (9.17 or newer) for "dumb" window surface scaling, which should work the same way as it does on Windows.
+
+### Sound/video issues
 - **videos are disabled** under Wine - otherwise they would crash the game
 - if you're missing sounds, some distributions might not install all optional dependencies for Wine - ie. for Arch, you will need `lib32-alsa-plugins lib32-libpulse lib32-openal`
 - due to using Windows version of OpenAL, sound quality is slightly decreased
-- HiDPI scaling: Remake does not support it natively, so you need recent enough Wine version (9.17 or newer) for "dumb" window surface scaling, which should work the same way as it does on Windows
+
 
 # Configure Wine
 Decide if you need a Wine helper (a graphical launcher for Windows programs).
