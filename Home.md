@@ -6,12 +6,9 @@ This is a replica of original Krom's KaM Remake [wiki page](https://github.com/K
   * [Game installation on linux](https://github.com/reyandme/kam_remake/wiki/Game-installation-on-Linux)<br>
   * [Game installation on Mac](https://github.com/reyandme/kam_remake/wiki/Game-installation-on-Mac)<br>
 
-How can you help?
+# How can you help?
 
 * [Contributions](https://github.com/reyandme/kam_remake/wiki/Contributions)<br>
-* Programming contributions
-  * [Project Compilation](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation)<br>
-  * [Project Compilation (rus)](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation-(rus))<br>
 
 # General knowledge
 * [AI](https://github.com/reyandme/kam_remake/wiki/AI)<br>
@@ -44,6 +41,9 @@ How can you help?
 * [Dynamic Mapping Tutorial](https://github.com/reyandme/kam_remake/wiki/Dynamic-Mapping-Tutorial)<br>
 
 # For developers
-  * [Analyzing desynchronizations between players](https://github.com/reyandme/kam_remake/wiki/Analyzing-desynchronizations-between-players)<br>
-  * [Building the project](https://github.com/reyandme/kam_remake/wiki/Building-the-project)<br />
-  * [New release tasks checklist](https://github.com/reyandme/kam_remake/wiki/New-release-tasks-checklist)
+
+* [Project Compilation](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation)<br>
+  * [Project Compilation (rus)](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation-(rus))<br>
+* [Analyzing desynchronizations between players](https://github.com/reyandme/kam_remake/wiki/Analyzing-desynchronizations-between-players)<br>
+* [Building the project](https://github.com/reyandme/kam_remake/wiki/Building-the-project) installer <br />
+* [New release tasks checklist](https://github.com/reyandme/kam_remake/wiki/New-release-tasks-checklist)
