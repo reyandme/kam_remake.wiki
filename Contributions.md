@@ -30,6 +30,8 @@ Please contact us for additional details and requirements description if you pla
 
 We need anyone who is familiar with Delphi/Lazarus/Pascal and eager to work on the project. We don't have fixed roles, so anyone has a chance to work on something he likes. Talk to us on Discord to get started.
 
+See https://github.com/reyandme/kam_remake/wiki#for-developers on how to start playing around with the code.
+
 Some bigger planned items:
   * Utilities for game resources editing
   * Implementing unit tests
