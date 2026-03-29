@@ -39,6 +39,11 @@ These tasks should be taken care of **long before Release Candidate**.
 - Post release announcement, promote it on socials (Fb, Reddit, etc.)
 
 ## Disabling desync debugs and precautions
+### TODO
+- disable autosave/game-state-neutral commands. see COMMAND_IS_GAMESTATE_NEUTRAL constant https://github.com/reyandme/kam_remake/blob/638e0edb5a0c16394665a1ae50c61280e412ee9c/src/game/gip/KM_GameInputProcess.pas#L216 
+
+### Should already be fine
+These are controlled by DBG_ logic = enabled for beta DEBUG installer builds, disabled for RC/Final releases
 - disable RNG check network packets on every tick (we can send them every 10 ticks instead)
   - DBG_NET_RANDOM_CHECK_EVERY_TICK -> False
 - disable gicTempDoNothing GIP command
@@ -46,7 +51,7 @@ These tasks should be taken care of **long before Release Candidate**.
 - disable save of RNG checks into .rng file
   - DBG_DISALLOW_TO_SAVE_RANDOM_CHECKS -> True
 - DBG_RNG_SPY -> disable the define
-- disable autosave/game-state-neutral commands. see COMMAND_IS_GAMESTATE_NEUTRAL constant https://github.com/reyandme/kam_remake/blob/638e0edb5a0c16394665a1ae50c61280e412ee9c/src/game/gip/KM_GameInputProcess.pas#L216 
+
 
 # After release
 - add lobby message for old version, advertising the new one
