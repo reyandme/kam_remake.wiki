@@ -52,18 +52,27 @@ Optional (can be ignored or skipped with conditional switches):
 8. Now you can open ".\KaMProjectGroup.groupproj" (if you have Delphi XE+) project and compile the project and/or its utility tools. Or ".\KaM Remake.dpr" if you have older Delphi version. <br /> 
 If you open ".\KaM Remake.groupproj" there will be 2 projects with the name `KaM_Remake.exe`. Second in the list used for not full project compilation (faster version) and should be used with caution to avoid unexpected results due to not full recompilation of the sources. <br />
 So make sure you select first `KaM_Remake.exe` project in the projects list on the very first compilation (just double click on it).
-9. If you have rights to commit to the repository directly, make sure to enable Hook Script:
-   * Open TortoiseGit settings (down below in right-click menu in projects folder)
-   * Navigate to Hook Scripts
-   * Press [Add..] to configure the new script
-   * "Enable" checkbox should be set
-   * "Hook type" should be "Start Commit Hook"
-   * "Run for this repository" checkbox should be set
-   * "Commandline to execute" should be "bat\update_revision_precommit.bat"
-   * "Wait for the script to finish" checkbox should be set
-   * "Hide the script while running" checkbox should be set
-   * Confirm and apply the changes. Close the form
-   * When doing a commit for the first time now you will be asked to confirm the script run. Set the checkbox to not get asked about it again and "Run" it
+9. If you have rights to commit to the repository directly, make sure to enable Git pre-commit hook:
+   * Navigate `.git\hooks\`
+   * Create a `pre-commit` file (without extension) with the following contents:
+```
+#!/bin/sh
+
+# Get current revision count.
+# If this is the first commit, HEAD does not exist yet.
+if git rev-parse --verify HEAD >/dev/null 2>&1; then
+    kam_revision=$(git rev-list --count HEAD)
+else
+    kam_revision=0
+fi
+
+# Increment because this commit will create the next revision.
+kam_revision=$((kam_revision + 1))
+
+# Update the include file.
+printf 'GAME_REVISION_NUM=%s\n' "$kam_revision" > KM_Revision.inc
+```
+
 
 #### Project compilation on Lazarus details 
 | :warning: **Warning** |
