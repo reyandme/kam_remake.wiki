@@ -71,6 +71,9 @@ kam_revision=$((kam_revision + 1))
 
 # Update the include file.
 printf 'GAME_REVISION_NUM=%s\n' "$kam_revision" > KM_Revision.inc
+
+# Stage the updated file so it is included in the commit.
+git add KM_Revision.inc
 ```
 
 
