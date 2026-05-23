@@ -6,14 +6,14 @@ This instruction explains how to compile a working project.
 #### Pre-requirements
 
  * Microsoft Windows
- * Delphi (version 2009 or higher)
-   * We use the free Embarcadero Delphi community edition: https://www.embarcadero.com/products/delphi/starter/free-download
+ * Delphi 10.3 (earlier versions could work too, with some downgrades in code (record methods, inline vars, etc.)
+   * We use the free Embarcadero Delphi Community Edition: https://www.embarcadero.com/products/delphi/starter/free-download
  * GIT client (TortoiseGit, GitHub for Windows or any other of your choice)
  * OpenGL 1.5 compliant GPU
  * Original "Knights and Merchants: The Peasants Rebellion" installed
  * Latest KaM Remake installed
 
-Optional (can be ignored or skipped with conditional switches):
+Optional (can be ignored or skipped with conditional compiler switches):
  * [madExcept](http://madshi.net/) installed
  * Lazarus (32bit, version 2.0.6 or higher) (needed if you need to compile Linux dedicated server)
  * OpenAL drivers installed (you already should have it, if sound in the KaM Remake works for you)
@@ -76,7 +76,6 @@ printf 'GAME_REVISION_NUM=%s\n' "$kam_revision" > KM_Revision.inc
 git add KM_Revision.inc
 ```
 
-
 #### Project compilation on Lazarus details 
 | :warning: **Warning** |
 |-----------------------|
@@ -85,5 +84,3 @@ git add KM_Revision.inc
 * Download Lazarus version 2.0.6 **32-bit** or higher with FPC (free pascal compiler) 3.2.0 or higher. Latest Lazarus version could be found at [Lazarus project repository](https://sourceforge.net/projects/lazarus/files/Lazarus%20Windows%2032%20bits/)
 * Start lazarus. Open menu Package -> Online package manager. Choose BGRABitmap and install it. After package it will be unzipped and installed. Choose 'Rebuild lazarus' on request.
 * Now you can open KaM_Remake.lpi and compile project
-
-
