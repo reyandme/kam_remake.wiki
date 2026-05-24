@@ -46,6 +46,7 @@ Additional areas of interest:
 
 Experimental areas:
   * Particle effects (weather, smoke, fire)
+  * AI and LLM usage in the project
 
 
 ### Sound engineers / Music composers
