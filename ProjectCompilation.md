@@ -1,11 +1,11 @@
 ## Instructions for project compilation
 
-This instruction explains how to compile a working project.
+Thes instructions explains how to compile a working project.
 
-### Pre-requirements
+### Prerequirements
 
  * Microsoft Windows (7 or higher)
- * Delphi 10.3 (earlier versions could work too, with some downgrades in code (record methods, inline vars, etc.)
+ * Delphi 10.3 (earlier versions may also work, though some code downgrades may be required, such as record methods and inline variables)
    * There is a free [Embarcadero Delphi Community Edition](https://www.embarcadero.com/products/delphi/starter/free-download)
  * GIT client (TortoiseGit, GitHub for Windows or any other of your choice)
  * OpenGL 1.5 compliant GPU

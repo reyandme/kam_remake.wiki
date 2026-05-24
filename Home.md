@@ -43,7 +43,6 @@ This is a replica of original Krom's KaM Remake [wiki page](https://github.com/K
 # For developers
 
 * [Project Compilation](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation)<br>
-  * [Project Compilation (rus)](https://github.com/reyandme/kam_remake/wiki/ProjectCompilation-(rus))<br>
 * [Analyzing desynchronizations between players](https://github.com/reyandme/kam_remake/wiki/Analyzing-desynchronizations-between-players)<br>
 * [Building the project](https://github.com/reyandme/kam_remake/wiki/Building-the-project) installer <br />
 * [New release tasks checklist](https://github.com/reyandme/kam_remake/wiki/New-release-tasks-checklist)
