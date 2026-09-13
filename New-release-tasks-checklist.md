@@ -51,7 +51,7 @@ These are controlled by DBG_ logic = enabled for beta DEBUG installer builds, di
 - disable save of RNG checks into .rng file
   - DBG_DISALLOW_TO_SAVE_RANDOM_CHECKS -> True
 - DBG_RNG_SPY -> disable the define
-
+- https://github.com/reyandme/kam_remake/commit/bf098328d47ee4da32c6d6f300a5b2aefcab09c5 ??? seems that DBG_ prefix did not work for defines, and we had to disable them manually? TODO check this.
 
 # After release
 - add lobby message for old version, advertising the new one
