@@ -22,11 +22,13 @@ Build is made using bat scripts, which are located in the `\bat\` directory.
 FPCUPdeluxe is used to configure FPC compiler and Lazarus to compile Linux dedicated servers.<br>
 [FPCUPdeluxe web site](https://wiki.freepascal.org/fpcupdeluxe)<br>
 [FPCUPdeluxe GitHub repo](https://github.com/LongDirtyAnimAlf/fpcupdeluxe/releases)<br>
-  * Download and run latest FPCUPdeluxe version (tested on the version v2.4.0e)
-  * Choose directory to install FPCUPdeluxe.
-  * On the `Basic` tab choose `Install/update FPC + Lazarus`. Tested on FPC v3.2.0, Lazarus v3.4. Needed packets will be downloaded and installed into the chosen folder.
+  * Download and run latest FPCUPdeluxe version (tested on the version v2.4.0e). We usually use "fpcupdeluxe-x86_64-win64.exe"
+  * Choose directory to install FPCUPdeluxe. We usually use "C:\fpcupdeluxe\"
+  * On the `Basic` tab choose stable FPC and Lazarus versions and click `Install/update FPC + Lazarus`. We tested on FPC v3.2.0 + Lazarus v3.4. 
+  * Wait several minutes for all required packets to be downloaded and installed into the chosen folder.
   * On the `Cross` tab choose CPU `i386` and OS `linux` and click `Install compiler` to install Linux x86 compiler
   * On the `Cross` tab choose CPU `x86_64` and OS `linux` and click `Install compiler` to install Linux x64 compiler
+6. [WIP] we are moving towards Builder.exe to make the full builds now, below is a legacy variant:
 6. Create file `\bat\rsvars_local.bat` in the project directory and set variables in it as shown in the `\bat\rsvars_local_example.bat` file
 7. To build installation exe file you will need to run `\bat\make_beta_and_installer.bat` (in your `kam_remake` repository). It could take up to 5-10 minutes. At the end there should be a message that InnoSetup Compilation is complete. 
 If you do not receive this message, it means the installation failed. You will see what was the last step in console and check details in the corresponding log file.
