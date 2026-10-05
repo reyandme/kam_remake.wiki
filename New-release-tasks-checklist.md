@@ -12,6 +12,7 @@ These tasks should be taken care of **long before Release Candidate**.
 # When Release Candidate is nearing
 - Recommendation: code freeze - only accept bugfixes and features for stuff that players really care about
 - Recommendation: quality control - every important fix/feature should be tested by a player who knows the game's behaviour well - to avoid waiting for the release to catch bugs.
+- check kamremake.com for areas that need updates (ie. is FAQ still up to date after the upcoming release?) and make a TODO list (in Github issue) with needed changes
 
 ## Dev
 - Check bug reports (in CrashReporter), pay extra attention to MP desync reports. Make sure there are no widespread bugs in the release. Minor or rare bugs are okay.
@@ -57,13 +58,18 @@ These are controlled by DBG_ logic = enabled for beta DEBUG installer builds, di
 # Upload and promote release (RC/final)
 - upload installer to kamremake.com, make DedicatedServer and other utils available separately there
 - post installer on Discord and wait 3-4 days for feedback
+- make post on kamremake.com about release
+- Share that post, use banner created earlier
+  - Facebook
+  - Reddit
+  - Discord
 - add lobby message for old version, advertising the new one
   - In case of RC, here's proposed text:
 > XX.YY.2026: New KaM Remake Release Candidate version is available for download on [kamremake.com](http://kamremake.com/)!
 >
-> We need your help! There might still be some small bugs and flaws. To ensure the game works well for everybody, please test it and let us know about any issues, so we can fix them in the next few weeks. You can join our official Discord server:[ https://discord.com/invite/UkkYceR](https://discord.com/invite/UkkYceR) and write in #bugreports channel.
+> We need your help! There might still be some small bugs and flaws. To ensure the game works well for everybody, please test it and let us know about any issues, so we can fix them in the next few weeks. You can join our official Discord server: https://discord.com/invite/UkkYceR and write in #bugreports channel.
 >
-> Enjoy playing KaM Remake? Please consider donating to help cover our running costs and support future development. Visit[ https://www.kamremake.com/donations](https://www.kamremake.com/donations)
+> Enjoy playing KaM Remake? Please consider donating to help cover our running costs and support future development. Visit https://www.kamremake.com/donations
 
 # Cleanup
 - re-enable desync debugs in master branch, to ensure further development will not silently introduce loads of MP desync issues
