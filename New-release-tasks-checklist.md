@@ -26,11 +26,8 @@ These tasks should be taken care of **long before Release Candidate**.
 - Prepare release banner, which will be used for advertising on socials (see past kamremake.com newsposts for inspiration)
 - Optional (when there's a volunteer and the release is a major one): prepare release video, detailing the most important (and visually pleasing) changes
 
-# Before Release Candidate
-- Make a pre-RC build and test it
-
-
 # When RC or final release is being made
+This assumes stable build with no desyncs
 - disable desync debugs (see below)
 - Change the NetProtocol revision (to be sure there are no hard to track issues with it, resulting from different server/client net code)
 - Make DedicatedServer and other utils available separately on kamremake.com
@@ -53,6 +50,20 @@ These are controlled by DBG_ logic = enabled for beta DEBUG installer builds, di
 - DBG_RNG_SPY -> disable the define
 - https://github.com/reyandme/kam_remake/commit/bf098328d47ee4da32c6d6f300a5b2aefcab09c5 ??? seems that DBG_ prefix did not work for defines, and we had to disable them manually? TODO check this.
 
-# After release
+- Make a pre-RC installer build and
+  - do manual all-around tests
+  - play 1 eco game (min. 2v2)
+
+# Upload and promote release (RC/final)
+- upload installer to kamremake.com, make DedicatedServer and other utils available separately there
+- post installer on Discord and wait 3-4 days for feedback
 - add lobby message for old version, advertising the new one
+  - In case of RC, here's proposed text:
+> XX.YY.2026: New KaM Remake Release Candidate version is available for download on [kamremake.com](http://kamremake.com/)!
+>
+> We need your help! There might still be some small bugs and flaws. To ensure the game works well for everybody, please test it and let us know about any issues, so we can fix them in the next few weeks. You can join our official Discord server:[ https://discord.com/invite/UkkYceR](https://discord.com/invite/UkkYceR) and write in #bugreports channel.
+>
+> Enjoy playing KaM Remake? Please consider donating to help cover our running costs and support future development. Visit[ https://www.kamremake.com/donations](https://www.kamremake.com/donations)
+
+# Cleanup
 - re-enable desync debugs in master branch, to ensure further development will not silently introduce loads of MP desync issues
