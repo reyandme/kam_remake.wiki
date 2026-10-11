@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> Note that this guide does not address HD Animations.
+> Currently (due to lack of time) there is no public documentation on how to generate them.
+
+
 ### How to mod KaM Remake graphics
 
  * Run KaM Remake.
