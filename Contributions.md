@@ -37,7 +37,7 @@ Some bigger planned items:
   * Implementing unit tests
   * Improving menu elements layout + proper HiDPI support
   * Game launcher/updater (work in progress)
-  * ... more on Trello/Github in the future
+  * ... more on Github
 
 Additional areas of interest:
   * Documenting project structure and code
@@ -48,6 +48,8 @@ Experimental areas:
   * Particle effects (weather, smoke, fire)
   * AI and LLM usage in the project
 
+### Host a multiplayer server
+See https://github.com/reyandme/kam_remake/blob/master/Docs/Readme/technical.md#-dedicated-server 
 
 ### Sound engineers / Music composers
 
